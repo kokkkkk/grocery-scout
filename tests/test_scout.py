@@ -87,3 +87,13 @@ def test_compute_verdict_with_d1():
     assert verdict["code"] == "all_time_low"
     assert verdict["weeks_tracked"] == 3
     assert recorded == [("2026-12-05", "Large Eggs (12 pk)", 1)]
+
+
+def test_is_offer_relevant_filters_pet_food_seeds_and_snacks():
+    by_name = {s["name"]: s for s in scout.DEFAULT_TORONTO_STAPLES}
+    assert not scout.is_offer_relevant({"item_name": "Caledon Farms Plaque Buster Bacon Dental Treats 55 Count"}, by_name["Bacon"])
+    assert scout.is_offer_relevant({"item_name": "Great Value Thick Sliced Naturally Smoked Bacon"}, by_name["Bacon"])
+    assert not scout.is_offer_relevant({"item_name": "Tourne-Sol Striped German Orange Tomato 50 Pack"}, by_name["Tomatoes"])
+    assert scout.is_offer_relevant({"item_name": "Roma Tomatoes"}, by_name["Tomatoes"])
+    assert not scout.is_offer_relevant({"item_name": "Cinnamon Toast Crunch Strawberry Toast Crunch"}, by_name["Strawberries"])
+    assert not scout.is_offer_relevant({"item_name": "Fruitopia Blueberry Watermelon 1.75L"}, by_name["Blueberries"])

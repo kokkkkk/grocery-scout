@@ -44,43 +44,87 @@ GTA_GROCERS: dict[str, str] = {
     "shoppers drug mart": "Shoppers Drug Mart",
     "rexall": "Rexall",
     "giant tiger": "Giant Tiger",
-    "healthy planet": "Healthy Planet",
 }
+
+GLOBAL_EXCLUDE_KEYWORDS: tuple[str, ...] = (
+    "dog", "cat", "pet", "puppy", "kitten", "dental treat", "plaque", "kibble",
+    "litter", "bird seed", "seed", "seeds", "tourne-sol", "planter", "garden",
+    "baby food", "baby gourmet", "wafer", "wafers", "purée", "puree", "pouch", "toddler", "infant", "formula",
+    "gummy", "gummies", "gum", "mentos", "vitamin", "supplement", "capsule", "tablet", "yummi bears",
+    "lunchmate", "lunchables",
+)
+
+BEVERAGE_SNACK_EXCLUDES: tuple[str, ...] = (
+    "juice", "drink", "beverage", "water", "sparkling", "fruitopia", "ocean spray", "sunrype", "nectar", "punch",
+    "cereal", "granola", "crunch", "toast crunch", "bar", "bars", "cookie", "cookies", "cake",
+    "pie", "muffin", "muffins", "donut", "donuts", "bagel", "bagels", "scone", "scones",
+    "candy", "chocolate", "hershey", "kisses", "jam", "jelly", "preserve", "syrup", "dip",
+    "sauce", "dressing", "ice cream", "sorbet", "smoothie", "yogurt", "tea", "chips",
+    "crackers", "popcorn", "pretzel", "pudding", "pancake", "waffle", "shake",
+)
 
 DEFAULT_TORONTO_STAPLES: list[dict] = [
     # Dairy & Eggs
-    {"name": "Large Eggs (12 pk)", "query": "large eggs", "category": "Dairy & Eggs"},
-    {"name": "Milk (2L / 4L)", "query": "milk 4L", "category": "Dairy & Eggs"},
-    {"name": "Butter (454g)", "query": "butter 454g", "category": "Dairy & Eggs"},
-    {"name": "Greek Yogurt", "query": "greek yogurt", "category": "Dairy & Eggs"},
-    {"name": "Cheddar Cheese", "query": "cheddar cheese", "category": "Dairy & Eggs"},
+    {"name": "Large Eggs (12 pk)", "query": "large eggs", "category": "Dairy & Eggs",
+     "exclude": ("chocolate", "kinder", "cadbury", "easter", "noodle", "roll", "salad", "sandwich", "mcgriddle", "bagel", "bites", "liquid", "wrap")},
+    {"name": "Milk (2L / 4L)", "query": "milk 4L", "category": "Dairy & Eggs",
+     "exclude": ("almond", "oat", "soy", "coconut", "condensed", "evaporated", "powder", "chocolate bar", "cookie", "bath", "body", "lotion")},
+    {"name": "Butter (454g)", "query": "butter 454g", "category": "Dairy & Eggs",
+     "exclude": ("peanut", "almond", "cashew", "plant", "dairy free", "vegan", "margarine", "cookie", "popcorn", "chicken", "squash", "lettuce", "croissant", "tart", "candy", "toffee", "oil")},
+    {"name": "Greek Yogurt", "query": "greek yogurt", "category": "Dairy & Eggs",
+     "exclude": ("frozen", "sorbet", "bar", "bars", "ice cream", "dip", "dressing", "pretzel", "raisin", "almond", "drinkable", "smoothie", "crunch")},
+    {"name": "Cheddar Cheese", "query": "cheddar cheese", "category": "Dairy & Eggs",
+     "exclude": ("nachos", "pepperoni", "combo", "cracker", "chips", "puffs", "popcorn", "soup", "mac", "pasta", "sauce", "dip", "pretzel", "goldfish", "cheez", "bread", "bun", "bagel", "sausage", "burger", "pizza", "broccoli", "nothing but cheese", "perogies", "perogy", "pierogi")},
     # Meat & Seafood
-    {"name": "Chicken Breast", "query": "chicken breast", "category": "Meat & Seafood"},
-    {"name": "Chicken Thighs", "query": "chicken thighs", "category": "Meat & Seafood"},
-    {"name": "Lean Ground Beef", "query": "ground beef", "category": "Meat & Seafood"},
-    {"name": "Pork Chops", "query": "pork chops", "category": "Meat & Seafood"},
-    {"name": "Atlantic Salmon", "query": "salmon fillet", "category": "Meat & Seafood"},
-    {"name": "Bacon", "query": "bacon", "category": "Meat & Seafood"},
-    {"name": "Tofu", "query": "tofu", "category": "Meat & Seafood"},
+    {"name": "Chicken Breast", "query": "fresh chicken breast", "category": "Meat & Seafood",
+     "exclude": ("nugget", "strip", "finger", "burger", "patty", "soup", "broth", "noodle", "pot pie", "pizza", "salad", "wrap", "sandwich", "wings", "canned", "flaked", "deli", "smoked", "oven roasted", "sliced", "shaved", "bites", "taquito")},
+    {"name": "Chicken Thighs", "query": "chicken thighs", "category": "Meat & Seafood",
+     "exclude": ("soup", "broth", "noodle", "sauce", "seasoning")},
+    {"name": "Lean Ground Beef", "query": "lean ground beef", "category": "Meat & Seafood",
+     "exclude": ("seasoning", "mix", "helper", "soup", "noodle", "sauce", "burrito", "lasagna", "pizza", "jerky", "plant", "beyond", "impossible")},
+    {"name": "Pork Chops", "query": "pork chops", "category": "Meat & Seafood",
+     "exclude": ("seasoning", "mix", "sauce", "gravy", "soup", "beans")},
+    {"name": "Atlantic Salmon", "query": "salmon fillet", "category": "Meat & Seafood",
+     "exclude": ("canned", "flaked", "pouch", "paté", "pate", "cream cheese", "dip", "soup", "chowder", "jerky", "smoked")},
+    {"name": "Bacon", "query": "sliced bacon", "category": "Meat & Seafood",
+     "exclude": ("treat", "treats", "bits", "dip", "dressing", "chips", "soup", "beans", "mac", "burger", "sausage", "pizza", "burrito", "wrap", "sandwich", "seasoning", "jerky", "cracker", "cheddar", "quiche", "perogies", "potato")},
+    {"name": "Tofu", "query": "firm tofu", "category": "Meat & Seafood",
+     "exclude": ("fish", "soup", "miso", "noodle", "sauce")},
     # Produce
-    {"name": "Strawberries", "query": "strawberries", "category": "Produce"},
-    {"name": "Blueberries", "query": "blueberries", "category": "Produce"},
-    {"name": "Bananas", "query": "bananas", "category": "Produce"},
-    {"name": "Avocados", "query": "avocados", "category": "Produce"},
-    {"name": "Broccoli", "query": "broccoli", "category": "Produce"},
-    {"name": "Apples", "query": "apples", "category": "Produce"},
-    {"name": "Tomatoes", "query": "tomatoes", "category": "Produce"},
-    {"name": "Baby Spinach", "query": "spinach", "category": "Produce"},
+    {"name": "Strawberries", "query": "strawberries", "category": "Produce",
+     "exclude": BEVERAGE_SNACK_EXCLUDES + ("milk", "cream", "cheesecake", "shortcake", "frozen")},
+    {"name": "Blueberries", "query": "blueberries", "category": "Produce",
+     "exclude": BEVERAGE_SNACK_EXCLUDES + ("oatmeal", "frozen")},
+    {"name": "Bananas", "query": "bananas", "category": "Produce",
+     "exclude": BEVERAGE_SNACK_EXCLUDES + ("bread", "pepper", "peppers", "nut", "foster", "cream", "leaves", "leaf", "frozen")},
+    {"name": "Avocados", "query": "avocados", "category": "Produce",
+     "exclude": ("oil", "mayo", "mayonnaise", "dressing", "dip", "guacamole", "chips", "toast", "shampoo", "conditioner", "lotion", "mask", "soap")},
+    {"name": "Broccoli", "query": "broccoli crowns", "category": "Produce",
+     "exclude": ("soup", "cheddar", "cheese", "pasta", "noodle", "rice", "pizza", "quiche", "sauce", "dip")},
+    {"name": "Apples", "query": "apples", "category": "Produce",
+     "exclude": BEVERAGE_SNACK_EXCLUDES + ("cider", "vinegar", "crisp", "strudel", "turnover", "butter", "cinnamon", "caramel")},
+    {"name": "Tomatoes", "query": "tomatoes", "category": "Produce",
+     "exclude": ("soup", "sauce", "paste", "ketchup", "salsa", "juice", "clamato", "canned", "diced", "crushed", "stewed", "chips", "crackers", "seasoning", "dressing", "bisque", "pasta", "ravioli", "sun-dried", "sundried", "pickled", "beans")},
+    {"name": "Baby Spinach", "query": "spinach", "category": "Produce",
+     "exclude": ("dip", "pasta", "ravioli", "tortellini", "pizza", "quiche", "wrap", "feta", "artichoke", "soup", "lasagna", "cannelloni", "canned")},
     # Pantry & Bakery
-    {"name": "Jasmine Rice", "query": "jasmine rice", "category": "Pantry & Bakery"},
-    {"name": "Olive Oil", "query": "olive oil", "category": "Pantry & Bakery"},
-    {"name": "Pasta", "query": "pasta", "category": "Pantry & Bakery"},
-    {"name": "Bread", "query": "bread", "category": "Pantry & Bakery"},
-    {"name": "Oatmeal / Oats", "query": "oats", "category": "Pantry & Bakery"},
-    {"name": "Coffee", "query": "coffee", "category": "Pantry & Bakery"},
+    {"name": "Jasmine Rice", "query": "jasmine rice", "category": "Pantry & Bakery",
+     "exclude": ("cracker", "chips", "cake", "milk", "pudding", "vinegar", "noodle", "bowl", "cup")},
+    {"name": "Olive Oil", "query": "extra virgin olive oil", "category": "Pantry & Bakery",
+     "exclude": ("mayo", "mayonnaise", "chips", "crackers", "tuna", "sardines", "soap", "shampoo", "lotion", "dressing", "margarine", "spread", "hummus", "bread")},
+    {"name": "Pasta", "query": "pasta", "category": "Pantry & Bakery",
+     "exclude": ("sauce", "salad", "soup", "frozen", "entree", "bowl", "ravioli", "lasagna")},
+    {"name": "Bread", "query": "sliced bread", "category": "Pantry & Bakery",
+     "exclude": ("crumb", "crumbs", "stick", "sticks", "pudding", "mix", "maker", "knife", "box", "toaster", "garlic bread")},
+    {"name": "Oatmeal / Oats", "query": "rolled oats", "category": "Pantry & Bakery",
+     "exclude": ("cookie", "cookies", "bar", "bars", "granola bar", "bread", "milk", "beverage", "cream", "lotion", "shampoo", "soap", "muffin")},
+    {"name": "Coffee", "query": "ground coffee", "category": "Pantry & Bakery",
+     "exclude": ("creamer", "whitener", "cake", "candy", "ice cream", "yogurt", "mug", "filter", "maker", "table", "syrup")},
     # Household
-    {"name": "Paper Towels", "query": "paper towel", "category": "Household"},
-    {"name": "Laundry Detergent", "query": "laundry detergent", "category": "Household"},
+    {"name": "Paper Towels", "query": "paper towel", "category": "Household",
+     "exclude": ("holder", "dispenser", "wipe", "wipes", "facial", "napkin", "bathroom tissue", "toilet")},
+    {"name": "Laundry Detergent", "query": "laundry detergent", "category": "Household",
+     "exclude": ("sheet", "sheets", "softener", "booster", "bleach", "stain", "dryer", "toilet", "dish")},
 ]
 
 
@@ -265,10 +309,28 @@ def parse_postal_codes(raw) -> list[str]:
     return codes or list(DEFAULT_GTA_POSTAL_CODES)
 
 
+def is_offer_relevant(offer: dict, staple: Optional[dict] = None) -> bool:
+    """Filter out pet food, seeds, supplements, baby food, and unrelated flavoured snacks."""
+    name = str(offer.get("item_name") or "").lower()
+    if not name:
+        return False
+    for bad in GLOBAL_EXCLUDE_KEYWORDS:
+        if re.search(rf"\b{re.escape(bad)}\b", name):
+            return False
+    if staple:
+        if staple.get("category") == "Produce" and offer.get("unit_label") == "$/L":
+            return False
+        for bad in staple.get("exclude") or ():
+            if re.search(rf"\b{re.escape(bad)}\b", name):
+                return False
+    return True
+
+
 def fetch_flipp_offers_multi(
     query: str,
     postal_codes: list[str],
     delay_seconds: float = 0.2,
+    staple: Optional[dict] = None,
 ) -> list[dict]:
     """Fetch and merge deduplicated GTA flyer offers across multiple postal codes, tagging areas."""
     codes = parse_postal_codes(postal_codes)
@@ -285,6 +347,8 @@ def fetch_flipp_offers_multi(
             print(f"[Warn] Postal {code} failed for '{query}': {type(e).__name__}: {e}")
             continue
         for offer in offers:
+            if not is_offer_relevant(offer, staple=staple):
+                continue
             dedupe_key = (offer["merchant"], str(offer["item_name"]).lower(), offer["price"])
             if dedupe_key in by_key:
                 if area_id not in by_key[dedupe_key]["areas"]:
@@ -515,7 +579,7 @@ def run_weekly_scout(
     results = []
     for staple in DEFAULT_TORONTO_STAPLES:
         try:
-            offers = fetch_flipp_offers_multi(staple["query"], postal_codes=codes)
+            offers = fetch_flipp_offers_multi(staple["query"], postal_codes=codes, staple=staple)
             best = offers[0] if offers else None
             verdict = compute_verdict_with_d1(
                 d1, staple["name"], staple["query"], offers, week_date, checked_at
