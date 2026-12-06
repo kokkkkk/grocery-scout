@@ -67,3 +67,19 @@ def test_fetch_flipp_offers_multi_merges_and_dedupes(monkeypatch):
     assert len(merged) == 3
     assert merged[0]["merchant"] == "T&T Supermarket"
     assert [o["merchant"] for o in merged] == ["T&T Supermarket", "No Frills", "Metro"]
+    no_frills = [o for o in merged if o["merchant"] == "No Frills"][0]
+    assert set(no_frills["areas"]) == {"downtown", "markham"}
+
+
+def test_update_price_history():
+    history = {
+        "Large Eggs (12 pk)": [
+            {"date": "2026-11-19", "price": 4.99, "unit_price": 0.42, "unit_label": "$/ea", "merchant": "Metro"},
+            {"date": "2026-11-26", "price": 4.49, "unit_price": 0.37, "unit_label": "$/ea", "merchant": "No Frills"},
+        ]
+    }
+    best = {"merchant": "Fortinos", "price": 3.49, "unit_price": 0.29, "unit_label": "$/ea"}
+    verdict, updated = scout.update_price_history(history, "Large Eggs (12 pk)", best, "2026-12-03")
+    assert verdict["code"] == "all_time_low"
+    assert len(updated) == 3
+    assert updated[-1]["merchant"] == "Fortinos"

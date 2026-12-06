@@ -1,0 +1,113 @@
+{
+  "updated_at": "2026-12-06T01:03:23.704383+00:00",
+  "staples": {
+    "Large Eggs (12 pk)": [
+      {
+        "date": "2026-12-06",
+        "price": 4.99,
+        "unit_price": 0.28,
+        "unit_label": "$/ea",
+        "merchant": "Fortinos"
+      }
+    ],
+    "Milk (2L / 4L)": [
+      {
+        "date": "2026-12-06",
+        "price": 6.19,
+        "unit_price": 1.55,
+        "unit_label": "$/L",
+        "merchant": "Shoppers Drug Mart"
+      }
+    ],
+    "Butter (454g)": [
+      {
+        "date": "2026-12-06",
+        "price": 6.99,
+        "unit_price": 15.4,
+        "unit_label": "$/kg",
+        "merchant": "Fortinos"
+      }
+    ],
+    "Chicken Breast": [
+      {
+        "date": "2026-12-06",
+        "price": 3.49,
+        "unit_price": 3.49,
+        "unit_label": "$/ea",
+        "merchant": "Metro"
+      }
+    ],
+    "Lean Ground Beef": [
+      {
+        "date": "2026-12-06",
+        "price": 5.99,
+        "unit_price": 5.99,
+        "unit_label": "$/ea",
+        "merchant": "Longo's"
+      }
+    ],
+    "Atlantic Salmon": [
+      {
+        "date": "2026-12-06",
+        "price": 9.99,
+        "unit_price": 9.99,
+        "unit_label": "$/ea",
+        "merchant": "Oceans"
+      }
+    ],
+    "Strawberries": [
+      {
+        "date": "2026-12-06",
+        "price": 16.97,
+        "unit_price": 16.97,
+        "unit_label": "$/ea",
+        "merchant": "Walmart"
+      }
+    ],
+    "Avocados": [
+      {
+        "date": "2026-12-06",
+        "price": 1.0,
+        "unit_price": 1.0,
+        "unit_label": "$/ea",
+        "merchant": "Oceans"
+      }
+    ],
+    "Broccoli": [
+      {
+        "date": "2026-12-06",
+        "price": 1.44,
+        "unit_price": 1.44,
+        "unit_label": "$/ea",
+        "merchant": "Food Basics"
+      }
+    ],
+    "Apples": [
+      {
+        "date": "2026-12-06",
+        "price": 0.99,
+        "unit_price": 0.99,
+        "unit_label": "$/ea",
+        "merchant": "Oceans"
+      }
+    ],
+    "Jasmine Rice": [
+      {
+        "date": "2026-12-06",
+        "price": 20.97,
+        "unit_price": 2.57,
+        "unit_label": "$/kg",
+        "merchant": "T&T Supermarket"
+      }
+    ],
+    "Olive Oil": [
+      {
+        "date": "2026-12-06",
+        "price": 6.49,
+        "unit_price": 6.49,
+        "unit_label": "$/ea",
+        "merchant": "Metro"
+      }
+    ]
+  }
+}

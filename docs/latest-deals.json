@@ -8,7 +8,34 @@
     "L5B3C2",
     "L3R0B8"
   ],
-  "updated_at": "2026-12-06T00:58:49.114718+00:00",
+  "areas": [
+    {
+      "id": "downtown",
+      "label": "Downtown Toronto",
+      "postal": "M5V2T6"
+    },
+    {
+      "id": "north_york",
+      "label": "North York",
+      "postal": "M2N5S2"
+    },
+    {
+      "id": "scarborough",
+      "label": "Scarborough",
+      "postal": "M1P4P5"
+    },
+    {
+      "id": "mississauga",
+      "label": "Mississauga / Etobicoke",
+      "postal": "L5B3C2"
+    },
+    {
+      "id": "markham",
+      "label": "Markham / York Region",
+      "postal": "L3R0B8"
+    }
+  ],
+  "updated_at": "2026-12-06T01:03:23.704383+00:00",
   "staples": [
     {
       "name": "Large Eggs (12 pk)",
@@ -28,8 +55,27 @@
         "sale_story": null,
         "valid_from": "2026-12-03T05:00:00+00:00",
         "valid_to": "2026-12-10T04:59:59+00:00",
-        "image_url": "https://f.wishabi.net/page_items/442230066/1795841144/extra_large.jpg"
+        "image_url": "https://f.wishabi.net/page_items/442230066/1795841144/extra_large.jpg",
+        "areas": [
+          "downtown",
+          "north_york"
+        ]
       },
+      "verdict": {
+        "code": "baseline",
+        "label": "First check",
+        "avg": null,
+        "low": null
+      },
+      "history": [
+        {
+          "date": "2026-12-06",
+          "price": 4.99,
+          "unit_price": 0.28,
+          "unit_label": "$/ea",
+          "merchant": "Fortinos"
+        }
+      ],
       "offers": [
         {
           "merchant": "Fortinos",
@@ -44,7 +90,11 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442230066/1795841144/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442230066/1795841144/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york"
+          ]
         },
         {
           "merchant": "No Frills",
@@ -59,7 +109,14 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442151037/1795823012/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442151037/1795823012/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "No Frills",
@@ -74,7 +131,13 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442151266/1795823015/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442151266/1795823015/extra_large.jpg",
+          "areas": [
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "No Frills",
@@ -89,7 +152,14 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442189854/1795809089/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442189854/1795809089/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Fortinos",
@@ -104,7 +174,11 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442230379/1795841143/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442230379/1795841143/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york"
+          ]
         },
         {
           "merchant": "Shoppers Drug Mart",
@@ -119,7 +193,14 @@
           "sale_story": null,
           "valid_from": "2026-12-05T05:00:00+00:00",
           "valid_to": "2026-12-07T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442312778/1796089356/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442312778/1796089356/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Rexall",
@@ -134,7 +215,14 @@
           "sale_story": null,
           "valid_from": "2026-12-04T05:00:00+00:00",
           "valid_to": "2026-12-07T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442090661/1795757701/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442090661/1795757701/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Longo's",
@@ -149,7 +237,14 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NTg4MTQ5L2E4NThlZjg2LWU5MTUtMTFmMS04OWUzLTZhZWZiN2Y4YWEyYS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTlRnNE1UUTVMMkU0TlRobFpqZzJMV1U1TVRVdE1URm1NUzA0T1dVekxUWmhaV1ppTjJZNFlXRXlZUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzA4MDY3M319fV19&Signature=bkLnpMNFZ4egVKrvtgNWLVSiMDsbFegqLGUkJyMBgTw7R0b~u~NZKvrBZeLIeBuGy9YwavtFxVkrnHmzT~I9PRLVhIMoe~F0dbGwXCGr88aTtvttXW19bLEBBiGxeUktkkkrYGbx817QIyzg~zIMOuwajA1Q~FPgyP8cj-G9oHF6mTi7h1u7q2Ucp5S6ImT7G2JCI6PMUtOB4joWxZhu-mk-pj9vX1wr3X4Fdfrra7xaQ~CqQX3af83v7T8Se5hBYzsE2IZd7kSoeS~WmZeTjSrCGGaMPnbtuHuveCvZqjCsAoQpnwcJTFIRG~vxQToHcut-kMWmegyktwxrP9tRrg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NTg4MTQ5L2E4NThlZjg2LWU5MTUtMTFmMS04OWUzLTZhZWZiN2Y4YWEyYS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTlRnNE1UUTVMMkU0TlRobFpqZzJMV1U1TVRVdE1URm1NUzA0T1dVekxUWmhaV1ppTjJZNFlXRXlZUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzA4OTIyNX19fV19&Signature=G9jXno78XSuVXBAVFmJhEX8D82R1fProJlBFeWZeYVaUkWHcbIa2nTTxGXuvMnE~vKABnzBSzzOz60UeTQoog~5-ci7aVcr2du-jAac7Qe7K4aynRAYnI0xmmWgt2gPza29o4j6XurrK-KV2mLxZrOd538z0kYzF0D9~m5BMjavS3QstflARqo5uM8Rs7svRtADzk2vNfaE6K~DIdT4jSe94JiA2Xb4ImDMxnEANbCBAm-aouiVm-2saElMpJJ3uNEKyjtfiGMTosqBNMdJlv8Sa35w68rd7mJaXcEVVdReoYkGrbw3LiB903IkuBIFlUc1KC18KtOeD5Ld07lnuYA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "T&T Supermarket",
@@ -164,7 +259,14 @@
           "sale_story": null,
           "valid_from": "2026-12-04T05:00:00+00:00",
           "valid_to": "2026-12-11T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442563867/1796254917/extra_large.jpg"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI1NjM4NjcvMTc5NjI1NDkxNy9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTFOak00Tmpjdk1UYzVOakkxTkRreE55OWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcwNzE4MjR9fX1dfQ__&Signature=cfijwkE2vNN4aNV2~UyHb4Bs2HP6tyNEG8o5H3teeJcfwzV9ItKaodvmO0odGjIHm-xPoNoWFgIDyyTaw499LqAsu22y2ssASNIBquhflOiQszzK7rapuz~r29lJSQnxU1dBUBNJOhEMbyg-4Xcduf1pGIq1wN0JjfQIFUs6PnmRMpZ-a9jLF3H3JpS-ztauxqmPzQcnS8zt2HbEQqabb4cJTZsMSHsUSgqI23yGC5ak8o5-sZz1Bj5pnvi-1XseANVZNCi9la9XMXscgkhtWlZvCC3DtgGso0U1If64p~LfsMtL6G~N6ClNetpfIIKSXCHoljoI1lXCzzqJeXZJIg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Sobeys",
@@ -179,7 +281,13 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NTgzNzk5L2JlMzQ3NTkyLWU4Y2UtMTFmMS04ZmE3LTRlZDExN2UzMDkyMy94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTlRnek56azVMMkpsTXpRM05Ua3lMV1U0WTJVdE1URm1NUzA0Wm1FM0xUUmxaREV4TjJVek1Ea3lNeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzA2Njg1M319fV19&Signature=YoSbemMqYHtHFoz3tryi5yHHrqMP0IvDEkTujE~aJISAysVY2lTy8LY2UMRIpc~kFtxaKDvng5JJIP-~Onn6KmTWWHVcE~rhnnMDkyhMiOJI51uOOzCr68MfFG8BmpDTBpHdIIHSSly3lggLOxJmDKUmiz5nGaHEnXxjPcKmgvl8KE8CUcTYOWGkC3vc5WHSQ11PlDxIwCahpNEjG1deImseFSANEVPWRsn09gK6ADmScufuVxUgYmgnKcW-9D8ZESaR2kiStx4pP4G4uNOGs~7zwKOH~2meyONqA46D~jFxXvwSFhkEBc1a~EgC2Ou1ZO2nKZlqslbBvd4YqP676g__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NTgzNzk5L2JlMzQ3NTkyLWU4Y2UtMTFmMS04ZmE3LTRlZDExN2UzMDkyMy94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTlRnek56azVMMkpsTXpRM05Ua3lMV1U0WTJVdE1URm1NUzA0Wm1FM0xUUmxaREV4TjJVek1Ea3lNeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzA3ODE0OX19fV19&Signature=LIj15JZUDninm1omsTj5HIGIuypYNmRQC2fnmQmxCyrQfvPeJ40nJWJkSwOhw8HsBqw5CRBPNAnnrlAEwTcdx-zstTQahxs30gsR~kmRolYP6vsUvG5zlDcJcDMN8MFVTKeebJNIGw4z7QVyRBfK1B5MgI9QDac9T-lqD8NiOgcuR~Nc-H~cAaaXIu19jOK1b8JmgblT02dHyhLb5e1ZODWaqMthv7-leM~kpH6tbRhdCDmiV4mrcYmC-6qMG6AZKKDPVuf9HlyBoygY83lQpOSx5ykX7B8gO9xWRZNSXJqxnP3eMFRheAov-WRaSNrUPONMvqwZpHI8S3mLd4mOEA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga"
+          ]
         },
         {
           "merchant": "Superstore",
@@ -194,7 +302,14 @@
           "sale_story": "SAVE 36%",
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442176255/1795808730/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442176255/1795808730/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Sobeys",
@@ -209,7 +324,78 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NTg2NTQyLzg5NDliNzMwLWU4ZjAtMTFmMS04OTE2LWVlYThlMDAwYmU3YS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTlRnMk5UUXlMemc1TkRsaU56TXdMV1U0WmpBdE1URm1NUzA0T1RFMkxXVmxZVGhsTURBd1ltVTNZUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzA0NTU2MH19fV19&Signature=BhDtVQy5uUvoFEZLvPMrkh31c~Ubtq-nqPdB0Y~qQVoTKbSFNxdPDY4PZD5jc5YGJv9h-gqbHaipcIQjvw5U1715aq3SkEFkdRgySWF0a3JEvqznhZFuM8PTuSapF3XUFBhP5PN8oGj-TbXWwgLy~7kgZtR1nm-cOKLN5OTscbHcxHG7~kvci0SCBU-v7A3198I6Vm8CsJB2O23YYQnthDHlhsUCAawrm8DsRAle6Ni-qj0klXsujjJzrT7SiD5NZ6J1IqyRBJ5L7M2Y8vSLOk1ZstS0sctwb3JuZEvlIovakIZyK6QBoCK3MhVp1ie5ZB9LJBV7tHn46Doy8eP7oA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://f.wishabi.net/page_items/441963314/1795634276/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
+        },
+        {
+          "merchant": "Sobeys",
+          "item_name": "COMPLIMENTS Free Run Large White Eggs",
+          "price": 4.44,
+          "raw_price": 4.44,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "unit_price": 4.44,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/441963203/1795634278/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
+        },
+        {
+          "merchant": "Shoppers Drug Mart",
+          "item_name": "BURNBRAE NATUREGG OMEGA 3, LARGE BROWN EGGS (1 Dozen) or NEILSON ULTRAFILTERED MILK (1L)",
+          "price": 4.59,
+          "raw_price": 4.59,
+          "pre_price_text": null,
+          "post_price_text": "each",
+          "unit_price": 4.59,
+          "unit_label": "$/L",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-05T05:00:00+00:00",
+          "valid_to": "2026-12-11T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442317003/1796089397/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
+        },
+        {
+          "merchant": "Oceans",
+          "item_name": "Gray Ridge 18 Large White Eggs",
+          "price": 5.99,
+          "raw_price": 5.99,
+          "pre_price_text": null,
+          "post_price_text": "pk",
+          "unit_price": 5.99,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": "save: $1.00",
+          "valid_from": "2026-12-04T05:00:00+00:00",
+          "valid_to": "2026-12-11T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442711014/1796364820/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "scarborough",
+            "mississauga"
+          ]
         }
       ]
     },
@@ -231,8 +417,30 @@
         "sale_story": null,
         "valid_from": "2026-12-05T05:00:00+00:00",
         "valid_to": "2026-12-11T04:59:59+00:00",
-        "image_url": "https://f.wishabi.net/page_items/442316978/1796089381/extra_large.jpg"
+        "image_url": "https://f.wishabi.net/page_items/442316978/1796089381/extra_large.jpg",
+        "areas": [
+          "downtown",
+          "north_york",
+          "scarborough",
+          "mississauga",
+          "markham"
+        ]
       },
+      "verdict": {
+        "code": "baseline",
+        "label": "First check",
+        "avg": null,
+        "low": null
+      },
+      "history": [
+        {
+          "date": "2026-12-06",
+          "price": 6.19,
+          "unit_price": 1.55,
+          "unit_label": "$/L",
+          "merchant": "Shoppers Drug Mart"
+        }
+      ],
       "offers": [
         {
           "merchant": "Shoppers Drug Mart",
@@ -247,7 +455,14 @@
           "sale_story": null,
           "valid_from": "2026-12-05T05:00:00+00:00",
           "valid_to": "2026-12-11T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442316978/1796089381/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442316978/1796089381/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         }
       ]
     },
@@ -269,8 +484,27 @@
         "sale_story": null,
         "valid_from": "2026-12-03T05:00:00+00:00",
         "valid_to": "2026-12-10T04:59:59+00:00",
-        "image_url": "https://f.wishabi.net/page_items/442230292/1795841133/extra_large.jpg"
+        "image_url": "https://f.wishabi.net/page_items/442230292/1795841133/extra_large.jpg",
+        "areas": [
+          "downtown",
+          "north_york"
+        ]
       },
+      "verdict": {
+        "code": "baseline",
+        "label": "First check",
+        "avg": null,
+        "low": null
+      },
+      "history": [
+        {
+          "date": "2026-12-06",
+          "price": 6.99,
+          "unit_price": 15.4,
+          "unit_label": "$/kg",
+          "merchant": "Fortinos"
+        }
+      ],
       "offers": [
         {
           "merchant": "Fortinos",
@@ -285,7 +519,11 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442230292/1795841133/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442230292/1795841133/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york"
+          ]
         },
         {
           "merchant": "Fortinos",
@@ -300,7 +538,11 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442230201/1795841150/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442230201/1795841150/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york"
+          ]
         },
         {
           "merchant": "Shoppers Drug Mart",
@@ -315,7 +557,14 @@
           "sale_story": "Rest of Week 6.49",
           "valid_from": "2026-12-05T05:00:00+00:00",
           "valid_to": "2026-12-07T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442311723/1796089371/extra_large.jpg"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjAwMzI5L2QwMTBkZDNjLWVhYWUtMTFmMS1iMmUzLTY2M2EyNDBjZGI2Zi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpBd016STVMMlF3TVRCa1pETmpMV1ZoWVdVdE1URm1NUzFpTW1VekxUWTJNMkV5TkRCalpHSTJaaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzA3Nzg5Mn19fV19&Signature=LENXqmolhyYQ9zQ6K81tS6vS3xJzJ~YlrGG3PM4inBOJimYFzmKo-eK7gnqrA0BVHEWLgdJprUzN6N5~0ZnUa6rOyMs-MqCo65V~IjAVYqjHqmFdAkvzllJQDDDHijl3vfA2xXZZMjV1MjJSFV~FVn9Hl5T9WbhgXItCqEa9ef33xRxBOC5kHlFVQgVeTSLtMqCTEtl7rAvI~yrFN2KLCTRAtzY375-z5rB5mXEfwz3WlJQGQHlthyO6lPayxr4mFY6N49PBvRSz4W7izNR8T8WrVs9ZFg0IcDPatHk5jemN3sRLM6t11Ttfwljknk150Srt7ks7E6nnrlwEh4os~A__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         }
       ]
     },
@@ -337,8 +586,30 @@
         "sale_story": "15-16g OF PROTEIN PER 100g",
         "valid_from": "2026-12-03T05:00:00+00:00",
         "valid_to": "2026-12-10T04:59:59+00:00",
-        "image_url": "https://f.wishabi.net/page_items/442283135/1796151370/extra_large.jpg"
+        "image_url": "https://f.wishabi.net/page_items/442283135/1796151370/extra_large.jpg",
+        "areas": [
+          "downtown",
+          "north_york",
+          "scarborough",
+          "mississauga",
+          "markham"
+        ]
       },
+      "verdict": {
+        "code": "baseline",
+        "label": "First check",
+        "avg": null,
+        "low": null
+      },
+      "history": [
+        {
+          "date": "2026-12-06",
+          "price": 3.49,
+          "unit_price": 3.49,
+          "unit_label": "$/ea",
+          "merchant": "Metro"
+        }
+      ],
       "offers": [
         {
           "merchant": "Metro",
@@ -353,7 +624,14 @@
           "sale_story": "15-16g OF PROTEIN PER 100g",
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442283135/1796151370/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442283135/1796151370/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Superstore",
@@ -368,7 +646,14 @@
           "sale_story": "SAVE UP TO 41%",
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442176256/1795808731/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442176256/1795808731/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Loblaws",
@@ -383,7 +668,13 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442228539/1795847379/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442228539/1795847379/extra_large.jpg",
+          "areas": [
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Metro",
@@ -398,7 +689,12 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442276634/1795997407/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442276633/1795997406/extra_large.jpg",
+          "areas": [
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Walmart",
@@ -413,7 +709,14 @@
           "sale_story": "Rollback",
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NTg5NDQ5LzgwZmEzNGM4LWU5NDEtMTFmMS05Yzk1LTBlODQ1M2VlYzg0ZC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTlRnNU5EUTVMemd3Wm1Fek5HTTRMV1U1TkRFdE1URm1NUzA1WXprMUxUQmxPRFExTTJWbFl6ZzBaQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzA5MDIzMH19fV19&Signature=o3pzLl4PG7MX-pX5P-dkqyAxONP07b-KeDb1kMgvJk1vGf8nnq-rIf25LKogRmoM~Z8Y2pfzRhVFtDfmRof2k25PzsMeUOR8mnOjLKN9SUZbuF1McqmLzIGU4p0UB8QKu2Fw2s3677JZXVUNgNcGnaD6QRpPvbbi13MtcfPVtEh~5a3GrYmdppnofJVg0dnuPM2k43u1Ccqp-9hndOBOQik4kT0iqgOezik~l5wUhMTEGNUxu7xx0Amf2nfePwDdAOHfnUpf12fDDOIXwmDcQIQOC9jYF6WAc40lh8xI-MYrUoqBU8anyGga9qy51xIMiiC7beT597QHFoGxLp45Vw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NTg5NDQ5LzgwZmEzNGM4LWU5NDEtMTFmMS05Yzk1LTBlODQ1M2VlYzg0ZC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTlRnNU5EUTVMemd3Wm1Fek5HTTRMV1U1TkRFdE1URm1NUzA1WXprMUxUQmxPRFExTTJWbFl6ZzBaQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzA4NDQ3Nn19fV19&Signature=TyONzIn4w5MeCsREHI6jzRqTqmeaqfONNbvJf3sa6Ov-0kIcecdGO9Ev8n1JwMDyhUn3T2baNBgmUwUMW72ylljZtQtECER306KqSsFWp6mgvdvS5eOtjfXkO7g3Pfupzk-RUQ~2iNbgj0op4XHVQR0To8Szo8JKbdiqucJYlD4CyYxOIExdzeuxZCvAcGrA2Pd9iG2J7pBPAGkUFYjLzzptl7eeq~9Ff0FHTRXm6vIyxFyFtRXWylG5gundEbxYqnwTzcbI~ElNs29snWF0bDrCaH0cNjhc8ap6GglZVUfoJfKOKLrLA8cpd~uJq4eumFCPQAvXeUmeiQgI0UVCrQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Metro",
@@ -428,7 +731,14 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442282944/1796009468/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442282944/1796009468/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Longo's",
@@ -443,7 +753,14 @@
           "sale_story": "SAVE $1",
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441989926/1795696698/extra_large.jpg"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NTg4MTUyL2FkYTI3NWQ0LWU5MTUtMTFmMS04ZTBjLThlMzE0NDUwMGE2Yy94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTlRnNE1UVXlMMkZrWVRJM05XUTBMV1U1TVRVdE1URm1NUzA0WlRCakxUaGxNekUwTkRVd01HRTJZeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzExNzE4Nn19fV19&Signature=FhxzBBoZDNd0GZeht9Iu5jlYz44sDVKJr4HBCpEpnEZFWq~ugN1GTFLFhaX9lU30E2xRzoeZVu7jbxiO9IeKI51C9sp-ZwaAj0I0jDzPMnf-VEnD9cJtBiIWOXd4iI8Nocr9eCoSmHS9Any6Zbkzmt5IFKD1pduOmsgxLQRDV3FQuDQA57UA2PocGOK~m85C9Wqlw4i8eVj643lujw8gGHX7C3JfUsEgcDA2lCYPDYKckcX3EvVrGmcqgyWw4eP8h5~dySgYPgSyAqZzVL97L-yH56NyIJtqGTqtipSmP045KLS~vdGrtw6Z9ThQYTUbRX82gYdGolO6umhGj4IS4w__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "FreshCo",
@@ -458,7 +775,14 @@
           "sale_story": "SAVE UP TO 37%",
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442147225/1795834537/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442147225/1795834537/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "FreshCo",
@@ -473,7 +797,11 @@
           "sale_story": "SAVE UP TO 37%",
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NTk2ODI0Lzk4NmQ1NmMyLWVhNmMtMTFmMS1iZjJhLTVlMjIwMWViYWQxZC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTlRrMk9ESTBMems0Tm1RMU5tTXlMV1ZoTm1NdE1URm1NUzFpWmpKaExUVmxNakl3TVdWaVlXUXhaQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzA1ODc1M319fV19&Signature=YTv0AVJ6IioCsd035Ew8HlEXzKUCx51UZaROnAWLufgFf4R881NT2dHufxTm--0Z5HdZdHVRji0Cif95azlsaQQS9NmgGV7PxI-hBgnJrx2Sda24tvC5bmL6n3eOYuMFAqK5Vy4VivycZW2B8BuhjXxI1b-W4QnvixlKipZ8uauUQLY0A9hPzHF8EZVGRq20wnIdvh8nPHDh9Q4tY24jpcy7uxhYDnoO7hYfumDyd6BHNkU5uuF0KimfC3lI~pVeKVFNkx~aTHTXcafYWCOSkrSYMBJAbPkdiJAEBCloFN7Xt~zVKpIZ0u78c16WPRjUSe-RUGfjAvarcYZbEa0uLQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NTk2ODI0Lzk4NmQ1NmMyLWVhNmMtMTFmMS1iZjJhLTVlMjIwMWViYWQxZC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTlRrMk9ESTBMems0Tm1RMU5tTXlMV1ZoTm1NdE1URm1NUzFpWmpKaExUVmxNakl3TVdWaVlXUXhaQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzA5NTk2NH19fV19&Signature=U2xt4kJCqoTZZY4SbYJhtfqbrAJh0drobVELag5pMRSL2amEu9jBC1DK-0901Mu2jzLYuTcdD52rn64j9ZUn0YmjkGQ1Po2vh6UzpKnIfaD3UY638KmHMkDHvZMd25XGGFTt5v8CtKAh0pB7kGAt5nivW2s7xdam44kUpG8bMiZAjJOmRkKDlwLUgpLv2UtJbaFEIpkj7KgwSqgtlSmevtawSYpWfZuHwuJbNScUENreuDjRifqzwddC8-sDFA1LaekXXDuBOcFwpWsvXbMd4XC4IlV05UF7iJEPDmEGQ0DZwdmzS7I~tv0rc9Ok3gLHUYnbwMbnLwpXac4Tl4Nj~Q__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "scarborough",
+            "mississauga"
+          ]
         },
         {
           "merchant": "Farm Boy",
@@ -488,7 +816,14 @@
           "sale_story": "Save $1/lb",
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDIxOTgzMjEvMTc5NTg2MzA0Ny9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESXhPVGd6TWpFdk1UYzVOVGcyTXpBME55OWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcwODI1Njl9fX1dfQ__&Signature=cH8CElh-SWsQ3TVkSlaTyKRH354~E-msqRalmE87DsokUgz8pCLCypU5RJ1jrGw5AUEcHEjbdgcOIsrS0xLH26z7M8SX1F9eXjnUpAGcaHOlunMHJWX1s4I-RbCrnjcrTZLSMCf3Idd8oM~iiTXvCv~gE6azdA6cUsbmF8Erikl-Y7yijywiRU~BBfu6TYdySLday~FztFzUmh4EihOCikAhgl0j~It7DHnCZOjcYm7OFr3THsvQvtQEjCGHQuZaALSMFTvwkxT5VBoeadQOOv9SqPXPl~i9FJ9~TV4Q042BnmqGI46RWfUxqssdfpe2EjEtwf4UYeR~K1YX6y82mg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDIxOTgzMjEvMTc5NTg2MzA0Ny9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESXhPVGd6TWpFdk1UYzVOVGcyTXpBME55OWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcwODI3NDl9fX1dfQ__&Signature=ncrOvUUrc7DY8pYjzWuiuHKsm4GLjITtT6K2zX-ljq3-b30-FpbuPDSQEHHPnROjwjgzX6Q95a-W2ANdQFXOYsfJGG7GtPA5Lpnxw8xdav~oPgBvc1bkK4NuMANNV6Zx3OLrWTDbeN-W3oXOmr2o7gZjmy2Pp9olWevtpIaLAIwaic7Cn7bEBbu2LKeo-Zno51ZHVwZTRq8qy5XjXpSdeI1Lz04ZqWo1eWQXew0pFa1K8NkNKumbms1DWrLMM--ZUMLWo2FIrwxqby4MbEq9Nx7LVOvsl5k6QM0AEWJ~zmo7~4MH8AL-6JRU~BYVCZxm0poXgSSZkxxq6lZLWzTE4Q__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Food Basics",
@@ -503,7 +838,14 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442172871/1795854083/extra_large.jpg"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDIxNzI4NzEvMTc5NTg1NDA4My9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESXhOekk0TnpFdk1UYzVOVGcxTkRBNE15OWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcwNDI0Nzh9fX1dfQ__&Signature=qQ9p9x5wKqaeWedSQGuk4PiMiDEzA7i1zqryXmZfmAFNDG6s2MtxzP3hS38U8emhgZQjD-tRKmWOx7D7OMV7dxiq5QawimqQ4UzhqMpx9XIL0~5aAmMmjviRFhcxPSaKRLyLqoWwSVj5yvYg0qZ7ybakzLBiFwZzs3wP4JHVxLq21qOXzpKehDLFFA624wqonR2aIr3GP2VuKurLEYz81iTqqqW~fh0swpi2F2qdTU1~CIqK8zheLLI8T~sakxJf~btcRAdR6oblksk4AD-APKCXpWyXaM2dNUeB2XKvAbhwOwu5oPQ9qejR8xeFiSfvjqNRi3i-Q8Jkp7eZWaa3uQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "T&T Supermarket",
@@ -518,7 +860,75 @@
           "sale_story": null,
           "valid_from": "2026-12-04T05:00:00+00:00",
           "valid_to": "2026-12-11T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI1NjM3MTYvMTc5NjI1NDkxMC9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTFOak0zTVRZdk1UYzVOakkxTkRreE1DOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMjA3NTV9fX1dfQ__&Signature=ftWh7UQ3XjTv1ht09w-qoj4SDcfP4Nau7Z7HSsm4yizg-u68VM9ztHkg4xrGLrHXWyMB0qI0ExtNAfRhaeBp4-B59JFjC~BhsJR7z1ls9OY~MF4ZDTp1ucpkWgwR09frDuWzRELJPtlt2Y54Njp8Qra8NvIXqK-6reV~Ge6sADz~AzK--g~atJ96YV0dhG6M7YNv2QNyVleCAXJ2Tdk1motwYIqGTsMML4sLt0Z4l2HgoEax7T58jmBmxgQ9CDFaaDXUEe-HMgZPXydXCtsDjq439jHb6ltPb7NOoJlbK9lMboLfonVp4qh0ftJxxxhFaOq6YtwS-EjOIW0Npeke6Q__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI1NjM3MTYvMTc5NjI1NDkxMC9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTFOak0zTVRZdk1UYzVOakkxTkRreE1DOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMDU0MTl9fX1dfQ__&Signature=bgY4FMsmsdfn-BiZt5ZxmQCOgAQ-71LnP~hbkbJ5o0ckHtL~ufCDu-ZniZz2XvjC~pqfWIcGE4QJTTHv1o0Y3njP~iV0nTC47HdM0PTrlhSbHCFOw9Qb3xWMEVG1iwboP~qgi0QudH9rcl-KuAeW98uj7-E9fkRWccgKIkgFLLvv0VVs9gT3BJRTe6lNPcxzILnv8izucbPEv20fhkUHav6HsobwpDsaXYGVCfwjLJbuv5bCB6V7J1dcLdR76LwQ66A3XcN569I~75IF4MhF~DtWJll9kxpfzdF2O98zlhRUcqhgBjJequguioZFQNH8Jz-c4HOUINacEDpaw~wP4g__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
+        },
+        {
+          "merchant": "FreshCo",
+          "item_name": "Marvid Chicken Breast Family Size",
+          "price": 7.88,
+          "raw_price": 7.88,
+          "pre_price_text": "only",
+          "post_price_text": "/lb",
+          "unit_price": 17.37,
+          "unit_label": "$/kg",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442147370/1795834548/extra_large.jpg",
+          "areas": [
+            "north_york"
+          ]
+        },
+        {
+          "merchant": "Metro",
+          "item_name": "KOSHER FRESH BONELESS SKINLESS CHICKEN BREAST",
+          "price": 9.99,
+          "raw_price": 9.99,
+          "pre_price_text": null,
+          "post_price_text": "/lb",
+          "unit_price": 22.02,
+          "unit_label": "$/kg",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-11-25T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/441373690/1795397445/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "markham"
+          ]
+        },
+        {
+          "merchant": "Metro",
+          "item_name": "BREADED CHICKEN BREAST CUTLETS BONELESS SKINLESS VALUE PACK",
+          "price": 10.49,
+          "raw_price": 10.49,
+          "pre_price_text": null,
+          "post_price_text": "/lb",
+          "unit_price": 23.13,
+          "unit_label": "$/kg",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442252929/1796009513/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         }
       ]
     },
@@ -540,8 +950,30 @@
         "sale_story": "SAVE $3.50",
         "valid_from": "2026-12-03T05:00:00+00:00",
         "valid_to": "2026-12-10T04:59:59+00:00",
-        "image_url": "https://f.wishabi.net/page_items/442669937/1796322192/extra_large.jpg"
+        "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjI4MTczL2NkZWFjZjRhLWVmNDUtMTFmMS05MTQ3LTc2ZGFlZWQ2NjI2Zi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpJNE1UY3pMMk5rWldGalpqUmhMV1ZtTkRVdE1URm1NUzA1TVRRM0xUYzJaR0ZsWldRMk5qSTJaaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzA2Njc5N319fV19&Signature=RebKysaiMxGA3jVRpGH~htni84kwL7mHRK~ONng5C5cOGLWLZ~83wHzd~9Bp-7qrPFOG4IhkhkVNaVijJk6S7aZ95styMFex96myfVsLi4if7dMAVglUPH2MT4UTKb9u~c5jQi1ZvSyNmQsxJJX92c7V3WWDTGsizbmll-lCmd~QcnV6KxT0dSyDqqh5sjgDuphPt8LAmCBOwJxIvcpbLuOeed~Fo5jDNcmt7gv9JtrCJmwvhYf4ZxfI2Y1ozauS9a1tQ3gxNabDQBdCupURgU4C173OvkBGbZSvKag1LTMSUlj0G6muJE2OB8y-Y7g9w-DbnFSMM1yEnP5drfKmdw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+        "areas": [
+          "downtown",
+          "north_york",
+          "scarborough",
+          "mississauga",
+          "markham"
+        ]
       },
+      "verdict": {
+        "code": "baseline",
+        "label": "First check",
+        "avg": null,
+        "low": null
+      },
+      "history": [
+        {
+          "date": "2026-12-06",
+          "price": 5.99,
+          "unit_price": 5.99,
+          "unit_label": "$/ea",
+          "merchant": "Longo's"
+        }
+      ],
       "offers": [
         {
           "merchant": "Longo's",
@@ -556,7 +988,14 @@
           "sale_story": "SAVE $3.50",
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442669937/1796322192/extra_large.jpg"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjI4MTczL2NkZWFjZjRhLWVmNDUtMTFmMS05MTQ3LTc2ZGFlZWQ2NjI2Zi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpJNE1UY3pMMk5rWldGalpqUmhMV1ZtTkRVdE1URm1NUzA1TVRRM0xUYzJaR0ZsWldRMk5qSTJaaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzA2Njc5N319fV19&Signature=RebKysaiMxGA3jVRpGH~htni84kwL7mHRK~ONng5C5cOGLWLZ~83wHzd~9Bp-7qrPFOG4IhkhkVNaVijJk6S7aZ95styMFex96myfVsLi4if7dMAVglUPH2MT4UTKb9u~c5jQi1ZvSyNmQsxJJX92c7V3WWDTGsizbmll-lCmd~QcnV6KxT0dSyDqqh5sjgDuphPt8LAmCBOwJxIvcpbLuOeed~Fo5jDNcmt7gv9JtrCJmwvhYf4ZxfI2Y1ozauS9a1tQ3gxNabDQBdCupURgU4C173OvkBGbZSvKag1LTMSUlj0G6muJE2OB8y-Y7g9w-DbnFSMM1yEnP5drfKmdw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Walmart",
@@ -571,7 +1010,14 @@
           "sale_story": null,
           "valid_from": "2026-11-12T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80Mzk1OTczODAvMTc5NDMzNTE4NC9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME16azFPVGN6T0RBdk1UYzVORE16TlRFNE5DOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcwOTk3MDJ9fX1dfQ__&Signature=ggHyISCX~fiOnhvt8aNkUmlwgmadU8Uwkb3qIFUbVMKKZ99~1tKoDO1~eUVvfnOJoY1~r~AmS1tewn388ulY~spgZwbFNseppgGANA85BFZAoaqveN3hmv8rJefWbFyBznSoaSi90mUSm~cLJ9ohfGljJwJpWHpwjkFoMFFvkDbr3kB1E1k9zftYY1wsq29TtB2XSORv9Lp4aEKQqzhd-f7oxIU2L55x43ryzqwfLikYfFtzFpVZbT5K6PrgLnUyqu1C2Zlz4xEaT0P952akwhrMGd8yTk9E60A~di9OoKQlyNecpjO2wxzk6derTVZx4FlPD5Lp7D4MDaGFuzcchg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80Mzk1OTczODAvMTc5NDMzNTE4NC9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME16azFPVGN6T0RBdk1UYzVORE16TlRFNE5DOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMjE3OTV9fX1dfQ__&Signature=jeW7j7wQnKSTHlXqf2Ta6uTCucIB0q5aXwpKs6eOSJTkuY5dussQN38TAj0Y~a~yLNjvMR6BG-43YP~p0O29aRWQbYsqArsmRX5OaFB89XwXeZH-iQ1xw1iFNrLDHFRBSl5D7lPIZec24k32QjFTmZDaVEFWzhGt4ZLrTv8n~SQW68ziyEMqeCVdyOIpYx8qO~dBe2kkoB8DRFyHWfs82agFGuDEHXmcCEHYbk0WyvC~cPZyIJ~uDtK4DVoWkTmHxiNpR4yWW~Rik~zT66WHZf8ew6HuhFJPbGek0JjvQDXgrX3ajFclucJ5u77XCt7zaTPDxnY8SpbQ~QuIIB95~A__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Longo's",
@@ -586,7 +1032,14 @@
           "sale_story": "SAVE $3",
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441989806/1795696694/extra_large.jpg"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NTg4MTUwL2E3ODM5NTIwLWU5MTUtMTFmMS1hOGViLWVlNjk2MmQwMDg5Yy94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTlRnNE1UVXdMMkUzT0RNNU5USXdMV1U1TVRVdE1URm1NUzFoT0dWaUxXVmxOamsyTW1Rd01EZzVZeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzExODA5M319fV19&Signature=OiqBCh0F9Uj~saZX96HXdeU~RcIrwtkPkFkj-hjkXlUWUIM8dp0WXcNPLO5WI-QB9~J-U3ccv3wRY6jJwPjieDKM6PFxJDMVuZ2vDPEMxaER1dwKqEazGl1ilpKhz~KgAdnQn76wx24sSnTz4ZkVT0wN1HcOqRkp3VP6k9UKAHTQnBGDegy5RK8Eq8T2sGoauDpH2zjYpxQE9MsAzN4pUJ~1z-viZX3PU8PNhxi67yO2w5b3Ki3SPFYJNs2uQea2KuR5R0EudYH-kHR0uYK66-nv7gOB49HQkR9jj4Gkx48qfQiCfzs95jAmS-PV0YiVExLepMNOywiKxg3B7tVwyA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Sobeys",
@@ -601,7 +1054,14 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441963311/1795634274/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/441963311/1795634274/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Fortinos",
@@ -616,7 +1076,11 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDIyMjk4ODAvMTc5NTg0MTE5MC9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESXlNams0T0RBdk1UYzVOVGcwTVRFNU1DOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMTg3MTV9fX1dfQ__&Signature=a7-Cf2YBEFF8EfKA9QBK2YLiJlj-iqk6-mTKWj3PXX6takB~VZX9yo9TAiACz75CLTTl6ux8uPgxU6UIyYQmaw5ADIGps3CAtUrGl2oe~ZYkmfDSyQJ2Y7iJRoYcynAOPrSRNVDzM0oFrhpWL7GJEWT5hsd4T1GkbtFrxPRSoDZBIecu2z0VTFQ8PFq5Kozn~bcJr~-m-7QwwQeGRBTCZkjMHPenp4IB0gIxS3wED7o30cJipgcTM00qmbspjPeE11g~Bg6KxtiW3NLrpuM46-Vwimx-CX53~xhtCvIuxTwNX2STmxFY0xLSOyNSGoGOFc~RRl8fIDj4nLwIt63ZPQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDIyMjk4ODAvMTc5NTg0MTE5MC9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESXlNams0T0RBdk1UYzVOVGcwTVRFNU1DOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMjE0Nzh9fX1dfQ__&Signature=K~MPHX~7xc3CK3OtJONo3JavAc2DsqzMo1NSUhZdA1FywSNtbA8eNmjog-u1cD6HgDJasWDKxT71-PMQfV2wACRwM23nay8ZJw4JItfaL9JdBi-Evx75K8cA5tK~YkKotJIIalTQ3qBlWllNgOdBxB3jhqTWQxUfmTf3Gq3Iyyftpi0eDt1kk6S6apdC8LRG4lET4~wUI19Lhk4fgaaGYK3aOSxanyt6-bUNEc0Qlr9VgDhbt4YPwyooqEy3nEX0XH4KGxaWNNY7Gd3Qp4HomEE0xvSXpmzzC3EAbV~C69SlUrUvzjySF9LE0ibXTqquz8moAPFKGJ3iN3oMYAVIjg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown",
+            "north_york"
+          ]
         },
         {
           "merchant": "Food Basics",
@@ -631,7 +1095,14 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjIyMDQwL2U5ZmFiNzNlLWVlOTgtMTFmMS05ZmQ4LTRhMGQ1NjM2YjdjZS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpJeU1EUXdMMlU1Wm1GaU56TmxMV1ZsT1RndE1URm1NUzA1Wm1RNExUUmhNR1ExTmpNMllqZGpaUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzEyMzU0MX19fV19&Signature=RsMyv8XyRxiMgU78ThmKYY8p1XY~EE-2FF6YowlE6euJJO25V9CtmDGYa0VODdcOs9DcEBFewJix5SqnYWbm8mqIkU3hx-Ul2T8yC4p56ntGrzHnriXBNy2cUE9ehAYBcOJZdvQo-8Y1kk3mhjsPaC8bqD7dn9ZhcMN8lv6I-kUOaeAyV3zNwAfl35mBoch3f~IJYcyto-z~cdT3LIUnrbMW~qM7Y5KAhtBzXu54jZPbgN0KcHKwY7V9PCc8r~2lvK~9LWfxBdHNhOMyXF6ggOE1sebrokEgcLmfX~yHc7CAfxwxMi9xE3oYu4-UYkeavimmSMhAEYSluQ76TR~J0Q__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjIyMDQwL2U5ZmFiNzNlLWVlOTgtMTFmMS05ZmQ4LTRhMGQ1NjM2YjdjZS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpJeU1EUXdMMlU1Wm1GaU56TmxMV1ZsT1RndE1URm1NUzA1Wm1RNExUUmhNR1ExTmpNMllqZGpaUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzEyMzgxNX19fV19&Signature=LLzxeyeYfrEj-MVjeRRk-eUzKE8Gs48WE1vvfnLCNpLM4GCNSuApJzpurYzbYrpgVoAfSc4e-dvXd9UW-bzBDCPq34HPEWhC5Yw9hNqA70QO0B5VvGjj848UwayGv5pAwgQNuL9yop84bXtXswbNnkJO0AyQzdtxE-YwsnD9RkJfI0SmF4~TomXL6EQcyKoABy19F~PT9G99ASk5xp-xsbuUiveWBIu-UihYtOJoVAJVmZJ8JvmEmvVADJudxZK04zDgsrjZ-Ga~kEMEZ-J0iimkDWKng0--tQPC1Ma4BVKQ9P1BGEmJPIiahyz2niWL8w2~mMEJXU4knsqCukERqQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Loblaws",
@@ -646,7 +1117,14 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-24T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442421644/1796158874/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442421644/1796158874/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Sobeys",
@@ -661,7 +1139,14 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441963248/1795634275/extra_large.jpg"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDE5NjMyNDgvMTc5NTYzNDI3NS9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ERTVOak15TkRndk1UYzVOVFl6TkRJM05TOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcwNzc2NTh9fX1dfQ__&Signature=ob-HH9ktuOlY5QS7v5kKrbvwUPvunYOuWY9t7obvSlJ~T9EGG2UJ-Mt0tcQsYzR~qx3HSAoVOGKt~2gb9ODojeY2MELc5Walb~d--rHxo9ZtmOV~iA8OC~EufFDClklgRxlOPsJv-8lFZXDYJg2cKXODy4sD28FQTNhx0KdUIwQxvpiAtcdKjLz5ZYqKz32T2Hw4272wSmI07ptkCp02HUKnZ-CfU4PTEdFfW-9dQWLlp8XCzltMWldtKuJWpLz-jPQjpq-~mvg8zO~C1LHN9lF2ZVRHlzt2MiUz1Z6T3wUunlz68N7MjoQu~aAbZi32uScvQshXxtTa3dIXF6Hyrg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "FreshCo",
@@ -676,7 +1161,10 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NTk2OTExL2IyZmE2ZmJlLWVhNmUtMTFmMS1iZDFiLTZlZmFhMDVmY2NmMC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTlRrMk9URXhMMkl5Wm1FMlptSmxMV1ZoTm1VdE1URm1NUzFpWkRGaUxUWmxabUZoTURWbVkyTm1NQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzEyMjc3N319fV19&Signature=h1RufXdhBsnHVCxR8-R8khr7pQfpnG8iB5i6njt8bFbgqzXlqEqHitgS8GqfaOfbKM3cQLuQyh5VG65nqo0ZIefCBmJlHxp1NGnLTFoxk7M64J0KmISnDxmA6HRU7oU75ePgFoWSnODaqqtZlNz6~I4c~2Ll8KM4m9NWteSMsIjz8Kp3uI7P9-QKuujFjrUUH58BZlN3jq03WJrA2rWlQrvGCC2NZIDJDedtDrnjzPU8EMsYK7n7uqWjFYKkvvxF5ey-DTmcCmrYjiQxWIRfJtXb~GeZqtbKCuYDk8vAXhaJkEqDkAIl~FQG-~YqWxP7DLtfNu4AaoMH0qo1J2ofjA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NTk2OTExL2IyZmE2ZmJlLWVhNmUtMTFmMS1iZDFiLTZlZmFhMDVmY2NmMC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTlRrMk9URXhMMkl5Wm1FMlptSmxMV1ZoTm1VdE1URm1NUzFpWkRGaUxUWmxabUZoTURWbVkyTm1NQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzExNTMzOH19fV19&Signature=CHrZj5piITggPY7EhJTlIMlVFxhDz6fybDGpYDrR3FSrOkzQhddZUX7nfCC91zqq~K~LSZXVz53wPb6EoDabhkv9ne--apnauXNTLtEOdAhFk5sil5x-IWrLJfcDF-NksvoIOEcYbGwVUC0xInbrkTcnRIodTy79oP20BMvJPl5u-3E-hHpbS8YO~9m3jNKUkQU3WoIikKy8wf-ev92azPsb~3Ygpi-B3doObbfriIN6h5IIkgwFUbLZu3lF4Ay3JsPpXnDwmSsSY7aOSg9d4cNSx-qZ3WVtJVeTTsYUIuHs8obMrUbhkEpytlO6TS4gnDC41PornIjSgVrNpbRhfw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "north_york"
+          ]
         },
         {
           "merchant": "Loblaws",
@@ -691,7 +1179,13 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442228326/1795847376/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442228326/1795847376/extra_large.jpg",
+          "areas": [
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Sobeys",
@@ -706,7 +1200,10 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDIzMDIzNjAvMTc5NjA1MTg1NC9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESXpNREl6TmpBdk1UYzVOakExTVRnMU5DOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMDMzMjV9fX1dfQ__&Signature=D8DzfcGttSxGCDIq6CmY950CrJEl7cpZCT4Rg9InkEhhA3cp05ja4O7yqwaiK39y3W6LO-W7IsjUhc~v9Zg-OnQcGz-JJIbqxk32vfF22Va9uVe6x5~V7zjBmkBNDOETPj3R9v9nSUE8Sdi1tz0a2ClyJutAh50wgh-KNqzk8gkkzq3Tc6G0ZXQriIwfpqRIOLLt-vHwVRn0t3qPcrPdV-KS5o6HgO3zkMQgNb9TTidIYHhc3mqOnSW-BLUzEmNxDb~7CyI92tIXZzKGswqdZBae0p2d6Wy6MMs9zXaltJFtEIzs7K1SEMUMvZxBoQ0meXGiennWfSox0ezj6ti10Q__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDIzMDIzNjAvMTc5NjA1MTg1NC9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESXpNREl6TmpBdk1UYzVOakExTVRnMU5DOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMjIzNTZ9fX1dfQ__&Signature=h8ChpSmlreWq7KDqn9mXzfz3UoGobMyh413otVfCk9p9vsxPftbWBAwehPbNbyxluhOT-30eK5XYtg8uNTJUwmOsG92OVZoE4LVHn87c7LjH5VsoQfR4OKlVSd-o7p4fzq70rNJ2D6Ld3qqT8rdyWUgY5DWmn4nDUx7F5D~NiiYZIsEdNsJKtXvOIGCCD10GSnChDLcy3PeokYQugLAIU8oSZ~hrUZE7jRiUsWpLh~zFH85a8Lrz5X78HLwYNOoc8lZ-lDXKGtSBUMOsPDvw75z77lLraPQUWkDzBZPK3adpRzmoYxE3zo-mrlLA4au4oUYQvlU8rIn3-V33~S6jPQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "north_york"
+          ]
         },
         {
           "merchant": "Walmart",
@@ -721,7 +1218,14 @@
           "sale_story": "Rollback",
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442021205/1796112098/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442021205/1796112098/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         }
       ]
     },
@@ -743,8 +1247,28 @@
         "sale_story": "Fri.-Sun. Only",
         "valid_from": "2026-12-04T05:00:00+00:00",
         "valid_to": "2026-12-11T04:59:59+00:00",
-        "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI3MTA5NzQvMTc5NjM2NDgwOS9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTNNVEE1TnpRdk1UYzVOak0yTkRnd09TOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMDAyODl9fX1dfQ__&Signature=nkCOASzNhIov8bjESldybFEjOHzkJbemxpPhOOEEe9AKlu1vcW4k73JLwRQQDQE1xxcu8pCFkrktfCvLCY9xf9FZm28jVymCyn0rtNguZuei5b1c2VkQxFKQl4lw4mQQlmOM6dPX8CWrnDCRQUEzMh38o5RTrBO~yzOUOnUIv2kDbgtZeVge8IX183M8xVh03~EefGbNo7m9Ce9sXomP7a~vuC8WWf1Y22ROqrRIFtBY72ezgICOskIY9FNj1rajjRAEUO8ATY~PSoBd-clXD4Uo1TQaQReLZjRFKAKboNRGhyHvEM4KbCyLaNXCzOvJdf4pTqnEWo~5AqMmaLXDGg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        "image_url": "https://f.wishabi.net/page_items/442710974/1796364809/extra_large.jpg",
+        "areas": [
+          "downtown",
+          "scarborough",
+          "mississauga"
+        ]
       },
+      "verdict": {
+        "code": "baseline",
+        "label": "First check",
+        "avg": null,
+        "low": null
+      },
+      "history": [
+        {
+          "date": "2026-12-06",
+          "price": 9.99,
+          "unit_price": 9.99,
+          "unit_label": "$/ea",
+          "merchant": "Oceans"
+        }
+      ],
       "offers": [
         {
           "merchant": "Oceans",
@@ -759,7 +1283,12 @@
           "sale_story": "Fri.-Sun. Only",
           "valid_from": "2026-12-04T05:00:00+00:00",
           "valid_to": "2026-12-11T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI3MTA5NzQvMTc5NjM2NDgwOS9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTNNVEE1TnpRdk1UYzVOak0yTkRnd09TOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMDAyODl9fX1dfQ__&Signature=nkCOASzNhIov8bjESldybFEjOHzkJbemxpPhOOEEe9AKlu1vcW4k73JLwRQQDQE1xxcu8pCFkrktfCvLCY9xf9FZm28jVymCyn0rtNguZuei5b1c2VkQxFKQl4lw4mQQlmOM6dPX8CWrnDCRQUEzMh38o5RTrBO~yzOUOnUIv2kDbgtZeVge8IX183M8xVh03~EefGbNo7m9Ce9sXomP7a~vuC8WWf1Y22ROqrRIFtBY72ezgICOskIY9FNj1rajjRAEUO8ATY~PSoBd-clXD4Uo1TQaQReLZjRFKAKboNRGhyHvEM4KbCyLaNXCzOvJdf4pTqnEWo~5AqMmaLXDGg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://f.wishabi.net/page_items/442710974/1796364809/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "scarborough",
+            "mississauga"
+          ]
         },
         {
           "merchant": "Oceans",
@@ -774,7 +1303,10 @@
           "sale_story": null,
           "valid_from": "2026-12-04T05:00:00+00:00",
           "valid_to": "2026-12-11T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI3MzE5MDEvMTc5NjQwODUyMS9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTNNekU1TURFdk1UYzVOalF3T0RVeU1TOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMjM1NDR9fX1dfQ__&Signature=dY41Gigt-k8GVaXRE37TVnw5LiKIrWhX3adN8C-nyLWj2CgQVxt87pVCrl5FsHM3ImHhNaNjtvNkwXxCIdcY8zPYtdoEtK-ez7WGcOB~CBLFvlQFCMD4QIqEetukd-7yafVaKknDj3FRQTJaGwT2agh116w1kug-6aghZNibgOAgTEel38uw~XVMpnzSwbCpwxovP7b6~0eU7dl9A8iOf20ngNgWqYw8myug~d8rry~Wpjw1GALpnioV0qgfxB86YySsQUImnzyhhYQb2xjcXNwBMEkNkiUplGigP-7Z3jI3WXlMXyV0oDK3uJL9y1SDLMRX-IPafptn-k5tyQF2eg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI3MzE5MDEvMTc5NjQwODUyMS9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTNNekU1TURFdk1UYzVOalF3T0RVeU1TOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMjI2NjF9fX1dfQ__&Signature=awSZEth03yJmskvPP8YM2zJ75cQP6boypwIgthRtEL3dwJaLrgLLtKQ2HWCTpTQYBYo4tYNNbzi7QLlnVBBXlLg9pOb7jNcj2o6vL9K~afRrrm8j7Z5QJyqs~0blWjCqGAd3WCDtDE2OlpuLKR4eX~mPXrO1GspgPxRig7yNppU2OVAcqDyXqqU0kCCJZ5l9e8mBcRwc4kpZK4TojQSHirny0oE26Pax27bPBCQ5GzWFMKGjGhvW1CQLh~kmUY1Am~5c7y5JVAQm5UIF7BklsvfDvyxblHoP1jsTzQjqJD3aet6CmXqrTvmTJ-7XFh0u3ABPMQ8zpOG~G7DosIqYsw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "north_york"
+          ]
         },
         {
           "merchant": "Sobeys",
@@ -789,7 +1321,14 @@
           "sale_story": "Get 100 Scene+ PTS when you spend $10-$24.99 or Get 300 Scene+ PTS when you spend $25 or more",
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441963351/1795634287/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/441963351/1795634287/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Loblaws",
@@ -804,7 +1343,10 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442228165/1795847362/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442228165/1795847362/extra_large.jpg",
+          "areas": [
+            "downtown"
+          ]
         },
         {
           "merchant": "Fortinos",
@@ -819,7 +1361,11 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442230126/1795841137/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442230126/1795841137/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york"
+          ]
         },
         {
           "merchant": "Food Basics",
@@ -834,7 +1380,10 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjIyMDQwL2ZlMGIxZjAyLWVlOTgtMTFmMS05ZmQ4LTRhMGQ1NjM2YjdjZS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpJeU1EUXdMMlpsTUdJeFpqQXlMV1ZsT1RndE1URm1NUzA1Wm1RNExUUmhNR1ExTmpNMllqZGpaUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzEyMzU0NH19fV19&Signature=PYVr~IzZjkO7iH9zEFsZQTy2wqtdyZbCsEMrvbbOWc3tmovp5VCZSNlydYsPosTnGiFtAbChuB1BfHwpvoFOSEc0L~o2SL~6o9S8wQCyLYcNIBRM4jiwRH4-TUyAybNO6re4O6U3ZPn6vqs5-s~6ssn6cpSBJe1ZiO6~kKKP4FSD3BOu~75DlDh5tTt2WPDpObiwtDxUWeyMWrNIV3qddzWIojLFbkeUIDRjBaLcObMXgcVQUxmkL9w~SXrTh4ppeyhO0dQXEjly0KfhGrhgaW58JcSCBhaIXU1ilic6ic0fSmT~C-gVaUFvruRzhuoIvrSAluOhb6xzjmLW3ENmVg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjIyMDQwL2ZlMGIxZjAyLWVlOTgtMTFmMS05ZmQ4LTRhMGQ1NjM2YjdjZS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpJeU1EUXdMMlpsTUdJeFpqQXlMV1ZsT1RndE1URm1NUzA1Wm1RNExUUmhNR1ExTmpNMllqZGpaUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzEyMzgxOH19fV19&Signature=mxUEIjFOeHRCbAnQTDP-rvY2XRiPcFehoSCsWMQwyNqJDX2zevPy5skb735PnZjOlm54e-lIkOgsUa6vtvrlUueguIYCR7ntNgFMnB9WDQEGafsIpChhitCHx5~6Wv3XOY5A6-3qHDjc4fioJJxslMOl8bFzSM8Cy-43P9xuckfvkWm5b3AewWlvVFvhqHdl~LCjMLMJpiM9YqwMqZZGUaDOVMuMH0bYQ1tp9XGZ25UxHUq3aEtNQrQkSp5D9mBUzh4JbiBfb0Tlck85bQYg2VXXPsRH34aDc2duJCJ2lLbaeM1IO~~84a1VL9ifhGWI5eLIvcfTcAJoR2hhPOCijA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown"
+          ]
         },
         {
           "merchant": "Food Basics",
@@ -849,7 +1398,13 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442565138/1796252456/extra_large.jpg"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjIyMDM3L2YzZWNkNGRlLWVlOTgtMTFmMS1iOTg1LWUyZDMwMTM0NTRiMC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpJeU1ETTNMMll6WldOa05HUmxMV1ZsT1RndE1URm1NUzFpT1RnMUxXVXlaRE13TVRNME5UUmlNQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzA4NTE4OX19fV19&Signature=Yk7nn~v9g25o1f~LaGvjn7l8X08YqOZQAmJ8spDayvtekwtcLMBKC14yGas5~xtf1tgcIXB~K9Im5479kxqCCFR3JABdvv84fdI9QcoUXObdBFBmREGeD9WEB3ZjSaUU72HQpOSo259xd~BWEH0HIGsEqK3FhvFZ~~BTg1-pH-uc0wDWOEUfKEaMFFl0pMFIGs0PrHSi58J-~P3nKEDKqsxCpUmzX0NIAOJGmr6qS56b2RFE1SHX2GSDbt9satYkniNfOX5uwwa2bCV0qGGzptEHCCD0pPpDs-FX~SdhErSb8ywHve~6EJIUYsZsmDe9jiEc4D7pJwWIqPMYVFaMyQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "No Frills",
@@ -864,7 +1419,10 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442151326/1795823009/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442151326/1795823009/extra_large.jpg",
+          "areas": [
+            "north_york"
+          ]
         },
         {
           "merchant": "Fortinos",
@@ -879,7 +1437,11 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjAxNDc0L2JmN2ZkMGE0LWVhY2MtMTFmMS1iZWZlLTIyNDc0NmRhOTIxMC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpBeE5EYzBMMkptTjJaa01HRTBMV1ZoWTJNdE1URm1NUzFpWldabExUSXlORGMwTm1SaE9USXhNQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzEyMzQ3Nn19fV19&Signature=Ack9QKuyxd7AOE1Ky8Fur8Zi3Js5UmYV4ADWh878ADjPNtPerENFHi9q-wZZ1-o9EmOIVXE0uwPO2LodGkJWiS3ybWbrM-o6lRmO7aMyp7w2lkf8xjuh-wmGWYLnBAB1VthTbBSgcpuVJPNlevOh8YfoZzP7pb0tJsHHehxnJj7TjmtOVB4DKa8rItZW2tWTsuQGPwzz8FbBBv2KkrDFhy4yLeX8mpUyhwHQcJRDClkFm674Ho0IR1S-nqadNMCdhSfKBPtY6xQfKhTMyCpkpRDZjTjIU1IxV-JXRf8ocCzN-DZyAB~C76S4XcinkDz2yadNLUPoDiTVycR1XVujkw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjAxNDc0L2JmN2ZkMGE0LWVhY2MtMTFmMS1iZWZlLTIyNDc0NmRhOTIxMC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpBeE5EYzBMMkptTjJaa01HRTBMV1ZoWTJNdE1URm1NUzFpWldabExUSXlORGMwTm1SaE9USXhNQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzExNTYxOH19fV19&Signature=fwJeQu0nUPDHmpDXXR09fM-~7yI-OStpINFhgEyjKcmEkngQJcDnxo3Ni6SN7G0G2M3eZByiW05dzQaPYf5TDpANotdu9qodO8cvyeJ4q11V42ykUqmm2YLa~VY1yJILz~cB0aECLhSb6F-V-F5ZVrL2INcUVZN8CpCvsEhssbg3rstmKtm5vHVFoEbH7Uim~UGbFq~eZlGkvT0NhJgcYeRkfIsOQPIbYgKRh75-bTkfGSd1WGNWLkA80c5z1uRQeM1FUEWifFCn5XEU-maHnpFAJxegR1fU5WFPecx6e33OL39llvHYnwPglj6Tnq3ouzvYb2NZSg4kMk7GDK6M8Q__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown",
+            "north_york"
+          ]
         },
         {
           "merchant": "Sobeys",
@@ -894,7 +1456,14 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441963240/1795634277/extra_large.jpg"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NTg2NTUzLzdjYTg4MWFhLWU4ZjAtMTFmMS05M2M5LWJhZjc5NmM5OTE4ZC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTlRnMk5UVXpMemRqWVRnNE1XRmhMV1U0WmpBdE1URm1NUzA1TTJNNUxXSmhaamM1Tm1NNU9URTRaQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzEwNTA3NX19fV19&Signature=Heft5dHbQQuUgEM4v4asfwCpzgmWK3yW2zn2OSYBCl4Y6u61th9RHepyLwTL3zpj51kGlzsdcpG7EJ3kUUoWbl1C7yZUfQ1pCprFc-mOiy5clb2Sbu5PtTWrPgN8LjUB6XlKtlLQ8r0Hyzy3FzCUjsumEdkVB8-SZOV284QDdfB2jLYBoUOzAWU1RtnN~pdKkh-wsy7LierzXze94qWMTUUg-LoszEnotMHBymhuUguJJelFacdApt7BBEPjPKu~ynK5-NugqVTKg8jnksl~r0it-APNTwaJVmYWFxxUi1odTvikn8M8u98rHY0REBhscy44W-Ttnry~SXybDijseA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Longo's",
@@ -909,7 +1478,14 @@
           "sale_story": "SAVE $4/LB",
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442669931/1796322189/extra_large.jpg"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjI4MTczL2NiNTE1MzU4LWVmNDUtMTFmMS05MTQ3LTc2ZGFlZWQ2NjI2Zi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpJNE1UY3pMMk5pTlRFMU16VTRMV1ZtTkRVdE1URm1NUzA1TVRRM0xUYzJaR0ZsWldRMk5qSTJaaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzEyMzQyMH19fV19&Signature=PzvoCWv2sRYhlib5x-n4pU3LyTo0QBFQsQmpFzObRKFodeHyMo~C8kNRLx5HawtY4gcupiMy0WU5uAXX9PJ6rAWXMI5yXBaywbdWi7vvLcNf1wOpSH39YiLXB9OoFH-veDZBGioij3Ws7pr7oUt5X8qglnDEVJpL2BJPJfmhbReKecX~gcXQUzJz3kum-RMlyE5vLnRMYDLdAASbVjWJ~1yh61AxvRYhDH-duyQQmF3KhnAiJ2GIhNSs6bJ41mwaL1hiORx1NrJWeWcKK17Rva-jmwJJi4dgLj0e7jqhin92lq0vtinWy58JW6SsJAqSg0LEZcCYep0DcZn1sIYfDg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Fortinos",
@@ -924,7 +1500,11 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442230443/1795841138/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442230443/1795841138/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york"
+          ]
         }
       ]
     },
@@ -946,8 +1526,30 @@
         "sale_story": "Rollback",
         "valid_from": "2026-10-15T04:00:00+00:00",
         "valid_to": "2026-12-24T04:59:59+00:00",
-        "image_url": "https://f.wishabi.net/page_items/436528874/1791223019/extra_large.jpg"
+        "image_url": "https://f.wishabi.net/page_items/436528874/1791223019/extra_large.jpg",
+        "areas": [
+          "downtown",
+          "north_york",
+          "scarborough",
+          "mississauga",
+          "markham"
+        ]
       },
+      "verdict": {
+        "code": "baseline",
+        "label": "First check",
+        "avg": null,
+        "low": null
+      },
+      "history": [
+        {
+          "date": "2026-12-06",
+          "price": 16.97,
+          "unit_price": 16.97,
+          "unit_label": "$/ea",
+          "merchant": "Walmart"
+        }
+      ],
       "offers": [
         {
           "merchant": "Walmart",
@@ -962,7 +1564,14 @@
           "sale_story": "Rollback",
           "valid_from": "2026-10-15T04:00:00+00:00",
           "valid_to": "2026-12-24T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/436528874/1791223019/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/436528874/1791223019/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "T&T Supermarket",
@@ -977,7 +1586,14 @@
           "sale_story": "Special Offer Member Price",
           "valid_from": "2026-12-04T05:00:00+00:00",
           "valid_to": "2026-12-11T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI1NjM3NDIvMTc5NjI1NDkzMC9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTFOak0zTkRJdk1UYzVOakkxTkRrek1DOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMTgwMDN9fX1dfQ__&Signature=p1vkr8lLDHUHsigXxwmX1g213FTGe1i19EnaXazzzggC8uLnJCV3na5PUQuyZ7UqGSb~0WwsZpIaSmwkwBc-dPgRDgbXIbapasFmt61kVhCstGtvq77vKyczdsLpbIZcGhZRn2DAyPA3DA9zk017W0wLt6PAOOGwvhhgmXxGRfNZQTyX3UVUSb1gpc7trIFCUGqVw7Y4mJsGjIi9j1ZD2y6zBgiDKIA6vlfuV7LnC1b5q-c0smMoXZL2lFO9g5LECuUGm09bbkgtrTnuFdiSZEIIIFeLwjCTBB6yWaCgZxpdpT0tZWAZOAOaU258dXODEObT3LpHTDiYS149v4JoGQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI1NjM3NDIvMTc5NjI1NDkzMC9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTFOak0zTkRJdk1UYzVOakkxTkRrek1DOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMjM0MDZ9fX1dfQ__&Signature=pR09FfN0Tn2OjlvkqMds-5Qk8ww~US9wArkTKfZatsvG4AvSrptS2NZJJWPIiWRvBi3Tfos7TdQCsPvynxGnn3Xx3ddRz3zckNgk55apL2O4Ikfn5wpJs-v1IAI8KDkrfZnuLz5w0HLbhJcQ-LbafbilRdqHZZEDVU6fUTvt2WN4Ltpifh6MRSkvBLnbWzi0RVBZSpKFDLi8fhj~qdEn298e5h6~eer0JGEbJMln9mnAmNfYhqNHPcFxj~cqNsgCDz0gIODgkOqeVdos7GuAIccE4asHQEPRdkGjK4~yVROFdqBUiqn92VNGarmVX8Tg0TER~oiN97K6W387PjMmkA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         }
       ]
     },
@@ -999,8 +1615,29 @@
         "sale_story": null,
         "valid_from": "2026-12-04T05:00:00+00:00",
         "valid_to": "2026-12-11T04:59:59+00:00",
-        "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI3MTEwMjcvMTc5NjM2NDgzMy9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTNNVEV3TWpjdk1UYzVOak0yTkRnek15OWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMTk2NzR9fX1dfQ__&Signature=cI0tFdNJbUpfZz-y4N1alCBKpZOV2EUyB6ScxjbhGrcglxlPTErU3ltWeQ~mptc8q7OFhb~kNHWuThjsYyVjAUDjgjh~lgfz99T8f1fdbkOPHBkEwvA5PtvyX-EqyAA~Au~3KiPzGftpPmGXGf18TSCxQaXZ-uQV~069VTHexJ91dbRzrdaYg-aCRUTzKTWJUmf~LNQE6~Mq1M9GDwom1iDJjyYyDQZIOt~OvPISSU3WzxdbmE7UFmlR3-MfEEtnkhSedM7xg66RQaBk7YgpIC9mZvv7EdYxx~JDZ62jAaG7vSDxSoQfrRxQjoZTD6y9B53rig1WYwyB2gU4jQGIlA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        "image_url": "https://f.wishabi.net/page_items/442711027/1796364833/extra_large.jpg",
+        "areas": [
+          "downtown",
+          "north_york",
+          "scarborough",
+          "mississauga"
+        ]
       },
+      "verdict": {
+        "code": "baseline",
+        "label": "First check",
+        "avg": null,
+        "low": null
+      },
+      "history": [
+        {
+          "date": "2026-12-06",
+          "price": 1.0,
+          "unit_price": 1.0,
+          "unit_label": "$/ea",
+          "merchant": "Oceans"
+        }
+      ],
       "offers": [
         {
           "merchant": "Oceans",
@@ -1015,7 +1652,13 @@
           "sale_story": null,
           "valid_from": "2026-12-04T05:00:00+00:00",
           "valid_to": "2026-12-11T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI3MTEwMjcvMTc5NjM2NDgzMy9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTNNVEV3TWpjdk1UYzVOak0yTkRnek15OWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMTk2NzR9fX1dfQ__&Signature=cI0tFdNJbUpfZz-y4N1alCBKpZOV2EUyB6ScxjbhGrcglxlPTErU3ltWeQ~mptc8q7OFhb~kNHWuThjsYyVjAUDjgjh~lgfz99T8f1fdbkOPHBkEwvA5PtvyX-EqyAA~Au~3KiPzGftpPmGXGf18TSCxQaXZ-uQV~069VTHexJ91dbRzrdaYg-aCRUTzKTWJUmf~LNQE6~Mq1M9GDwom1iDJjyYyDQZIOt~OvPISSU3WzxdbmE7UFmlR3-MfEEtnkhSedM7xg66RQaBk7YgpIC9mZvv7EdYxx~JDZ62jAaG7vSDxSoQfrRxQjoZTD6y9B53rig1WYwyB2gU4jQGIlA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://f.wishabi.net/page_items/442711027/1796364833/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga"
+          ]
         },
         {
           "merchant": "Loblaws",
@@ -1030,7 +1673,13 @@
           "sale_story": "HOT PRICE",
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442228521/1795847365/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442228521/1795847365/extra_large.jpg",
+          "areas": [
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Loblaws",
@@ -1045,7 +1694,10 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjAwMDU4LzFiYmUwNzhjLWVhYWEtMTFmMS1iYWI4LTBhZWE3NWI4OGMyZS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpBd01EVTRMekZpWW1Vd056aGpMV1ZoWVdFdE1URm1NUzFpWVdJNExUQmhaV0UzTldJNE9HTXlaUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzEyMzU1MH19fV19&Signature=ByhHo~M9RzE0P8R7Y8LvEsEtYrJRNNYccoI-aDS7XwZV30~78xm2FkyNBfVMfbDAFpEBD3nu4S35b~dELssYaapPNKaMEwQ9nep6jUFsAf3p96A-d93mcbfOZnPdMLNuNuaBJLzgrtamUl3P4uDcuMHGDRTu5A6jV1ZvOYkzXuhyZavg4DY1VYvmXDTBNzbALQ0x3j26v-fzyACUpeuCGAw2AWqz782qVo2ZdehQ9dMa0xg1VyGo31GBafPMG~q5fzDS3I3K0f3ODqQV0fiq9tGiSBu6YeIwa49alIz5LsFyywfH-7WXX00hiGxt7DW5ARBAJI56IcgqHACLR0ZZSA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjAwMDU4LzFiYmUwNzhjLWVhYWEtMTFmMS1iYWI4LTBhZWE3NWI4OGMyZS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpBd01EVTRMekZpWW1Vd056aGpMV1ZoWVdFdE1URm1NUzFpWVdJNExUQmhaV0UzTldJNE9HTXlaUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzEyMzgyNX19fV19&Signature=dbU~npkqF~MjXMz~cXwR6d3YGZh9bhtfcIYohSKTLBUp66oM41noruAY0Mrm9bnSMSgtnRlsQzP8LOQcYxjxB8HeklKYDgXCoq83o~YdsQ3Cs0Y1XjmAIKlR0sgReapaNv7MHQiL9frioiC~N8IMtIX6MTxQ8~bXMCUGqSrHLx2uT3mkI1UAlCrqq7PpwjQUs9OF9Ir18FoZNxI2OSlXquMZRjMz2Krq~pnos-KKH0P-2WMlkpzq05sgUd5KmXxeRmCNQvhcNWOwetTO20tbGtVV6f2B~v6tTUGlcnbflDksQjxNPD-hALgokeSfSqaBWxZaWEbOFZ3SPTs70n67Og__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown"
+          ]
         },
         {
           "merchant": "Fortinos",
@@ -1060,7 +1712,11 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442230094/1795841138/extra_large.jpg"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjAxNDgxL2I1OTMzZjkwLWVhY2MtMTFmMS04MjFlLTkyY2YwNDNmNDJhZC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpBeE5EZ3hMMkkxT1RNelpqa3dMV1ZoWTJNdE1URm1NUzA0TWpGbExUa3lZMll3TkRObU5ESmhaQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzEwODIwNn19fV19&Signature=IF4tHP9PKLH5vxdKCM9RzuxWS6YM~1DqY2Nvq~tQGdj~755yXa3CMtlQUS~z~QSuh4CrqPLAkHVjd5PCT~CBWROb7OEhsI24961zmnqjl8k0CEaU4tx1D-8fQWudYc6cdC4CH6NIwc4Ukc9BgKvcvnGajgXw6eQY0SHNBP4ep-vttny~vifyQ3oxt3P-0SSQCV0Es3o6qhroiwQQ7qJFRWJaFELXRKDvDxy7o147tNyVUI6N0x6HbKtFFLZG3pOwME9-Qg8lBNejJsR8Enffckr3B4g58YL7BU2QpKkjga1u2KFfz8RWazIAX6OEd0CxGfFkzj2KMdliKwQq~PvUPw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown",
+            "north_york"
+          ]
         },
         {
           "merchant": "Farm Boy",
@@ -1075,7 +1731,14 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDIxOTgzMzAvMTc5NTg2MzA0My9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESXhPVGd6TXpBdk1UYzVOVGcyTXpBME15OWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcwNDU1MDR9fX1dfQ__&Signature=Mr4YW7RiDyOb-6BSxf9RlTE1EiCJQgZEJ2kuF03oez-fP-jVLrK~cEFLBkU1omZQL0We8qAgDYW2rmNzDAunMxB5p8ZkwcHAM0gaInn8qd~rpwnvT7Y3NdiY3laIvCYfVUM5x59Q8QibR4K0oqRd7RwJwPkWySeuRCB6r9FNLJo88OHaIpFpcESEAil89dE4i8DkzfC38bpjtM4DNXyjDYPYF6ujhnNEaYxzDZOHWLrHGg~TpW3-GmlTdFYrmoobagN8bKn0j0mDlycmuaa3S0ALz721GZrkbW6IyFk3LJhCt37n5PwLsgFqLD-halXkLkvHMSSwVStz7axna5BxFA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://f.wishabi.net/page_items/442198330/1795863043/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Oceans",
@@ -1090,7 +1753,10 @@
           "sale_story": null,
           "valid_from": "2026-12-04T05:00:00+00:00",
           "valid_to": "2026-12-11T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI3MzE5ODIvMTc5NjQwODUyMy9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTNNekU1T0RJdk1UYzVOalF3T0RVeU15OWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMDk2NjV9fX1dfQ__&Signature=PlVNXdie3zyCnHFbcSrdp~UdR2~WNMBfo~wwR4bFwZH7v4dO4xKUO6UV3A5QdPmOW2SLZA5u7HIUfkk~rFHhSgwPEnxywn37uWgByvmpr3WY8nwSiSEMx11nOpFi~a8qKaHYZg9A2hyaqV-Xfu-y1PthC80hm~TyHDdxWLVBnUSGuVGtgrkXCNtNW91i6g4PtWSq8nv7l6eK4rZyLhT-MjeELNHHBp5HawSKaOwa~6KeOLxhNBIKtZ46Y-GIlfa9s6KdO0~9zow9sNk0qpA1Ee3f7r7b8A4bQbFzs-So8HHtMmCviRujfndqSZXcKFCiRXEJoqAcATch018R4hqh8w__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI3MzE5ODIvMTc5NjQwODUyMy9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTNNekU1T0RJdk1UYzVOalF3T0RVeU15OWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMTYxNDR9fX1dfQ__&Signature=DJYIOneJLSuoIyDzVEKWChw5qltuhCFN2pEbTtPArriAfiO9-ESPEYlpi5V585-Ec2fMu1JkqqxgHcc2iybmKq~bcMUCu0ZzCuLsECfGsLX8Wnopa0k3A7m8PPCGjO3vpAGD8LOOwLUv06VfOBV4skhT7drOis6~N~mRiDbbHbuUxm-9XhQQtWkgPges3kegz48xFIWyS17sRODnBWoJ4U0Mqcbk~28xJy2lr3zQvWjWA74hwLBJNmozADLGGFOsLxJ1dQMMNG9fDIdpWbKHpqRd~T7-Jk72XPrKKr12qpUz-L91ZFWdQVH1rL0-7VS4rVkPo0t0xXjBWHsfEFevHw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "north_york"
+          ]
         },
         {
           "merchant": "No Frills",
@@ -1105,7 +1771,14 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NTk3MDA4LzY0ZWRmMWU0LWVhNzEtMTFmMS05MjE1LWFhNDAxOWNlZmQ0OC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTlRrM01EQTRMelkwWldSbU1XVTBMV1ZoTnpFdE1URm1NUzA1TWpFMUxXRmhOREF4T1dObFptUTBPQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzA4NTYxNX19fV19&Signature=cBRn3Rq6srxgiOwmcpKSi6vzUeSGHjVXOiaX4bvh8cNRj1dpFm2Np89dE6ec0dyAk0s4odnQ~pD0kFf21KbRQoET1c7banS-WHa4jFro8f5ZS9skoTEWzjKYt54-RpQSGcsuMowpmqEATBCqDUQQF3QCtUmGj9kfcKe4pXzESUPEVgt2L4DH4WmD2lcCZ6PJ6I~u5nrWY5YhemBfX2W5FPHeaE6CK0dx20a2hvEbuSFPN0DqaTNGxshdiQE8FIgy1PBLH4pWZkUvJLMvq5eJkmFr5~-fwHBsP6hwaAW-ufRg~8aIf1cLVzVcLewQ56LIr67~jkFQm4h6kPAZ8a2Rrg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NTk3MDA4LzY0ZWRmMWU0LWVhNzEtMTFmMS05MjE1LWFhNDAxOWNlZmQ0OC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTlRrM01EQTRMelkwWldSbU1XVTBMV1ZoTnpFdE1URm1NUzA1TWpFMUxXRmhOREF4T1dObFptUTBPQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzA3OTgzNH19fV19&Signature=MixTs49U3lAqNkac6vLHUEmybS~NLv6g0RVd3MKQcveREXgSWopRS52gD6b4WMsgRdpbw08oczayYh9-dzL1s25TKwa4lHUTr8dJKCamrNkS6EEcRXsMCjnnf32rGEjqyphFqIvDUa53lrsY8b3YW~XLG4dSRkOMm8swTj3BvwHBnTmETr8~rO1uW6PBoA6-Ju2p2GxaZYfNqCiNxHcvuB9H-cIXDZxCWXrTNIfDo89bznUvEZ1-bPyd1akspOYlWFPZ8~Tesk6XZjRdukYZOndpCarfSWQzPJBTPs2mfVJEGhOMsamW~vYH4nBPLCESts1UlFmYFt8URVBVrMBPIg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "No Frills",
@@ -1120,7 +1793,12 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442151385/1795823016/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442151385/1795823016/extra_large.jpg",
+          "areas": [
+            "north_york",
+            "scarborough",
+            "mississauga"
+          ]
         },
         {
           "merchant": "Food Basics",
@@ -1135,7 +1813,14 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442172301/1795854084/extra_large.jpg"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NTk4MDA3LzNkYWNlNjk2LWVhOGQtMTFmMS1hNDY0LTk2MmMwZDY2NTZjZi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTlRrNE1EQTNMek5rWVdObE5qazJMV1ZoT0dRdE1URm1NUzFoTkRZMExUazJNbU13WkRZMk5UWmpaaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzA4NzE0NX19fV19&Signature=i2axtvCim9UWl4VYxNKDQybCJGe1l2wqVRLI7POg2SLY7NOve8vq3d3rmAf-q9SyXoEDZjjlpeq6eH7xlp4KaXtzkpsn0VxXISTdGUqQh0BWKQcu39vY7cn-ND-Hisqo5ETZR0oTdpeuTASNGFNEOoTiPERhscHYjwear5-H6l3IQHWLde8GnMbIUjTG7dSec7~Fyi1awdLW-GK0RmlWejVKbZTk1msdoI9~6tSEBt6F1cfAuIUJK1vb0gAaIJYR-K88~cvzHI--1DHOsNLzn0nZdeAcvhbF8W6G3AWqFuu~xx3QijdVrrhtcSBGh48lHcWdQZMNAYMVnVBeaAILUg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Superstore",
@@ -1150,7 +1835,14 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NTk4NTM1L2E3ZTVhODc0LWVhOTAtMTFmMS04NWZkLWJhYzY4M2Q3NzcxNi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTlRrNE5UTTFMMkUzWlRWaE9EYzBMV1ZoT1RBdE1URm1NUzA0Tldaa0xXSmhZelk0TTJRM056Y3hOaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzA4MjQ1OH19fV19&Signature=qxsSCcM4kS-bZpzvXcs-EJSreD-xAeNkFIF6791VLCiEl43ZQ7xa~wn-u8vrmCmyR38rQoKqvBx80T6kmtckAnCTS7XlQQ~oxGhLcTKwDTzpsSRy4tF~oipmiyTBJSnnEHNNPTiXWSPvI-L-UxzMcf6Uhj54C9AjRNbv1I4TpsNbLZZwFWO0GWIsiTPlomgKde2kAPlG~Y-z-dPZybWkQo0v7RqABkNAjz8-NSqGVceg-d1eTA29bdK5Aq~-Die1xKqYGYDACB2~OSDUKtvncqcRLP-FpwYXKI6Y2gX6aWFPUH6SAGfIbDfdgV9ttwa7IdSuPha0YIimJBAe7IrlVw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://f.wishabi.net/page_items/442176438/1795808727/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Walmart",
@@ -1165,7 +1857,14 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442175468/1796103913/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442175468/1796103913/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Metro",
@@ -1180,7 +1879,36 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442253035/1796009489/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442253035/1796009489/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
+        },
+        {
+          "merchant": "Longo's",
+          "item_name": "Fresh Bagged Avocados",
+          "price": 4.99,
+          "raw_price": 4.99,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "unit_price": 4.99,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NTg4MTQ5L2FkY2YwOGY2LWU5MTUtMTFmMS04OWUzLTZhZWZiN2Y4YWEyYS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTlRnNE1UUTVMMkZrWTJZd09HWTJMV1U1TVRVdE1URm1NUzA0T1dVekxUWmhaV1ppTjJZNFlXRXlZUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzEyMzExOH19fV19&Signature=GhrTTXBnVrUD5O7aN9F7WdnxBvosWXMTWB72-OrVkjdANd2mO8ZuSdmG2ke7gE9mnZIZjmMuz-QuSv1CVh2ZXJyuGyscL8o~T-dukgNHwWSR~dEh0YzmSWaGuQVciBQeaVrO4Hp5vEfFEvzba9e549m~LmxG1ws5vsST65NIzHRlIEXUZ01s8ZpZogR~6Wc0TH~15da~5-ojxfFNGTu2AO6OadTFHv64tUT6UGfkM0L3hYst0oMT8sTHmLRhVuegKxU9bPHKjQu5mkUrJLETn5GmASMgvr8UpzbVY3HS4Gx6OJXu06tHiqDdpcLyTWhJr27AJxeyonaXTqqdw23sAQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         }
       ]
     },
@@ -1202,8 +1930,30 @@
         "sale_story": null,
         "valid_from": "2026-12-03T05:00:00+00:00",
         "valid_to": "2026-12-10T04:59:59+00:00",
-        "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI1NjcwMTgvMTc5NjI1MjQ0NS9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTFOamN3TVRndk1UYzVOakkxTWpRME5TOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMjM1NTR9fX1dfQ__&Signature=QNQeh-PN~NRRU5s95gbC6DT71YQGm62t4U-Zr64QKEgnNTJLNglwhvYeCuMK2E0O8VdCZ~m~7YFjFFNad9ZQPM7c-s11YRoBQ1NY2jzHt~ze8Xf3gCppc5fP9tDtrkP-YVoIXRB1l1RnkX3qAoG0LZ~Bteq-phPcyd7IY7vQCoeYOL6yFuQa-nA-d6aBuha4o8YZrNDnk5f05L59h5uhv-Xn031K6-raIV0Xkny-hTrbM4DPa175F-V6BjCvf26hsJf~DUEnJT80~cwHTFsLpdGRjETAe9ccbKL3mxXWxecUmqNQw6eMdQafL8TzCzQlFQ~nwl8RLLLf7oPgOrLr0g__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI1NjcwMTgvMTc5NjI1MjQ0NS9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTFOamN3TVRndk1UYzVOakkxTWpRME5TOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMjM4Mjh9fX1dfQ__&Signature=INlhyYQ1xL5MIcOTaEyVPUisnixNgmnHyCRkAj43l5Jz0eN9cPcoFZx8ObN~KrN8gmgDFg-qKJd-WX7S~yv0VWVB6gX30uRBZIBnYrzZ4N2bs8LwHGHGIJNDu1nW3rudmmzllKj1nKCdOIgstNOBJHJb7Wz82C1Kn5-PcC9ddOEuRoZpqfNQ0lpwyMt78zRKhAO-C9-6Fv2qPxkrFHEDmVQQov8LJ-lqUGzHmHL4560EGM1iM~OM~8jfcEstIfJjj33cpi1uYSr3VQw33eV5q2wz-ZUHaoPzl52KT7kYHN5UWzZHxldaHuTzhUNcledAcedZKRywm5napYMvcYhvlA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+        "areas": [
+          "downtown",
+          "north_york",
+          "scarborough",
+          "mississauga",
+          "markham"
+        ]
       },
+      "verdict": {
+        "code": "baseline",
+        "label": "First check",
+        "avg": null,
+        "low": null
+      },
+      "history": [
+        {
+          "date": "2026-12-06",
+          "price": 1.44,
+          "unit_price": 1.44,
+          "unit_label": "$/ea",
+          "merchant": "Food Basics"
+        }
+      ],
       "offers": [
         {
           "merchant": "Food Basics",
@@ -1218,7 +1968,14 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI1NjcwMTgvMTc5NjI1MjQ0NS9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTFOamN3TVRndk1UYzVOakkxTWpRME5TOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMjM1NTR9fX1dfQ__&Signature=QNQeh-PN~NRRU5s95gbC6DT71YQGm62t4U-Zr64QKEgnNTJLNglwhvYeCuMK2E0O8VdCZ~m~7YFjFFNad9ZQPM7c-s11YRoBQ1NY2jzHt~ze8Xf3gCppc5fP9tDtrkP-YVoIXRB1l1RnkX3qAoG0LZ~Bteq-phPcyd7IY7vQCoeYOL6yFuQa-nA-d6aBuha4o8YZrNDnk5f05L59h5uhv-Xn031K6-raIV0Xkny-hTrbM4DPa175F-V6BjCvf26hsJf~DUEnJT80~cwHTFsLpdGRjETAe9ccbKL3mxXWxecUmqNQw6eMdQafL8TzCzQlFQ~nwl8RLLLf7oPgOrLr0g__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI1NjcwMTgvMTc5NjI1MjQ0NS9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTFOamN3TVRndk1UYzVOakkxTWpRME5TOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMjM4Mjh9fX1dfQ__&Signature=INlhyYQ1xL5MIcOTaEyVPUisnixNgmnHyCRkAj43l5Jz0eN9cPcoFZx8ObN~KrN8gmgDFg-qKJd-WX7S~yv0VWVB6gX30uRBZIBnYrzZ4N2bs8LwHGHGIJNDu1nW3rudmmzllKj1nKCdOIgstNOBJHJb7Wz82C1Kn5-PcC9ddOEuRoZpqfNQ0lpwyMt78zRKhAO-C9-6Fv2qPxkrFHEDmVQQov8LJ-lqUGzHmHL4560EGM1iM~OM~8jfcEstIfJjj33cpi1uYSr3VQw33eV5q2wz-ZUHaoPzl52KT7kYHN5UWzZHxldaHuTzhUNcledAcedZKRywm5napYMvcYhvlA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Metro",
@@ -1233,7 +1990,14 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442253039/1796009492/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442253039/1796009492/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "T&T Supermarket",
@@ -1248,7 +2012,14 @@
           "sale_story": null,
           "valid_from": "2026-12-04T05:00:00+00:00",
           "valid_to": "2026-12-11T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442563720/1796254913/extra_large.jpg"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI1NjM3MjAvMTc5NjI1NDkxMy9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTFOak0zTWpBdk1UYzVOakkxTkRreE15OWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMDYxMjV9fX1dfQ__&Signature=hOsfjeY8EkMXNZlcCBlcv2qvOMeyuj91qD~SbmBbVtscuzgQtxaI0yvII3VKeEdZ1zSmSlPs78ewdQVPaCV4XSzk5oQSE~glxY7HRS4z4Hwxx-3-NZXCd4KYpXQgvaMWZDbAa508UKTpozj9bfitVLxLPWmBvcio85anK2ticDZpVHtlN-gac78pBo-gHlIlTC85obG1NN7abyC3tXVLpFCKCDLOTOX28-8ralFQB611JiWxj0YCyUP5PmzSFkdMlA6uFOZu7dpGwp01P-4-CovEhKh3~cQ6CZ-MABKpqUS5iz5UGmQ64FYXGyyfEKSP1sJHya6IonCvNzcIqeAq9g__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "FreshCo",
@@ -1263,7 +2034,14 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442147272/1795834540/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442147272/1795834540/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Sobeys",
@@ -1278,7 +2056,14 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/441963284/1795634299/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/441963284/1795634299/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Loblaws",
@@ -1293,7 +2078,14 @@
           "sale_story": null,
           "valid_from": "2026-11-26T05:00:00+00:00",
           "valid_to": "2027-07-01T03:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NTQ2NjQzLzcwZDU2YjkyLWU4MTctMTFmMS1hYTIzLTk2YTA5NzM1YjE5ZS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTlRRMk5qUXpMemN3WkRVMllqa3lMV1U0TVRjdE1URm1NUzFoWVRJekxUazJZVEE1TnpNMVlqRTVaUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzEwMDYzNn19fV19&Signature=nTZSP-2cW7crLYrKCASKredhazGEEEKF5FbhmeIjp3DgXI6ho-kUb3cthcaLlFDKSw~yEEX~KdninNiTEQX3hycIwWYWc4To9KPHDwvi0Lnxfvy9hfKbWdoJkkPJrdtd12zhHJ8k2wxVVPbjcP66GYApHeiB6ggaGzKUKmm5pj4j-DFLEptTiUse99WsfzZp4Ex-QGGobb5-pHrjR-FWz4jxPlOYzQ6yx0jKxTHuanW7Gmr6rZa3hnKf2wHv-6q4-hXUI5ifgz2JLJEct8xZvmDRW3rIQCyi65A7JqcSk9B~UJiJ00UYEBSPa5DvSvHAe1tWPLXM34Vj~RMJjRIfTw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://f.wishabi.net/page_items/441522549/1795534629/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         }
       ]
     },
@@ -1315,8 +2107,28 @@
         "sale_story": null,
         "valid_from": "2026-12-04T05:00:00+00:00",
         "valid_to": "2026-12-11T04:59:59+00:00",
-        "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI3MTEwMTMvMTc5NjM2NDgxOS9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTNNVEV3TVRNdk1UYzVOak0yTkRneE9TOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMjEwNTB9fX1dfQ__&Signature=rLpHaM-74unFW~9gVfJuFXz~bvNkrQf4SfRFvIz2vPlpuCIiqidTE5Q9AFAimpZQuInZvPOuwLVO75I~6zmzV2B8ZXog1Su2YQhU6EcmQbtAux3s-VDca9Zi84Q9PPJhpSKP1YdTGwnPD5A7ZK22ZnusG1OA~tfZWzT5ruw7wiuq1sRv4ZghOU7R7rmpab8vuogmmFHFhAWjeprVNiDlzSBnV1VrU45m~L9ItnXPRxzJZpiZIqxntvi5hKXQIF1AVAUWW9iygDPzI6jJs2x7d6cMc1UDbCe3Sm3em12BNdRTJldUn2whjE8nLwkQYnxIMmbIdxXWU0OsCnhk6VdvfQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI3MTEwMTMvMTc5NjM2NDgxOS9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTNNVEV3TVRNdk1UYzVOak0yTkRneE9TOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMjIyNTd9fX1dfQ__&Signature=kNlb2lhIfAMl3MhkO4o5iTTa0wmwsRdCJxVVnwKTc6BfTJd~VwBYmLnpjm5OCVUzz~YlqNuT~DWM5hebuRhHtvwb1qSahB63A3BSr8UA~-a4k9yAgklLxb1RIGPWra2bA2DlaWUJuWGW05liGMu-1Z4NLaay989uhzfj9jJ2c6CicaHwAVYT~Af6i8zfynWBEFhhg39AJw5fkrGoVeo~yoJq98sb6gqsPVO9Z5Jok4~kMzg9zedmEoYFa493TXZc6TDg3jO8m5McIGGIUzpSXQZo0RhVsMrZTq2K~glAoXlOnsRv9-e~k0AhP1ftVCKYMs8fq7aiKdsE03HaOBuDsw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+        "areas": [
+          "downtown",
+          "scarborough",
+          "mississauga"
+        ]
       },
+      "verdict": {
+        "code": "baseline",
+        "label": "First check",
+        "avg": null,
+        "low": null
+      },
+      "history": [
+        {
+          "date": "2026-12-06",
+          "price": 0.99,
+          "unit_price": 0.99,
+          "unit_label": "$/ea",
+          "merchant": "Oceans"
+        }
+      ],
       "offers": [
         {
           "merchant": "Oceans",
@@ -1331,7 +2143,12 @@
           "sale_story": null,
           "valid_from": "2026-12-04T05:00:00+00:00",
           "valid_to": "2026-12-11T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI3MTEwMTMvMTc5NjM2NDgxOS9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTNNVEV3TVRNdk1UYzVOak0yTkRneE9TOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMjEwNTB9fX1dfQ__&Signature=rLpHaM-74unFW~9gVfJuFXz~bvNkrQf4SfRFvIz2vPlpuCIiqidTE5Q9AFAimpZQuInZvPOuwLVO75I~6zmzV2B8ZXog1Su2YQhU6EcmQbtAux3s-VDca9Zi84Q9PPJhpSKP1YdTGwnPD5A7ZK22ZnusG1OA~tfZWzT5ruw7wiuq1sRv4ZghOU7R7rmpab8vuogmmFHFhAWjeprVNiDlzSBnV1VrU45m~L9ItnXPRxzJZpiZIqxntvi5hKXQIF1AVAUWW9iygDPzI6jJs2x7d6cMc1UDbCe3Sm3em12BNdRTJldUn2whjE8nLwkQYnxIMmbIdxXWU0OsCnhk6VdvfQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI3MTEwMTMvMTc5NjM2NDgxOS9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTNNVEV3TVRNdk1UYzVOak0yTkRneE9TOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMjIyNTd9fX1dfQ__&Signature=kNlb2lhIfAMl3MhkO4o5iTTa0wmwsRdCJxVVnwKTc6BfTJd~VwBYmLnpjm5OCVUzz~YlqNuT~DWM5hebuRhHtvwb1qSahB63A3BSr8UA~-a4k9yAgklLxb1RIGPWra2bA2DlaWUJuWGW05liGMu-1Z4NLaay989uhzfj9jJ2c6CicaHwAVYT~Af6i8zfynWBEFhhg39AJw5fkrGoVeo~yoJq98sb6gqsPVO9Z5Jok4~kMzg9zedmEoYFa493TXZc6TDg3jO8m5McIGGIUzpSXQZo0RhVsMrZTq2K~glAoXlOnsRv9-e~k0AhP1ftVCKYMs8fq7aiKdsE03HaOBuDsw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown",
+            "scarborough",
+            "mississauga"
+          ]
         },
         {
           "merchant": "Oceans",
@@ -1346,7 +2163,10 @@
           "sale_story": null,
           "valid_from": "2026-12-04T05:00:00+00:00",
           "valid_to": "2026-12-11T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI3MzE5NjEvMTc5NjQwODUwOC9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTNNekU1TmpFdk1UYzVOalF3T0RVd09DOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcwOTc5MDJ9fX1dfQ__&Signature=TTQ1IHGaK3exGWivrYovqACKWuRGRlC4XfigsWfrWvxKRLn7bTStshmb6ulzpTk1KgvvDFGmDFpKW6lNhPlXJ8FeHd3Bsx98n~tv39FYWYjxphKymRMNhEX3CjGpdvcxntk1LN-kBodfvWGl9h1yPGBF5QhfakwMY22-loHxXDTHfd23HTNGZUMVPlSZPN75q~9~48vYEwYjqx3WX5oXsIGuhB9fcZ9aKQoW4Cnj-BlbTIPa2hwtsJGyFPw6Bnk7sTs3G7Ah-rYGRvf90oxSc4T11zlyoGm9x9cK5SwkdSQ9iPYxqHPMrgsjHAfpaC8yh50sncU3jIfatUvtuDQRSg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI3MzE5NjEvMTc5NjQwODUwOC9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTNNekU1TmpFdk1UYzVOalF3T0RVd09DOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMTA2NTN9fX1dfQ__&Signature=ShC74mpy3L3dXUu8~pL1bGyXb7M04N2Q-LxdZ6AArQ2N98BdFBMeWvYtYn3h2k5E3A-h0Gbpo674wr2qU3B1J5LQfVfm-Ph6R0CnghAX0BjaffnEEPz6iz~Kvgy42n2DK2bCfsjKyXf5aS6mvExOEQ5hw0xD1etqg26-XBHPUlBFjoq3uKgLchh5hqrd1vx2P6Fmh46uV70JGPPfmabDQ6Zk9SUzthvZ9txEYUQWHvP62XK-wU5ZL9-8VLPMwjMgCyBgymiv6CmeDnEKoPZgf7nKt~VEnCgI-VFPU3hyN7jnW0lWs2ijytSBhGAAhK21yF0rFIeHg~PBtnfEPDwKSA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "north_york"
+          ]
         },
         {
           "merchant": "Loblaws",
@@ -1361,7 +2181,10 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442228150/1795847360/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442228150/1795847360/extra_large.jpg",
+          "areas": [
+            "downtown"
+          ]
         },
         {
           "merchant": "Fortinos",
@@ -1376,7 +2199,11 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjAxNDc0L2I2ZTU5YWQyLWVhY2MtMTFmMS1iZWZlLTIyNDc0NmRhOTIxMC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpBeE5EYzBMMkkyWlRVNVlXUXlMV1ZoWTJNdE1URm1NUzFpWldabExUSXlORGMwTm1SaE9USXhNQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzA3MDE4M319fV19&Signature=JmNrZijA6PGZkQXaA5CbGqVmOVmFk8We4IZbe1qNNRx3bEDb42boHzyUDQ8ha8rpxJX4azogxgsvqrqq5ed9kqq6p-7EO78q0iXggnqejImqJjZ5G8AkE2JZJhtqvg5o1GIJfuLnNwTcLmzIqTVEjXmJtrc7CDygtTJBfEN1-FFKWECmmLzexnrrrGr~3M1WAz~~K8dFy0dUkNnE9xoRyGz6ZBTW02xNZPDQdnxokJWN8O8XKphjMpFrQvFOmnvBQetTfLuD2kgiWx4t6XyXWVxWXZ-Xwt8JcjOqrMtUvtXFZkDRUVUtwSxgzfuFq6UupB8kB3nPCNMaW4nUUPxgHw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://f.wishabi.net/page_items/442230007/1795841135/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york"
+          ]
         },
         {
           "merchant": "Giant Tiger",
@@ -1391,7 +2218,14 @@
           "sale_story": null,
           "valid_from": "2026-12-02T05:00:00+00:00",
           "valid_to": "2026-12-09T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDIxNTAxMzMvMTc5NjEzOTYxMS9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESXhOVEF4TXpNdk1UYzVOakV6T1RZeE1TOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcwNzc3MjB9fX1dfQ__&Signature=GdqRDtbQ0c8fgRZO68QloAg~MBn-B~Eq9Seym84kMBI5ALeCo0-NPwkw~Cho8KhhamfbfJAvTbtat4nIx~FQ7yaL8rDuFyuFQdzNeCcTRhlIHDCzr2nan7Z0WYbycku-ZQkQf5cjyONW~AefpjrCSP8V6p7MmpKA7RSGw3mE9QGBpiKXpnMp5hLR~2pUfiQf-rkmYS-FDbgQO~o-6epjpE-W9o2zrkGE4LMrat656XFRSQ4T6HWJUHIRrJBmgj55UrtTqiakyZcZlQupdSAkmWuWHlUnoSYsjhQdu24gvBBGomL5ZmtuFbnizL3T69a4-KL95QfDnpb2RyjUqKcWCg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDIxNTAxMzMvMTc5NjEzOTYxMS9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESXhOVEF4TXpNdk1UYzVOakV6T1RZeE1TOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcwOTA4Nzd9fX1dfQ__&Signature=rPXXjtHNnlh-iGlhItJFclSMZeHxYJIfvOlOh0OqXgxOMqkJ9j9s6v01zBI5mXyE100E8DNkOQITrzzCHP~X5i3gj9mMSbsRDlM1MeafzgYJAb4kYt95pf-6lmHGOO6WCTnmv2mHWomEdU58FlXAiAYnZYaSWlnuq3N-2jgBIL6ATPCB9unoXHv1bv6fLztTmAKbaNdgANLvOcVx32dCkYquBI-0tKr1KJuZrQIUs~m~vg7uBmX9W9OU17wqZ4hexGYs7xK4BBWfeaNg9PBQeL4e1rpSzqQWXA11Y~gMXx-lY~wp4L4A0NPHZlaGIN2DBfb7IyjAhHaoEWJQ49GBIA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Fortinos",
@@ -1406,7 +2240,11 @@
           "sale_story": "First of the SEASON",
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjAxNDgxL2I5Zjg1YTY2LWVhY2MtMTFmMS04MjFlLTkyY2YwNDNmNDJhZC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpBeE5EZ3hMMkk1WmpnMVlUWTJMV1ZoWTJNdE1URm1NUzA0TWpGbExUa3lZMll3TkRObU5ESmhaQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzEyMzEwNX19fV19&Signature=YilksMLy6Pz1M~qrQMV0bV~4xXBk9NKhxeZTW1ChFmgT3ulzTN4tVyT851WBs0nILTa17CDObfFJcfmYWD2ypEmdAdN4CNvReSHYC5B12hR87JT8sM~3vUk3kdcJTPKVJuFwo4ZVhXfwWXbxLyNOl7Sn6yfNaeIYYTFp8pnGr8twggIUFEcuoGDFSfYuBbp1A6ZfnroLMGVfAVNYFhmVtsZJpQSFM-S~of45oRchG6PzGa5bAaItyZd~caIMcwvm0yW9GhilIjNllmdzLMeFL7Hc4QNdSY0oj46h2kZ8jWlTsnfedpVXEuVXQSwhVxN8E1Xt4LonGVfT~c8c3q3AVg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://f.wishabi.net/page_items/442230086/1795841130/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york"
+          ]
         },
         {
           "merchant": "Loblaws",
@@ -1421,7 +2259,10 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDIyMjgxODIvMTc5NTg0NzM1Ni9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESXlNamd4T0RJdk1UYzVOVGcwTnpNMU5pOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMjM1NTd9fX1dfQ__&Signature=em5n0cfT78LV9lCsnZURS4cS23vmh39~cGdTExkTfOOfjOxyOmxPZmEBm1ZQjKdqLPukqXDx-T0FPFAz3uItHQKHf-An1pF5auPC6WlhtJA52GiGKDIBar0-2ZDothI8gp8aUI5VPa4Yrfbl0ALkhP7Z2lsv3pHzA2ASVbHg6yjYTOk98TfeKzFaDHA1vf05tvcQ51rNNkfQf5s6WqsH2Uh-AVD4pN7o0JHDDGlxAjZclxgRn9MryABWYszwYpRHpTn8HWcROb6zGxBGYNe2RcBuk7ZbbIx1SSiyiHIRg~atuDXLZ9MhDh7tqqY-PkPhIDOLJKiHOFFpjmiXL7jv2Q__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://f.wishabi.net/page_items/442228182/1795847356/extra_large.jpg",
+          "areas": [
+            "downtown"
+          ]
         },
         {
           "merchant": "Fortinos",
@@ -1436,7 +2277,11 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjAxNDgxL2JjYjFiNWZlLWVhY2MtMTFmMS04MjFlLTkyY2YwNDNmNDJhZC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpBeE5EZ3hMMkpqWWpGaU5XWmxMV1ZoWTJNdE1URm1NUzA0TWpGbExUa3lZMll3TkRObU5ESmhaQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzEyMzU1N319fV19&Signature=LMCd-T5f2wYckjb3lUqMX-1iIN0fjUxlPrU3YzYhKB~IU7bQhpqKFDNvXlSMSQ1x8zjuHGxfXlWN0tAvuDar9zyPHJkdMMtyRCFICZJgRDNoBieQvAJa19-UcJlmy7fog-VltBo5GRrsEp5~9V~gPktR9MhTeOxJznQIivXxuT2UcYq4kGHC6e67hNnjGebpm2ZWwP6T8faDUGJfce7zIVzg80X-M5VURykdfo5dERPJwld05KHe-HuZMkKrQJULtBqmske4pDT9iJZOr~IRxHou5MMnBXMmWlhMoR0lCMtwfAh-A3ifEOdozJI67F7T8hqcwXQlwOWwr3aFk7RbLw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://f.wishabi.net/page_items/442230087/1795841131/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york"
+          ]
         },
         {
           "merchant": "No Frills",
@@ -1451,7 +2296,13 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442151062/1795823010/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442151062/1795823010/extra_large.jpg",
+          "areas": [
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Superstore",
@@ -1466,7 +2317,14 @@
           "sale_story": "SAVE 37%",
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442176432/1795808723/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442176432/1795808723/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Farm Boy",
@@ -1481,7 +2339,14 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442198331/1795863044/extra_large.jpg"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDIxOTgzMzEvMTc5NTg2MzA0NC9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESXhPVGd6TXpFdk1UYzVOVGcyTXpBME5DOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcwODA5MTV9fX1dfQ__&Signature=CQjqS-DNkoEukZSyXDIKIq5s9H4gWYjAgk6QjKhA8EoSz2e3AjjJsRDR484ByOra4ABuYmDngKepsT9~gvR-oEvOFLwwW9OnRkakIeSM4cZTN5C5JzzFMjH~rqu~Ugylk3868fZslk18mXYorJxZWAlD2kLFspIveAZ-e04PDdYi7-eepuoR-0EJf7smbesIt7wMxTh78IGeiq~2H7fSVqpZcNyaDJb53M2oOjK5IfTtW-DJs9EwQwe7Y~4EodEfEwjSsD7CR1aIDf3BqrsYCIf6g7S2n8ushTmpFo3pSU0JET9aGQO1n6ck-cDM4kaKlUqK2MckaSm~NRioCZVWEA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Walmart",
@@ -1496,7 +2361,68 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NTg5NTQ1L2UwZDY2NjNhLWU5NDMtMTFmMS1iNTI4LTE2M2M4M2JlY2VhZS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTlRnNU5UUTFMMlV3WkRZMk5qTmhMV1U1TkRNdE1URm1NUzFpTlRJNExURTJNMk00TTJKbFkyVmhaUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzA4MjMwMH19fV19&Signature=YgPH4jaEdKxNyDhqsLoyDxijl5-VB-T~VywyoJF1wEBHB7RRrNL2ZPLBQydUDPzWAWVbEuGGnx2Ag4RQ8xMsivygXPpwVfYP6VcWTsMgbHp104LhsxcwLko2j2zXBM~1-JbAeTlM9-ZDJ9Bz5UhMEV5bFepzLV76L7Fkkl7ne771d1UtlHzfqUGHux0wXaKc47YQ7mmiBAMwmhUCQCfTo19oE5US1ANsgs5BINsRm83M64ysdlPo-BtAC5WxoJidAqCAMdYgQWevV~FiEp-DIjovBoKjY6B7~fMik-VRMau3u6j-5AvNzWz0swCoMPZH35SZxIfm9f4AdY0jEwVPhA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NTg5NTQ1L2UwZDY2NjNhLWU5NDMtMTFmMS1iNTI4LTE2M2M4M2JlY2VhZS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTlRnNU5UUTFMMlV3WkRZMk5qTmhMV1U1TkRNdE1URm1NUzFpTlRJNExURTJNMk00TTJKbFkyVmhaUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzA2NjU5MX19fV19&Signature=XE-sGg5CCeIh~z8-rs-DJfe3RLAi3-87HAZQQJide88K29DqtI4AjgpbbFaKHi0SDrZb9saLC-VA~uOuJ4QTvVYiOqr~WVcbip99C6~ksi9qc4jB0zgd2PV7pQSDFE4MPbJzZzUp60H~peb9MnQc0m55x~GKaf1lC0V-A6gTyEZfhr5bt4jXT4vpJxcalhR7H~qq-LUPH5GQe2SToFWKXilNNoDwDVo6Da2279TW-gq7RWLmi0RylV83g59F05ZNdSWawnlr~Xw~8fwS~HSXe9kTesbZ9jouctzd~Ewt6HGrPWMrDhohiCXIqF8M0vkdTM6TVs9vwVsHzsiSrAZsug__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "north_york"
+          ]
+        },
+        {
+          "merchant": "Loblaws",
+          "item_name": "FARMER'S MARKET\u2122 SPARTAN, GALA OR AMBROSIA APPLES, 4 LB",
+          "price": 5.5,
+          "raw_price": 5.5,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "unit_price": 3.03,
+          "unit_label": "$/kg",
+          "is_flyer": true,
+          "sale_story": "SAVE 39%",
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442228308/1795847365/extra_large.jpg",
+          "areas": [
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
+        },
+        {
+          "merchant": "Loblaws",
+          "item_name": "ORGANIC PINK LADY APPLES",
+          "price": 3.49,
+          "raw_price": 3.49,
+          "pre_price_text": null,
+          "post_price_text": "lb",
+          "unit_price": 3.49,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442228193/1795847365/extra_large.jpg",
+          "areas": [
+            "downtown"
+          ]
+        },
+        {
+          "merchant": "Fortinos",
+          "item_name": "ORGANIC PINK LADY APPLES",
+          "price": 3.49,
+          "raw_price": 3.49,
+          "pre_price_text": null,
+          "post_price_text": "lb",
+          "unit_price": 3.49,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442230097/1795841141/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york"
+          ]
         }
       ]
     },
@@ -1518,8 +2444,30 @@
         "sale_story": null,
         "valid_from": "2026-12-04T05:00:00+00:00",
         "valid_to": "2026-12-11T04:59:59+00:00",
-        "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI1NjM4NTkvMTc5NjI1NDkxMS9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTFOak00TlRrdk1UYzVOakkxTkRreE1TOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMjA0MTB9fX1dfQ__&Signature=re5bmhm69xJep0W4DUnMBFcZnQAYqju0u49P6-nPumsZqzaFFR09nFZM1S-aB2JrOasBcxaM76hGSZVd62DLQq5MAc-dyq~8hbD5dzLWm6gA9myQwVEkuNQfvZSZMV~LAI85AaFysg0jWpKGwL7JWtZ4iFI4znFhgWdQDUhzQ5unJK7Ijl9HxeR3jYo7PtS-qD1LIymmXVb0G4xBeGylF-k0pb48s5JKIeOvLMtpHc8UcTA4zYR43utR-8vI2wGsUMz4sw9~~eLyN6Hcsob4jOsR2u2-jaugA4naUS8WZ33CWnlgNFnL0wp6ZEBlmj6F8skUdeeqAfBN0mQkiTi01w__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI1NjM4NTkvMTc5NjI1NDkxMS9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTFOak00TlRrdk1UYzVOakkxTkRreE1TOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMDUxNTZ9fX1dfQ__&Signature=Osf0AsiauVMtUuV1Lx~0ajf63KBsIlmjIxAKH11pOMDZEaWsIDaH0mC7CUnplP4Y2J8f~8iDIPXtVjWppMck~0uKuQ~zteS6mFeUQc3IO1CZ0MD46UQqj09PhdcqCAXidpXa36ydEHsC5DIIaxMjVP8cq3Nf4e0o3PZtSQ7clnAFjzwg3Ff3NRtvn8IjpRPwBol1vPm48b~6rbZpIVoKSm3d~mKGPDUQwY2dNN~2q2rX08ClBi7OxK4fCdXfNfHV9d3zG46rFWwICT4X~iFV4~RrwRnhkf4t5R4ZQmywMv~bcncR49hmQ56RQMNondAz8RvN3sJy2QPvoi6oaqUpMA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+        "areas": [
+          "downtown",
+          "north_york",
+          "scarborough",
+          "mississauga",
+          "markham"
+        ]
       },
+      "verdict": {
+        "code": "baseline",
+        "label": "First check",
+        "avg": null,
+        "low": null
+      },
+      "history": [
+        {
+          "date": "2026-12-06",
+          "price": 20.97,
+          "unit_price": 2.57,
+          "unit_label": "$/kg",
+          "merchant": "T&T Supermarket"
+        }
+      ],
       "offers": [
         {
           "merchant": "T&T Supermarket",
@@ -1534,7 +2482,14 @@
           "sale_story": null,
           "valid_from": "2026-12-04T05:00:00+00:00",
           "valid_to": "2026-12-11T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI1NjM4NTkvMTc5NjI1NDkxMS9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTFOak00TlRrdk1UYzVOakkxTkRreE1TOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMjA0MTB9fX1dfQ__&Signature=re5bmhm69xJep0W4DUnMBFcZnQAYqju0u49P6-nPumsZqzaFFR09nFZM1S-aB2JrOasBcxaM76hGSZVd62DLQq5MAc-dyq~8hbD5dzLWm6gA9myQwVEkuNQfvZSZMV~LAI85AaFysg0jWpKGwL7JWtZ4iFI4znFhgWdQDUhzQ5unJK7Ijl9HxeR3jYo7PtS-qD1LIymmXVb0G4xBeGylF-k0pb48s5JKIeOvLMtpHc8UcTA4zYR43utR-8vI2wGsUMz4sw9~~eLyN6Hcsob4jOsR2u2-jaugA4naUS8WZ33CWnlgNFnL0wp6ZEBlmj6F8skUdeeqAfBN0mQkiTi01w__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI1NjM4NTkvMTc5NjI1NDkxMS9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTFOak00TlRrdk1UYzVOakkxTkRreE1TOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMDUxNTZ9fX1dfQ__&Signature=Osf0AsiauVMtUuV1Lx~0ajf63KBsIlmjIxAKH11pOMDZEaWsIDaH0mC7CUnplP4Y2J8f~8iDIPXtVjWppMck~0uKuQ~zteS6mFeUQc3IO1CZ0MD46UQqj09PhdcqCAXidpXa36ydEHsC5DIIaxMjVP8cq3Nf4e0o3PZtSQ7clnAFjzwg3Ff3NRtvn8IjpRPwBol1vPm48b~6rbZpIVoKSm3d~mKGPDUQwY2dNN~2q2rX08ClBi7OxK4fCdXfNfHV9d3zG46rFWwICT4X~iFV4~RrwRnhkf4t5R4ZQmywMv~bcncR49hmQ56RQMNondAz8RvN3sJy2QPvoi6oaqUpMA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Superstore",
@@ -1549,7 +2504,14 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442176474/1795808721/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442176474/1795808721/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Oceans",
@@ -1564,7 +2526,12 @@
           "sale_story": "save: $5.00",
           "valid_from": "2026-12-04T05:00:00+00:00",
           "valid_to": "2026-12-11T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI3MTA5OTEvMTc5NjM2NDgyMC9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTNNVEE1T1RFdk1UYzVOak0yTkRneU1DOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMjM1NjF9fX1dfQ__&Signature=RXYXNeiiNFKCL65I0D~LvXKOVzGVM8LZp1n-xLQkU7LHSP6~vfegtlPXVdi5L7rIihAuITANyjc6R~iEG~DAETbpY85turxM2RwWP8mE5RJcYKFxxIuUQaBStXPuf2lj0GIVuTiwI4B6-lqPAONj855a1O5fLx9Fl9AaudgK0bfnh6cbFwdIyJ65~iyEw9R6bWhUdYQAZq1rQYiRqNiRFA8hgck6xaKMfCq6YZodr5S5ONiLcqRNRqE-JWrGmnINVDlBnn6TlgF1qAs73PWgorzsv8KVqPfLAqXaBFBYWPFN7yOqoX8S32vpY70kHbRZOHvRovU2WztxVl8csJYmYQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI3MTA5OTEvMTc5NjM2NDgyMC9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTNNVEE1T1RFdk1UYzVOak0yTkRneU1DOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMTk1NDd9fX1dfQ__&Signature=cbZhmqoOXP3GW~BYNoePj3s56gbi-9Zlamjbob4Eptm-j4xx16Ggiy1KQZwN-xBWewJ1CCPweOdlGkUeQOlV0RJSEZ5kuVJ-zVggsDRJnjLHI2D4dQFSIbN9A1JQoTkVqZWoJ~OC2ltjjkHFyJ04y2sqCYdJ34rtJj5U5v3mqN~8WVhu2WU0BElTv0nt5shfeJqu~Zeyj6Brwm5j4r7LmaW8koELfnBXo0Yzf0iyiAJ~xITp8Q4MJGX9mZPnItBhUijDI4Ay0maPlBlWm9gFGWSij8c9ohsrN~e5wQL690932sIYvJkgtLSxyOuoK2oHW3nTXWLHXap-30S2~YyeJA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown",
+            "scarborough",
+            "mississauga"
+          ]
         }
       ]
     },
@@ -1586,8 +2553,30 @@
         "sale_story": null,
         "valid_from": "2026-11-12T05:00:00+00:00",
         "valid_to": "2026-12-10T04:59:59+00:00",
-        "image_url": "https://f.wishabi.net/page_items/439971790/1794182134/extra_large.jpg"
+        "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NDY5MjM5LzQxMGU3MDA0LWRhNzgtMTFmMS1hOGU5LTcyOTAwMjI3NjBiNi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTkRZNU1qTTVMelF4TUdVM01EQTBMV1JoTnpndE1URm1NUzFoT0dVNUxUY3lPVEF3TWpJM05qQmlOaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzA3MDA4NX19fV19&Signature=iBMDrqie-Tk01f8DwaxOl8y2ye4~pldjiJcRGihCj-I9pvqPxQSu~BYu3J2nJZRQv2N4db2L-HadOW8fQD-kY-qcwEeXBEzAhyVd1qOwRgruPvsL7V-3gSHPppX~GSb1ITp3gzdPMR5htkZVgPZyYL2W3HBSG8Nb-o~82esj8GteEQDlDeMaTBY8qW4tLQsAB7obwDtY~WCEvya5vHCDDrCWjBKMBGYn0sT8Ao08e87HRNmPC67o6s93dE07IFyt~49UExBV3U6H7zJ~JMzLWviZt-dklKQivYYldbQJJ4yHMWRorr5UOqnTHY5pq7BbbluB~CbDwkZ9Ol9M3g0SKg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+        "areas": [
+          "downtown",
+          "north_york",
+          "scarborough",
+          "mississauga",
+          "markham"
+        ]
       },
+      "verdict": {
+        "code": "baseline",
+        "label": "First check",
+        "avg": null,
+        "low": null
+      },
+      "history": [
+        {
+          "date": "2026-12-06",
+          "price": 6.49,
+          "unit_price": 6.49,
+          "unit_label": "$/ea",
+          "merchant": "Metro"
+        }
+      ],
       "offers": [
         {
           "merchant": "Metro",
@@ -1602,7 +2591,14 @@
           "sale_story": null,
           "valid_from": "2026-11-12T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/439971790/1794182134/extra_large.jpg"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NDY5MjM5LzQxMGU3MDA0LWRhNzgtMTFmMS1hOGU5LTcyOTAwMjI3NjBiNi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTkRZNU1qTTVMelF4TUdVM01EQTBMV1JoTnpndE1URm1NUzFoT0dVNUxUY3lPVEF3TWpJM05qQmlOaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzA3MDA4NX19fV19&Signature=iBMDrqie-Tk01f8DwaxOl8y2ye4~pldjiJcRGihCj-I9pvqPxQSu~BYu3J2nJZRQv2N4db2L-HadOW8fQD-kY-qcwEeXBEzAhyVd1qOwRgruPvsL7V-3gSHPppX~GSb1ITp3gzdPMR5htkZVgPZyYL2W3HBSG8Nb-o~82esj8GteEQDlDeMaTBY8qW4tLQsAB7obwDtY~WCEvya5vHCDDrCWjBKMBGYn0sT8Ao08e87HRNmPC67o6s93dE07IFyt~49UExBV3U6H7zJ~JMzLWviZt-dklKQivYYldbQJJ4yHMWRorr5UOqnTHY5pq7BbbluB~CbDwkZ9Ol9M3g0SKg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "FreshCo",
@@ -1617,7 +2613,14 @@
           "sale_story": "SAVE 34%",
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442147229/1795834540/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442147229/1795834540/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "FreshCo",
@@ -1632,7 +2635,11 @@
           "sale_story": "SAVE 34%",
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NTk2ODI0Lzk3OGY4MTYyLWVhNmMtMTFmMS1iZjJhLTVlMjIwMWViYWQxZC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTlRrMk9ESTBMemszT0dZNE1UWXlMV1ZoTm1NdE1URm1NUzFpWmpKaExUVmxNakl3TVdWaVlXUXhaQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzA3NzYwOH19fV19&Signature=R3XIBNxdBI-43j5LxeZVXEYaigdDICS5CrDmGrPdjXtlKVNtLk8NbYRtnO4XCEhHHBkv7ssC3TP4tC50P7NSzTI1sTwfKGlPEiwlyNgEFSKHvBO4MM8Qg-BsCicKlu57cKb6tSoszhIe8~qboC3oZLvboC4jCOXH49V1OLwT5N37gxe7H5CYYHAD4vHrqRtx44xv6kMpJsBtWBxH~3dpCwuW1BhMrxaqlighU9nHpEh15n2-Z2d4SGFNt-En4JwHes4AM9qzlwmxUooVNGME8zPJeZVMyWhCT0106fMBdRfCoxxCW3olQkV1VerqVKVALGTpuavfInEZl3W1hrxc6g__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NTk2ODI0Lzk3OGY4MTYyLWVhNmMtMTFmMS1iZjJhLTVlMjIwMWViYWQxZC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTlRrMk9ESTBMemszT0dZNE1UWXlMV1ZoTm1NdE1URm1NUzFpWmpKaExUVmxNakl3TVdWaVlXUXhaQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzEwNTQwNn19fV19&Signature=oArHyFzKt4-U6jXqB25KGVGBskPU9oahIGuLQvh~JOStsR7FD3WyeTL-LCgrNngqUBoWl8AvJDMDQb~Zudu-czosPQ021PblPZwnPt2de9aar99QDqVxHNAW-bzdySC5h3YACm9tNWYgQA3qkRrbJRq~DwKmxeWe8YIJWYAbxKeLIt4OdDczxOmdwO7a4T79bkrF4RPtLP~FVmOeOFs6xqASO3UBXPbz8c3D2w1X1iWjIMWzLy9kGKqEBkCGOk8dZocl0R2j7TqLd53ZrS4ZnhSKkqC-SU5IazjVZJVNw56-39hYLq8UVawGfOJwDxkxxhzv6CwBmqHZ0EmuWGSe3Q__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "scarborough",
+            "mississauga"
+          ]
         },
         {
           "merchant": "Metro",
@@ -1647,7 +2654,13 @@
           "sale_story": null,
           "valid_from": "2026-11-25T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NTM4NjM2LzA4Y2I4ZTdjLWU2NDctMTFmMS05NTYxLThlZDRkYTQxNDAzMS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTlRNNE5qTTJMekE0WTJJNFpUZGpMV1UyTkRjdE1URm1NUzA1TlRZeExUaGxaRFJrWVRReE5EQXpNUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzEwMDAzN319fV19&Signature=LVxyUnCJUxvw84QBLe04VUWyi1E0NAUDzoOH55B3gj8eVHPkWfCtP4yNd8oLzSHojwVD6lzOIWVnhGLrWG8tda0AC~SGx1YAFytQ8zVYjfT-Gj631wMomi~YWjgrtuOs42kVCrs8cGXBle1lGmsFcsc1bMQ50ogsFUQwcNAPCTMxiHAR-pjav63vkjseD5uh~mNYJ6xCTUVqEhnBzKHDXKxOOwuVGO3PXFdhnP2ah3pR80QBXivjW5m8MjszIzwvYjb6TyHvcywuPW0TyebwFqUQSj7rSqCi4Uf7WJKy9COTOATerfBb58wF1Lp1WxG-DDnj5PmY8srCIrilTafIFg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NTM4NjM2LzA4Y2I4ZTdjLWU2NDctMTFmMS05NTYxLThlZDRkYTQxNDAzMS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTlRNNE5qTTJMekE0WTJJNFpUZGpMV1UyTkRjdE1URm1NUzA1TlRZeExUaGxaRFJrWVRReE5EQXpNUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzExMjE4M319fV19&Signature=E7uA4Xlguxgg6fRGocYmlOVAK6hTioZ4ZS3WeNSMqNIzJM6iITA0SlE8JOO05DqfapOl7RZqHeLuTciid6I70sZmjVwZk5R3gPuVUtuhy73BO4CS4C3aoI029E3GOlVDiY78sYYNuC6cexuim3SE4bavwE~g8298KHDOzlUf6pe5jakacUQbLgr5uE7EHDHUhLyZZjtkEj5SJR1o8qhi1VZNdsBQVctfQ6YKfjqgqzB~4yybYTcXn~KmY5jgUUj0UfLfzYYW~u2Jtrxv6hCkHas8gAeOYRFkXaZcsbJM5OC0Cn7BXV8BVyd-7t5jYWmOOrTtwv2lZ69b3FlJ8bZzzg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "markham"
+          ]
         },
         {
           "merchant": "Superstore",
@@ -1662,7 +2675,14 @@
           "sale_story": "SAVE 1.00",
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442177837/1796105588/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442177837/1796105588/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "No Frills",
@@ -1677,7 +2697,13 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442151185/1795823004/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442151185/1795823004/extra_large.jpg",
+          "areas": [
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Shoppers Drug Mart",
@@ -1692,7 +2718,14 @@
           "sale_story": null,
           "valid_from": "2026-12-05T05:00:00+00:00",
           "valid_to": "2026-12-11T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442317192/1796089449/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442317192/1796089449/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Superstore",
@@ -1707,7 +2740,14 @@
           "sale_story": "SAVE 3.00",
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442176535/1795808729/extra_large.jpg"
+          "image_url": "https://f.wishabi.net/page_items/442176535/1795808729/extra_large.jpg",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Fortinos",
@@ -1722,7 +2762,11 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDIyMjk4NzAvMTc5NTg0MTE4MS9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESXlNams0TnpBdk1UYzVOVGcwTVRFNE1TOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMjI2OTF9fX1dfQ__&Signature=qJCpo5HjgB9-CjAy4iEFCIhB9gVmHGuPu-9h9gMVge6L4JSdPDXqg~ZfGPTcx4e4zg9UEDE1GzcPkZ3H5rQ0m6bKgnOZnicC-SO5iso9Coq4Ob36lv4E1hyfRn1U8uoas5q03BzXWbqCR~glSq5-dLNuKE8IifFdV9vvz5XISC2t~xKCp0MXjCW~dWSE0InJza5jtKD-N3ogV8QySbiUn3PUjzCuKjYwxe3vS6wqFnySCLnvolZ~d7szxHWBj1ysa2ytR9OgkTQxPmbZOnTEmqpJI1EgFh4n2EeZfd-8Ssr-3YEOrOx2yXWwLpb6j8UFkWd~SsJkclcNCeCKnXFR5Q__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDIyMjk4NzAvMTc5NTg0MTE4MS9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESXlNams0TnpBdk1UYzVOVGcwTVRFNE1TOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMjMxODd9fX1dfQ__&Signature=Z27DbEDcouwGMR8Z5k98TDdeoDpp8N7IW5wMLiUceTMNclZXIm36gVKPRXhue1lRVOqG56OzF296EkGpUcodUWqmARmhrNE39f3UilcJ~dl1kbvLJdL58qh18xU7cMY778RKSmlThfUZ-xU3KDkwFXuxVjp7hOqErCRwL8we1XyYV~VN7reDue6I1jVJkco4RuqIj8s4UZaCA7ilG8UZ4UWp9GC0SkFmp22tQy~9e6VlZtbwKKZdNINo5FAj-dRm8D~AMa7OHavUlb9CGqTwWuu-6vIrJBdotDinXz-pNPGsvjgFak-IQtbsE4niv7S3nEVPOLicJtpoXMzELPMYww__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown",
+            "north_york"
+          ]
         },
         {
           "merchant": "No Frills",
@@ -1737,7 +2781,10 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NTk3MDI4LzY2MmFkMDIyLWVhNzEtMTFmMS05ZTY0LWE2OTM0Y2I4MTQ1NC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTlRrM01ESTRMelkyTW1Ga01ESXlMV1ZoTnpFdE1URm1NUzA1WlRZMExXRTJPVE0wWTJJNE1UUTFOQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzEyMzAwNH19fV19&Signature=I0YrWx3DzHIaPQn5Khb4UBXvGKe1rwyS~qZLO7ogj1lRBKf0kChPPZ9FELd1h9jAl2AoTMesgS1pxJ2Ye6P2mxTEWcs~NVLMrqF~wegLmij0obFgGhAsupPOtI4b8Lz7iAgoiQcTKKBLevMHKhLDzzsULhW6by~T~leKyxqSzsd1c~25uISCakiH4ThvO5z0sSFksq5wwL-R6ZXZsYyTfiTP~hZO2Ik23ZFMx2dnVjGs3eIc7hXp2v8WcJzHFeh7seu603kB6VPTE34-PKD7qLYTWOvG91w42hb6Xlr1XvXQUsNs6~HRxQOp2zLuz~0bniab3mpliP7tU8dQY0zqTA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://f.wishabi.net/page_items/442151342/1795823016/extra_large.jpg",
+          "areas": [
+            "north_york"
+          ]
         },
         {
           "merchant": "Loblaws",
@@ -1752,7 +2799,14 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-24T04:59:59+00:00",
-          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjE0Nzg2L2Y4NTc1Nzc4LWVkYzctMTFmMS04MjA3LWU2NjEzMWIwN2NhMy94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpFME56ZzJMMlk0TlRjMU56YzRMV1ZrWXpjdE1URm1NUzA0TWpBM0xXVTJOakV6TVdJd04yTmhNeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzA4MDE2MH19fV19&Signature=dCQ5kgZltK73edL9pU3Ts0gH5dwGdVVeOu1H56Om0Clxxwvy8kjViJc5hLSpx7056WUBkA0Q21PMUwr-dzrDaT9XghXXeMxNJM7n8Dsblruy2kdynTM9ENsmL9TYWRc29E7D-Bd-ErzTY6YOnWhVNqI5IeVwCTUmVZnXp22SsxxUsExXpnz36eRYoJ0ShiatOeKH3luKclhNIUxdzwLbHhElBLWZZNKH5a6jCxBovNoHYlNoGH0Sn6Ecx3iS3mmqtJZCsBiCTGtnWIOIPb7~8nPEI01mdFdvsIK6p-ys5khjCuwbZCJS2vXsondUKkmq~lwYPLXBzIRvYA5mS3UDaw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjE0Nzg2L2Y4NTc1Nzc4LWVkYzctMTFmMS04MjA3LWU2NjEzMWIwN2NhMy94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpFME56ZzJMMlk0TlRjMU56YzRMV1ZrWXpjdE1URm1NUzA0TWpBM0xXVTJOakV6TVdJd04yTmhNeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzA4OTk3NH19fV19&Signature=Makj3WCNKwqBzszdsx1l9TbbFWJG7NMv8wI2cpclmYOH204KPq8aUv3xrbfwkD5MIGVhpAjM88pl6dob1AvNfVHgCMAk72RF6fg458KTQO9UXQIsh8c7dlgmVZK6W3XCJjAr984q2F9dZ1DQads23kEi~8Mga-Yut~2WQlB1mXzNfhc-ml9kldnpRIxAQBiaZFd5jpVaal1OYkWC8d0vni~Yxb2uF3aMhsBVjLoqMs8~gzGCmofSszKlckxTnpIO6ueulRQsYfDUEegXs5OspwUcU4nYDBJvBJXxhoA5DT~-xFJtj4qdv0IYJ-RFcuQI9n0cJG9jMGdSHujrk9zRtQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         },
         {
           "merchant": "Superstore",
@@ -1767,7 +2821,32 @@
           "sale_story": null,
           "valid_from": "2026-12-03T05:00:00+00:00",
           "valid_to": "2026-12-10T04:59:59+00:00",
-          "image_url": "https://f.wishabi.net/page_items/442176467/1795808724/extra_large.jpg"
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NTk4NTQxL2E0ODQ3M2VhLWVhOTAtMTFmMS05M2EyLTllZmVlOGQzZDIyMS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTlRrNE5UUXhMMkUwT0RRM00yVmhMV1ZoT1RBdE1URm1NUzA1TTJFeUxUbGxabVZsT0dRelpESXlNUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzExMzc4NH19fV19&Signature=qkE1yZ1xPHcrcXuznyrHt9CrK4e1zq~YTehmKYEAGREaII2m7vaTN8iEZZOabxnU1zjgEJa0HyxRMtCCPf~17Q3qtH0VbKE3uwR-B9Vdwex2Fb~4fOGPJ2cyx4JAPVWlkUn6ptBDjxEHuq1w25~gv-onD2lbPP7zxjZjCqsi0WMXwOt6qYaQP7SmnxwB2UzVjQE4DU7JSoJF0e-GLUC5UtIq6KgMcIUaMOY-3c8BhlO3HqNZYYpTnn7SBBTNptKLCgY4tOrJfLv3~t2sk48LLYixh-zeTW2FECWWH2Ad7s3zk4e746MYIoVevVCCPsspor311Qx6Ndoeg486JDxoAQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "north_york"
+          ]
+        },
+        {
+          "merchant": "Longo's",
+          "item_name": "Melchiorri D.O.P. Umbria L'Intenditore Extra Virgin Olive Oil",
+          "price": 24.99,
+          "raw_price": 24.99,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "unit_price": 24.99,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": "SAVE $5",
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NTg4MTY1L2E4NGIwOWNhLWU5MTUtMTFmMS05MzgwLTJlYjNkNzBmMDM5Ni94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTlRnNE1UWTFMMkU0TkdJd09XTmhMV1U1TVRVdE1URm1NUzA1TXpnd0xUSmxZak5rTnpCbU1ETTVOaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzEyMTY4Mn19fV19&Signature=QxvoCq2rmPl52u-VCfMKAEqzQzwjUEc3IOzn9Yd89URg7EcKq1CKbnrDdcH1O40i7br14af-sAGe0N9GSmjbTDi3HR0aYYx6YoQyO1U9S94wNkjl3VRC2rKBP-hyBXXdot36v~HX-5Imy6XksRUFz~UhKC9Ad4-k5e5Lt6TMz9PxSXqkJjfN9GyCBmfw10wFqxdOfe5HZ8tted0jJHOxS4XXWZriPBIAgM0Dy3EO-Xw2io4pvtIzSNfjtFZgNuW9xdcbj-KOGKIfoqFLCPO5IeAUeg0z3Tsg0zgHUJXUH~Jo2Nch16gR4RKNp7Ij9jTL~cTzWBiGZt1X3OU5e55nJw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400",
+          "areas": [
+            "downtown",
+            "north_york",
+            "scarborough",
+            "mississauga",
+            "markham"
+          ]
         }
       ]
     }
@@ -1875,6 +2954,37 @@
       ]
     },
     {
+      "merchant": "Longo's",
+      "matched_items": 6,
+      "total_price": 72.94,
+      "items": [
+        {
+          "staple": "Large Eggs (12 pk)",
+          "price": 3.99
+        },
+        {
+          "staple": "Chicken Breast",
+          "price": 9.99
+        },
+        {
+          "staple": "Lean Ground Beef",
+          "price": 5.99
+        },
+        {
+          "staple": "Atlantic Salmon",
+          "price": 22.99
+        },
+        {
+          "staple": "Avocados",
+          "price": 4.99
+        },
+        {
+          "staple": "Olive Oil",
+          "price": 24.99
+        }
+      ]
+    },
+    {
       "merchant": "Food Basics",
       "matched_items": 5,
       "total_price": 26.87,
@@ -1898,6 +3008,33 @@
         {
           "staple": "Broccoli",
           "price": 1.44
+        }
+      ]
+    },
+    {
+      "merchant": "Oceans",
+      "matched_items": 5,
+      "total_price": 26.96,
+      "items": [
+        {
+          "staple": "Large Eggs (12 pk)",
+          "price": 5.99
+        },
+        {
+          "staple": "Atlantic Salmon",
+          "price": 9.99
+        },
+        {
+          "staple": "Avocados",
+          "price": 1.0
+        },
+        {
+          "staple": "Apples",
+          "price": 0.99
+        },
+        {
+          "staple": "Jasmine Rice",
+          "price": 8.99
         }
       ]
     },
@@ -2006,25 +3143,25 @@
       ]
     },
     {
-      "merchant": "Oceans",
+      "merchant": "FreshCo",
       "matched_items": 4,
-      "total_price": 20.97,
+      "total_price": 28.72,
       "items": [
         {
-          "staple": "Atlantic Salmon",
-          "price": 9.99
+          "staple": "Chicken Breast",
+          "price": 7.88
         },
         {
-          "staple": "Avocados",
-          "price": 1.0
+          "staple": "Lean Ground Beef",
+          "price": 9.88
         },
         {
-          "staple": "Apples",
-          "price": 0.99
+          "staple": "Broccoli",
+          "price": 2.99
         },
         {
-          "staple": "Jasmine Rice",
-          "price": 8.99
+          "staple": "Olive Oil",
+          "price": 7.97
         }
       ]
     },
@@ -2071,52 +3208,6 @@
         {
           "staple": "Broccoli",
           "price": 3.49
-        }
-      ]
-    },
-    {
-      "merchant": "FreshCo",
-      "matched_items": 4,
-      "total_price": 30.84,
-      "items": [
-        {
-          "staple": "Chicken Breast",
-          "price": 10.0
-        },
-        {
-          "staple": "Lean Ground Beef",
-          "price": 9.88
-        },
-        {
-          "staple": "Broccoli",
-          "price": 2.99
-        },
-        {
-          "staple": "Olive Oil",
-          "price": 7.97
-        }
-      ]
-    },
-    {
-      "merchant": "Longo's",
-      "matched_items": 4,
-      "total_price": 42.96,
-      "items": [
-        {
-          "staple": "Large Eggs (12 pk)",
-          "price": 3.99
-        },
-        {
-          "staple": "Chicken Breast",
-          "price": 9.99
-        },
-        {
-          "staple": "Lean Ground Beef",
-          "price": 5.99
-        },
-        {
-          "staple": "Atlantic Salmon",
-          "price": 22.99
         }
       ]
     },

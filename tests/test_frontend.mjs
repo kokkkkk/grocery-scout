@@ -23,7 +23,7 @@ new vm.Script(scriptCode);
 
 const elements = {};
 const ctx = vm.createContext({
-  window: { localStorage: { getItem: () => "[]", setItem() {} } },
+  window: { localStorage: { getItem: () => "", setItem() {}, removeItem() {} } },
   document: {
     getElementById: (id) => {
       if (!elements[id]) elements[id] = { innerHTML: "", textContent: "", value: "" };
@@ -43,15 +43,22 @@ const ctx = vm.createContext({
 });
 
 vm.runInContext(
-  scriptCode + "\n;globalThis._exp = { computeBasketRanking, renderDeals, setDealData(d){ dealData = d; } };",
+  scriptCode + "\n;globalThis._exp = { computeBasketRanking, resolveAreaFromPostal, renderDeals, setDealData(d){ dealData = d; } };",
   ctx
 );
 
-const { computeBasketRanking, renderDeals, setDealData } = ctx._exp;
+const { computeBasketRanking, resolveAreaFromPostal, renderDeals, setDealData } = ctx._exp;
+assert.equal(resolveAreaFromPostal("M5V 2T6").id, "downtown");
+assert.equal(resolveAreaFromPostal("M2N5S2").id, "north_york");
+assert.equal(resolveAreaFromPostal("M1P 4P5").id, "scarborough");
+assert.equal(resolveAreaFromPostal("L5B 3C2").id, "mississauga");
+assert.equal(resolveAreaFromPostal("L3R 0B8").id, "markham");
+
 const ranking = Array.from(computeBasketRanking(deals.staples, new Set()));
 assert.ok(ranking.length > 0, "Expected non-empty GTA store ranking");
 setDealData(deals);
 renderDeals();
+assert.ok(elements.topDealsGrid.innerHTML.includes("deal-highlight"), "Expected rendered top deal cards");
 assert.ok(elements.stapleGrid.innerHTML.includes("staple-card"), "Expected rendered staple cards");
 
 console.log("ALL GROCERY SCOUT FRONTEND TESTS PASSED!");

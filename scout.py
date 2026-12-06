@@ -13,13 +13,15 @@ import requests
 
 FLIPP_SEARCH_URL = "https://backflipp.wishabi.com/flipp/items/search"
 DEFAULT_POSTAL_CODE = "M5V2T6"
-DEFAULT_GTA_POSTAL_CODES: list[str] = [
-    "M5V2T6",  # Downtown Toronto
-    "M2N5S2",  # North York
-    "M1P4P5",  # Scarborough
-    "L5B3C2",  # Mississauga / Etobicoke
-    "L3R0B8",  # Markham / York Region
+GTA_AREAS: list[dict] = [
+    {"id": "downtown", "label": "Downtown Toronto", "postal": "M5V2T6"},
+    {"id": "north_york", "label": "North York", "postal": "M2N5S2"},
+    {"id": "scarborough", "label": "Scarborough", "postal": "M1P4P5"},
+    {"id": "mississauga", "label": "Mississauga / Etobicoke", "postal": "L5B3C2"},
+    {"id": "markham", "label": "Markham / York Region", "postal": "L3R0B8"},
 ]
+POSTAL_TO_AREA: dict[str, str] = {a["postal"]: a["id"] for a in GTA_AREAS}
+DEFAULT_GTA_POSTAL_CODES: list[str] = [a["postal"] for a in GTA_AREAS]
 
 # Major Toronto / GTA grocery chains we prioritize
 GTA_GROCERS: dict[str, str] = {
@@ -240,13 +242,14 @@ def fetch_flipp_offers_multi(
     postal_codes: list[str],
     delay_seconds: float = 0.2,
 ) -> list[dict]:
-    """Fetch and merge deduplicated GTA flyer offers across multiple postal codes."""
+    """Fetch and merge deduplicated GTA flyer offers across multiple postal codes, tagging areas."""
     codes = parse_postal_codes(postal_codes)
     merged: list[dict] = []
-    seen: set[tuple] = set()
+    by_key: dict[tuple, dict] = {}
     last_err: Optional[Exception] = None
 
     for idx, code in enumerate(codes):
+        area_id = POSTAL_TO_AREA.get(code, code[:3].lower())
         try:
             offers = fetch_flipp_offers(query, postal_code=code)
         except Exception as e:
@@ -255,10 +258,14 @@ def fetch_flipp_offers_multi(
             continue
         for offer in offers:
             dedupe_key = (offer["merchant"], str(offer["item_name"]).lower(), offer["price"])
-            if dedupe_key in seen:
+            if dedupe_key in by_key:
+                if area_id not in by_key[dedupe_key]["areas"]:
+                    by_key[dedupe_key]["areas"].append(area_id)
                 continue
-            seen.add(dedupe_key)
-            merged.append(offer)
+            tagged = dict(offer)
+            tagged["areas"] = [area_id]
+            by_key[dedupe_key] = tagged
+            merged.append(tagged)
         if delay_seconds > 0 and idx < len(codes) - 1:
             time.sleep(delay_seconds)
 
@@ -315,32 +322,85 @@ def build_item_key(postal_code: str, query: str) -> str:
     return f"GTA|{fsa}|{norm_q}"
 
 
+def load_price_history(history_json: str) -> dict[str, list[dict]]:
+    if not history_json or not os.path.exists(history_json):
+        return {}
+    try:
+        with open(history_json, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        if isinstance(data, dict) and isinstance(data.get("staples"), dict):
+            return data["staples"]
+    except Exception as e:
+        print(f"[Warn] Could not load history from {history_json}: {e}")
+    return {}
+
+
+def update_price_history(
+    history: dict[str, list[dict]],
+    staple_name: str,
+    best_offer: Optional[dict],
+    week_date: str,
+    max_weeks: int = 52,
+) -> tuple[dict, list[dict]]:
+    """Evaluate deal verdict against past weeks and append/update this week's snapshot."""
+    existing = list(history.get(staple_name) or [])
+    past_points = [p for p in existing if p.get("date") != week_date]
+    past_prices = [
+        float(p["unit_price"] if p.get("unit_price") is not None else p["price"])
+        for p in past_points
+        if p.get("price") is not None
+    ]
+
+    if not best_offer:
+        return {"code": "none", "label": "No flyer deal", "avg": None, "low": None}, existing[-max_weeks:]
+
+    metric = float(best_offer["unit_price"] if best_offer.get("unit_price") is not None else best_offer["price"])
+    verdict = evaluate_deal_verdict(metric, past_prices)
+    point = {
+        "date": week_date,
+        "price": best_offer["price"],
+        "unit_price": best_offer.get("unit_price"),
+        "unit_label": best_offer.get("unit_label"),
+        "merchant": best_offer["merchant"],
+    }
+    updated = (past_points + [point])[-max_weeks:]
+    history[staple_name] = updated
+    return verdict, updated
+
+
 def run_weekly_scout(
     postal_code: Optional[str] = None,
     output_json: str = "docs/latest-deals.json",
     postal_codes: Optional[list[str]] = None,
+    history_json: str = "docs/price-history.json",
 ):
-    """Fetch weekly Toronto GTA flyer deals across one or more postal codes and write snapshot JSON."""
+    """Fetch weekly Toronto GTA flyer deals across one or more postal codes and write snapshot + trend history."""
     codes = parse_postal_codes(postal_codes if postal_codes is not None else postal_code)
-    checked_at = datetime.now(timezone.utc).isoformat()
+    now = datetime.now(timezone.utc)
+    checked_at = now.isoformat()
+    week_date = now.strftime("%Y-%m-%d")
+    history = load_price_history(history_json)
     results = []
 
     for staple in DEFAULT_TORONTO_STAPLES:
         try:
             offers = fetch_flipp_offers_multi(staple["query"], postal_codes=codes)
             best = offers[0] if offers else None
+            verdict, staple_history = update_price_history(history, staple["name"], best, week_date)
             results.append({
                 "name": staple["name"],
                 "query": staple["query"],
                 "category": staple["category"],
                 "item_key": build_item_key(codes[0] if len(codes) == 1 else "ALL", staple["query"]),
                 "cheapest": best,
-                "offers": offers[:12],
+                "verdict": verdict,
+                "history": staple_history[-12:],
+                "offers": offers[:15],
             })
             if best:
                 print(
                     f"[OK] {staple['name']}: {best['merchant']} ${best['price']:.2f} "
-                    f"({best['unit_price']:.2f} {best['unit_label']}) — {len(offers)} GTA offers"
+                    f"({best['unit_price']:.2f} {best['unit_label']}) [{verdict['label']}] — {len(offers)} GTA offers"
                 )
             else:
                 print(f"[Info] {staple['name']}: 0 matching GTA flyer offers this week")
@@ -352,6 +412,7 @@ def run_weekly_scout(
         "region": "Toronto (GTA)",
         "postal_code": ", ".join(codes),
         "postal_codes": codes,
+        "areas": GTA_AREAS,
         "updated_at": checked_at,
         "staples": results,
         "basket_ranking": compute_basket_summary(results),
@@ -361,6 +422,13 @@ def run_weekly_scout(
     with open(output_json, "w", encoding="utf-8") as f:
         json.dump(payload, f, indent=2)
     print(f"[Done] Wrote {len(results)} staples ({len(codes)} postal codes) to {output_json}")
+
+    if history_json:
+        os.makedirs(os.path.dirname(history_json) or ".", exist_ok=True)
+        with open(history_json, "w", encoding="utf-8") as f:
+            json.dump({"updated_at": checked_at, "staples": history}, f, indent=2)
+        print(f"[Done] Updated price history in {history_json}")
+
     return payload
 
 

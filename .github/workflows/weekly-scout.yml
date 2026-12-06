@@ -23,5 +23,5 @@ jobs:
         run: |
           git config user.name "grocery-scout-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add docs/latest-deals.json
+          git add docs/latest-deals.json docs/price-history.json
           git diff --cached --quiet || (git commit -m "chore: update weekly Toronto GTA flyer deals" && git push)
