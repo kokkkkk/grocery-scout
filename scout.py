@@ -44,21 +44,43 @@ GTA_GROCERS: dict[str, str] = {
     "shoppers drug mart": "Shoppers Drug Mart",
     "rexall": "Rexall",
     "giant tiger": "Giant Tiger",
+    "healthy planet": "Healthy Planet",
 }
 
 DEFAULT_TORONTO_STAPLES: list[dict] = [
+    # Dairy & Eggs
     {"name": "Large Eggs (12 pk)", "query": "large eggs", "category": "Dairy & Eggs"},
     {"name": "Milk (2L / 4L)", "query": "milk 4L", "category": "Dairy & Eggs"},
     {"name": "Butter (454g)", "query": "butter 454g", "category": "Dairy & Eggs"},
+    {"name": "Greek Yogurt", "query": "greek yogurt", "category": "Dairy & Eggs"},
+    {"name": "Cheddar Cheese", "query": "cheddar cheese", "category": "Dairy & Eggs"},
+    # Meat & Seafood
     {"name": "Chicken Breast", "query": "chicken breast", "category": "Meat & Seafood"},
+    {"name": "Chicken Thighs", "query": "chicken thighs", "category": "Meat & Seafood"},
     {"name": "Lean Ground Beef", "query": "ground beef", "category": "Meat & Seafood"},
+    {"name": "Pork Chops", "query": "pork chops", "category": "Meat & Seafood"},
     {"name": "Atlantic Salmon", "query": "salmon fillet", "category": "Meat & Seafood"},
+    {"name": "Bacon", "query": "bacon", "category": "Meat & Seafood"},
+    {"name": "Tofu", "query": "tofu", "category": "Meat & Seafood"},
+    # Produce
     {"name": "Strawberries", "query": "strawberries", "category": "Produce"},
+    {"name": "Blueberries", "query": "blueberries", "category": "Produce"},
+    {"name": "Bananas", "query": "bananas", "category": "Produce"},
     {"name": "Avocados", "query": "avocados", "category": "Produce"},
     {"name": "Broccoli", "query": "broccoli", "category": "Produce"},
     {"name": "Apples", "query": "apples", "category": "Produce"},
-    {"name": "Jasmine Rice", "query": "jasmine rice", "category": "Pantry"},
-    {"name": "Olive Oil", "query": "olive oil", "category": "Pantry"},
+    {"name": "Tomatoes", "query": "tomatoes", "category": "Produce"},
+    {"name": "Baby Spinach", "query": "spinach", "category": "Produce"},
+    # Pantry & Bakery
+    {"name": "Jasmine Rice", "query": "jasmine rice", "category": "Pantry & Bakery"},
+    {"name": "Olive Oil", "query": "olive oil", "category": "Pantry & Bakery"},
+    {"name": "Pasta", "query": "pasta", "category": "Pantry & Bakery"},
+    {"name": "Bread", "query": "bread", "category": "Pantry & Bakery"},
+    {"name": "Oatmeal / Oats", "query": "oats", "category": "Pantry & Bakery"},
+    {"name": "Coffee", "query": "coffee", "category": "Pantry & Bakery"},
+    # Household
+    {"name": "Paper Towels", "query": "paper towel", "category": "Household"},
+    {"name": "Laundry Detergent", "query": "laundry detergent", "category": "Household"},
 ]
 
 
@@ -178,40 +200,46 @@ def fetch_flipp_offers(query: str, postal_code: str = DEFAULT_POSTAL_CODE) -> li
 
     offers = []
     seen = set()
-    for item in data.get("items") or []:
-        if not isinstance(item, dict):
-            continue
-        merchant = normalize_merchant(item.get("merchant_name"))
-        if not merchant:
-            continue
-        name = str(item.get("name") or "").strip()
-        if not name:
-            continue
-        eff_price = parse_effective_price(item.get("current_price"), item.get("pre_price_text"))
-        if eff_price is None:
-            continue
 
-        unit_price, unit_label = normalize_unit_price(eff_price, name, item.get("post_price_text"))
-        dedupe_key = (merchant, name.lower(), eff_price)
-        if dedupe_key in seen:
-            continue
-        seen.add(dedupe_key)
+    def _collect(raw_items, is_ecom: bool = False):
+        for item in raw_items or []:
+            if not isinstance(item, dict):
+                continue
+            merchant = normalize_merchant(item.get("merchant_name") or item.get("merchant"))
+            if not merchant:
+                continue
+            name = str(item.get("name") or "").strip()
+            if not name:
+                continue
+            eff_price = parse_effective_price(item.get("current_price"), item.get("pre_price_text"))
+            if eff_price is None:
+                continue
 
-        offers.append({
-            "merchant": merchant,
-            "item_name": name,
-            "price": eff_price,
-            "raw_price": float(item["current_price"]),
-            "pre_price_text": item.get("pre_price_text"),
-            "post_price_text": item.get("post_price_text"),
-            "unit_price": unit_price,
-            "unit_label": unit_label,
-            "is_flyer": item.get("item_type") != "ecom",
-            "sale_story": item.get("sale_story") or None,
-            "valid_from": item.get("valid_from"),
-            "valid_to": item.get("valid_to"),
-            "image_url": item.get("clean_image_url") or item.get("clipping_image_url"),
-        })
+            unit_price, unit_label = normalize_unit_price(eff_price, name, item.get("post_price_text"))
+            dedupe_key = (merchant, name.lower(), eff_price)
+            if dedupe_key in seen:
+                continue
+            seen.add(dedupe_key)
+
+            offers.append({
+                "merchant": merchant,
+                "item_name": name,
+                "price": eff_price,
+                "raw_price": float(item["current_price"]),
+                "original_price": float(item["original_price"]) if item.get("original_price") else None,
+                "pre_price_text": item.get("pre_price_text"),
+                "post_price_text": item.get("post_price_text"),
+                "unit_price": unit_price,
+                "unit_label": unit_label,
+                "is_flyer": (not is_ecom) and (item.get("item_type") != "ecom"),
+                "sale_story": item.get("sale_story") or None,
+                "valid_from": item.get("valid_from"),
+                "valid_to": item.get("valid_to"),
+                "image_url": item.get("clean_image_url") or item.get("clipping_image_url") or item.get("image_url"),
+            })
+
+    _collect(data.get("items"), is_ecom=False)
+    _collect(data.get("ecom_items"), is_ecom=True)
 
     # Sort by normalized unit_price first, then raw price
     offers.sort(key=lambda o: (o["unit_price"] if o["unit_price"] is not None else 999999, o["price"]))

@@ -454,7 +454,9 @@
             const badge = getVerdictBadge(s, offers);
             const spark = renderSparkline(s.history);
             const inBasket = myBasket.has(s.name);
-            const validLabel = best && best.valid_to ? `Until ${formatShortDate(best.valid_to)}` : "This week's flyer";
+            const validLabel = best && best.is_flyer === false
+              ? "Online shelf price"
+              : (best && best.valid_to ? `Flyer until ${formatShortDate(best.valid_to)}` : "This week's flyer");
             const histText = s.verdict && s.verdict.avg != null
               ? `Avg $${Number(s.verdict.avg).toFixed(2)} · Low $${Number(s.verdict.low).toFixed(2)}${s.verdict.weeks_tracked ? ` (${s.verdict.weeks_tracked} wks)` : ""}`
               : (s.verdict && s.verdict.weeks_tracked ? `Price history tracked (${s.verdict.weeks_tracked} wk${s.verdict.weeks_tracked === 1 ? "" : "s"})` : "");
