@@ -39,3 +39,31 @@ def test_compute_basket_summary():
     assert ranking[0]["merchant"] == "No Frills"
     assert ranking[0]["matched_items"] == 2
     assert ranking[0]["total_price"] == 9.38
+
+
+def test_parse_postal_codes():
+    assert scout.parse_postal_codes(None) == scout.DEFAULT_GTA_POSTAL_CODES
+    assert scout.parse_postal_codes("m5v 2t6, M2N5S2, m5v2t6") == ["M5V2T6", "M2N5S2"]
+    assert scout.parse_postal_codes(["M1P4P5", "L5B3C2"]) == ["M1P4P5", "L5B3C2"]
+    assert scout.parse_postal_codes("invalid") == scout.DEFAULT_GTA_POSTAL_CODES
+
+
+def test_fetch_flipp_offers_multi_merges_and_dedupes(monkeypatch):
+    def fake_fetch(query, postal_code):
+        if postal_code == "M5V2T6":
+            return [
+                {"merchant": "No Frills", "item_name": "Large Eggs 12 pk", "price": 3.49, "unit_price": 0.29, "unit_label": "$/ea"},
+                {"merchant": "Metro", "item_name": "Large Eggs 12 pk", "price": 4.99, "unit_price": 0.42, "unit_label": "$/ea"},
+            ]
+        if postal_code == "L3R0B8":
+            return [
+                {"merchant": "No Frills", "item_name": "Large Eggs 12 pk", "price": 3.49, "unit_price": 0.29, "unit_label": "$/ea"},
+                {"merchant": "T&T Supermarket", "item_name": "Large Eggs 12 pk", "price": 3.29, "unit_price": 0.27, "unit_label": "$/ea"},
+            ]
+        raise RuntimeError("transient network error")
+
+    monkeypatch.setattr(scout, "fetch_flipp_offers", fake_fetch)
+    merged = scout.fetch_flipp_offers_multi("large eggs", ["M5V2T6", "L3R0B8", "L5B3C2"], delay_seconds=0)
+    assert len(merged) == 3
+    assert merged[0]["merchant"] == "T&T Supermarket"
+    assert [o["merchant"] for o in merged] == ["T&T Supermarket", "No Frills", "Metro"]

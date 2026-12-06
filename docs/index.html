@@ -297,7 +297,14 @@
         dealData = await res.json();
         const pb = document.getElementById("postalBadge");
         const ub = document.getElementById("updatedBadge");
-        if (pb && dealData.postal_code) pb.textContent = `Postal: ${dealData.postal_code}`;
+        if (pb) {
+          if (Array.isArray(dealData.postal_codes) && dealData.postal_codes.length > 1) {
+            pb.textContent = `GTA: ${dealData.postal_codes.map(c => c.slice(0, 3)).join(" · ")}`;
+            pb.title = `Merged GTA postal codes: ${dealData.postal_codes.join(", ")}`;
+          } else if (dealData.postal_code) {
+            pb.textContent = `Postal: ${dealData.postal_code}`;
+          }
+        }
         if (ub && dealData.updated_at) ub.textContent = `Updated ${formatShortDate(dealData.updated_at)}`;
         renderDeals();
       } catch (err) {

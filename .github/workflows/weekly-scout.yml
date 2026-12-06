@@ -18,7 +18,7 @@ jobs:
         with:
           python-version: "3.11"
       - run: pip install -r requirements.txt
-      - run: python scout.py M5V2T6
+      - run: python scout.py M5V2T6,M2N5S2,M1P4P5,L5B3C2,L3R0B8
       - name: Commit updated weekly GTA deals
         run: |
           git config user.name "grocery-scout-bot"

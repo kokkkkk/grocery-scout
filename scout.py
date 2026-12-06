@@ -13,6 +13,13 @@ import requests
 
 FLIPP_SEARCH_URL = "https://backflipp.wishabi.com/flipp/items/search"
 DEFAULT_POSTAL_CODE = "M5V2T6"
+DEFAULT_GTA_POSTAL_CODES: list[str] = [
+    "M5V2T6",  # Downtown Toronto
+    "M2N5S2",  # North York
+    "M1P4P5",  # Scarborough
+    "L5B3C2",  # Mississauga / Etobicoke
+    "L3R0B8",  # Markham / York Region
+]
 
 # Major Toronto / GTA grocery chains we prioritize
 GTA_GROCERS: dict[str, str] = {
@@ -209,6 +216,59 @@ def fetch_flipp_offers(query: str, postal_code: str = DEFAULT_POSTAL_CODE) -> li
     return offers
 
 
+def parse_postal_codes(raw) -> list[str]:
+    """Parse a string or iterable of Canadian postal codes (with or without internal spaces)."""
+    if raw is None:
+        return list(DEFAULT_GTA_POSTAL_CODES)
+    if isinstance(raw, str):
+        text = raw
+    else:
+        text = ",".join(str(item or "") for item in raw)
+
+    codes: list[str] = []
+    seen: set[str] = set()
+    for match in re.findall(r"[A-Z]\d[A-Z]\s*\d[A-Z]\d", text.upper()):
+        code = re.sub(r"\s+", "", match)
+        if code not in seen:
+            seen.add(code)
+            codes.append(code)
+    return codes or list(DEFAULT_GTA_POSTAL_CODES)
+
+
+def fetch_flipp_offers_multi(
+    query: str,
+    postal_codes: list[str],
+    delay_seconds: float = 0.2,
+) -> list[dict]:
+    """Fetch and merge deduplicated GTA flyer offers across multiple postal codes."""
+    codes = parse_postal_codes(postal_codes)
+    merged: list[dict] = []
+    seen: set[tuple] = set()
+    last_err: Optional[Exception] = None
+
+    for idx, code in enumerate(codes):
+        try:
+            offers = fetch_flipp_offers(query, postal_code=code)
+        except Exception as e:
+            last_err = e
+            print(f"[Warn] Postal {code} failed for '{query}': {type(e).__name__}: {e}")
+            continue
+        for offer in offers:
+            dedupe_key = (offer["merchant"], str(offer["item_name"]).lower(), offer["price"])
+            if dedupe_key in seen:
+                continue
+            seen.add(dedupe_key)
+            merged.append(offer)
+        if delay_seconds > 0 and idx < len(codes) - 1:
+            time.sleep(delay_seconds)
+
+    if not merged and last_err is not None:
+        raise last_err
+
+    merged.sort(key=lambda o: (o["unit_price"] if o["unit_price"] is not None else 999999, o["price"]))
+    return merged
+
+
 def evaluate_deal_verdict(current_price: float, past_prices: list[float]) -> dict:
     """Classify a weekly flyer price as All-Time Low, Real Deal, Typical, or Above Typical."""
     if not past_prices:
@@ -255,22 +315,27 @@ def build_item_key(postal_code: str, query: str) -> str:
     return f"GTA|{fsa}|{norm_q}"
 
 
-def run_weekly_scout(postal_code: str = DEFAULT_POSTAL_CODE, output_json: str = "docs/latest-deals.json"):
-    """Fetch weekly Toronto GTA flyer deals for default staples and write snapshot JSON (+ optional Supabase)."""
+def run_weekly_scout(
+    postal_code: Optional[str] = None,
+    output_json: str = "docs/latest-deals.json",
+    postal_codes: Optional[list[str]] = None,
+):
+    """Fetch weekly Toronto GTA flyer deals across one or more postal codes and write snapshot JSON."""
+    codes = parse_postal_codes(postal_codes if postal_codes is not None else postal_code)
     checked_at = datetime.now(timezone.utc).isoformat()
     results = []
 
     for staple in DEFAULT_TORONTO_STAPLES:
         try:
-            offers = fetch_flipp_offers(staple["query"], postal_code=postal_code)
+            offers = fetch_flipp_offers_multi(staple["query"], postal_codes=codes)
             best = offers[0] if offers else None
             results.append({
                 "name": staple["name"],
                 "query": staple["query"],
                 "category": staple["category"],
-                "item_key": build_item_key(postal_code, staple["query"]),
+                "item_key": build_item_key(codes[0] if len(codes) == 1 else "ALL", staple["query"]),
                 "cheapest": best,
-                "offers": offers[:8],
+                "offers": offers[:12],
             })
             if best:
                 print(
@@ -279,13 +344,14 @@ def run_weekly_scout(postal_code: str = DEFAULT_POSTAL_CODE, output_json: str = 
                 )
             else:
                 print(f"[Info] {staple['name']}: 0 matching GTA flyer offers this week")
-            time.sleep(0.4)  # polite pacing
+            time.sleep(0.3)  # polite pacing
         except Exception as e:
             print(f"[Warn] Failed fetching '{staple['name']}': {type(e).__name__}: {e}")
 
     payload = {
         "region": "Toronto (GTA)",
-        "postal_code": postal_code,
+        "postal_code": ", ".join(codes),
+        "postal_codes": codes,
         "updated_at": checked_at,
         "staples": results,
         "basket_ranking": compute_basket_summary(results),
@@ -294,12 +360,12 @@ def run_weekly_scout(postal_code: str = DEFAULT_POSTAL_CODE, output_json: str = 
     os.makedirs(os.path.dirname(output_json) or ".", exist_ok=True)
     with open(output_json, "w", encoding="utf-8") as f:
         json.dump(payload, f, indent=2)
-    print(f"[Done] Wrote {len(results)} staples to {output_json}")
+    print(f"[Done] Wrote {len(results)} staples ({len(codes)} postal codes) to {output_json}")
     return payload
 
 
 if __name__ == "__main__":
-    postal = os.environ.get("POSTAL_CODE", DEFAULT_POSTAL_CODE)
-    if len(sys.argv) >= 2 and sys.argv[1].strip():
-        postal = sys.argv[1].strip()
-    run_weekly_scout(postal_code=postal)
+    raw_codes = os.environ.get("POSTAL_CODES") or os.environ.get("POSTAL_CODE")
+    if len(sys.argv) >= 2 and any(a.strip() for a in sys.argv[1:]):
+        raw_codes = sys.argv[1:]
+    run_weekly_scout(postal_codes=parse_postal_codes(raw_codes))
