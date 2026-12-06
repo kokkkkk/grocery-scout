@@ -322,71 +322,176 @@ def build_item_key(postal_code: str, query: str) -> str:
     return f"GTA|{fsa}|{norm_q}"
 
 
-def load_price_history(history_json: str) -> dict[str, list[dict]]:
-    if not history_json or not os.path.exists(history_json):
-        return {}
-    try:
-        with open(history_json, "r", encoding="utf-8") as f:
-            data = json.load(f)
-        if isinstance(data, dict) and isinstance(data.get("staples"), dict):
-            return data["staples"]
-    except Exception as e:
-        print(f"[Warn] Could not load history from {history_json}: {e}")
-    return {}
+D1_SCHEMA_SQL = """
+CREATE TABLE IF NOT EXISTS price_history (
+  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  week_date TEXT NOT NULL,
+  staple_name TEXT NOT NULL,
+  query TEXT NOT NULL,
+  merchant TEXT NOT NULL,
+  item_name TEXT NOT NULL,
+  price REAL NOT NULL,
+  unit_price REAL,
+  unit_label TEXT,
+  areas TEXT,
+  recorded_at TEXT NOT NULL,
+  UNIQUE(week_date, staple_name, merchant, item_name)
+);
+CREATE INDEX IF NOT EXISTS idx_price_history_staple_week
+  ON price_history (staple_name, week_date);
+"""
 
 
-def update_price_history(
-    history: dict[str, list[dict]],
+class CloudflareD1Client:
+    """Minimal REST client for storing private weekly grocery price history in Cloudflare D1."""
+
+    def __init__(self, account_id: str, database_id: str, api_token: str):
+        self.account_id = account_id.strip()
+        self.database_id = database_id.strip()
+        self.api_token = api_token.strip()
+        self.endpoint = (
+            f"https://api.cloudflare.com/client/v4/accounts/{self.account_id}"
+            f"/d1/database/{self.database_id}/query"
+        )
+
+    @classmethod
+    def from_env(cls) -> Optional["CloudflareD1Client"]:
+        account_id = os.environ.get("CLOUDFLARE_ACCOUNT_ID", "").strip()
+        database_id = os.environ.get("CLOUDFLARE_D1_DATABASE_ID", "").strip()
+        api_token = os.environ.get("CLOUDFLARE_API_TOKEN", "").strip()
+        if account_id and database_id and api_token:
+            return cls(account_id, database_id, api_token)
+        return None
+
+    def query(self, sql: str, params: Optional[list] = None) -> list[dict]:
+        body: dict = {"sql": sql}
+        if params is not None:
+            body["params"] = params
+        resp = requests.post(
+            self.endpoint,
+            headers={
+                "Authorization": f"Bearer {self.api_token}",
+                "Content-Type": "application/json",
+            },
+            json=body,
+            timeout=20,
+        )
+        resp.raise_for_status()
+        data = resp.json()
+        if not data.get("success"):
+            raise RuntimeError(f"Cloudflare D1 query failed: {data.get('errors')}")
+        results = data.get("result") or []
+        if results and isinstance(results[0], dict):
+            return results[0].get("results") or []
+        return []
+
+    def ensure_schema(self) -> None:
+        self.query(D1_SCHEMA_SQL)
+
+    def record_weekly_offers(
+        self,
+        week_date: str,
+        staple_name: str,
+        query: str,
+        offers: list[dict],
+        recorded_at: str,
+    ) -> int:
+        saved = 0
+        for offer in offers:
+            self.query(
+                """
+                INSERT OR REPLACE INTO price_history
+                  (week_date, staple_name, query, merchant, item_name, price, unit_price, unit_label, areas, recorded_at)
+                VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+                """,
+                [
+                    week_date,
+                    staple_name,
+                    query,
+                    offer["merchant"],
+                    offer["item_name"],
+                    float(offer["price"]),
+                    float(offer["unit_price"]) if offer.get("unit_price") is not None else None,
+                    offer.get("unit_label"),
+                    ",".join(offer.get("areas") or []),
+                    recorded_at,
+                ],
+            )
+            saved += 1
+        return saved
+
+    def get_past_weekly_best_prices(self, staple_name: str, before_week_date: str) -> list[float]:
+        rows = self.query(
+            """
+            SELECT week_date, MIN(COALESCE(unit_price, price)) AS best_metric
+            FROM price_history
+            WHERE staple_name = ? AND week_date < ?
+            GROUP BY week_date
+            ORDER BY week_date ASC
+            """,
+            [staple_name, before_week_date],
+        )
+        return [float(r["best_metric"]) for r in rows if r.get("best_metric") is not None]
+
+
+def compute_verdict_with_d1(
+    d1: Optional[CloudflareD1Client],
     staple_name: str,
-    best_offer: Optional[dict],
+    query: str,
+    offers: list[dict],
     week_date: str,
-    max_weeks: int = 52,
-) -> tuple[dict, list[dict]]:
-    """Evaluate deal verdict against past weeks and append/update this week's snapshot."""
-    existing = list(history.get(staple_name) or [])
-    past_points = [p for p in existing if p.get("date") != week_date]
-    past_prices = [
-        float(p["unit_price"] if p.get("unit_price") is not None else p["price"])
-        for p in past_points
-        if p.get("price") is not None
-    ]
+    recorded_at: str,
+) -> dict:
+    """Save offers privately to D1 (when configured) and return a summary deal verdict."""
+    best = offers[0] if offers else None
+    if not best:
+        return {"code": "none", "label": "No flyer deal", "avg": None, "low": None, "weeks_tracked": 0}
 
-    if not best_offer:
-        return {"code": "none", "label": "No flyer deal", "avg": None, "low": None}, existing[-max_weeks:]
+    metric = float(best["unit_price"] if best.get("unit_price") is not None else best["price"])
+    past_prices: list[float] = []
+    if d1 is not None:
+        try:
+            past_prices = d1.get_past_weekly_best_prices(staple_name, before_week_date=week_date)
+            d1.record_weekly_offers(week_date, staple_name, query, offers[:15], recorded_at)
+        except Exception as e:
+            print(f"[Warn] D1 sync failed for '{staple_name}': {type(e).__name__}: {e}")
 
-    metric = float(best_offer["unit_price"] if best_offer.get("unit_price") is not None else best_offer["price"])
     verdict = evaluate_deal_verdict(metric, past_prices)
-    point = {
-        "date": week_date,
-        "price": best_offer["price"],
-        "unit_price": best_offer.get("unit_price"),
-        "unit_label": best_offer.get("unit_label"),
-        "merchant": best_offer["merchant"],
-    }
-    updated = (past_points + [point])[-max_weeks:]
-    history[staple_name] = updated
-    return verdict, updated
+    verdict["weeks_tracked"] = len(past_prices) + 1
+    return verdict
 
 
 def run_weekly_scout(
     postal_code: Optional[str] = None,
     output_json: str = "docs/latest-deals.json",
     postal_codes: Optional[list[str]] = None,
-    history_json: str = "docs/price-history.json",
+    d1_client: Optional[CloudflareD1Client] = None,
 ):
-    """Fetch weekly Toronto GTA flyer deals across one or more postal codes and write snapshot + trend history."""
+    """Fetch weekly Toronto GTA flyer deals across one or more postal codes, store private history in D1, and write snapshot JSON."""
     codes = parse_postal_codes(postal_codes if postal_codes is not None else postal_code)
     now = datetime.now(timezone.utc)
     checked_at = now.isoformat()
     week_date = now.strftime("%Y-%m-%d")
-    history = load_price_history(history_json)
-    results = []
 
+    d1 = d1_client if d1_client is not None else CloudflareD1Client.from_env()
+    if d1 is not None:
+        try:
+            d1.ensure_schema()
+            print(f"[D1] Connected to Cloudflare D1 database {d1.database_id}")
+        except Exception as e:
+            print(f"[Warn] Could not initialize D1 schema: {type(e).__name__}: {e}")
+            d1 = None
+    else:
+        print("[Info] Cloudflare D1 env vars not set; skipping private history DB write.")
+
+    results = []
     for staple in DEFAULT_TORONTO_STAPLES:
         try:
             offers = fetch_flipp_offers_multi(staple["query"], postal_codes=codes)
             best = offers[0] if offers else None
-            verdict, staple_history = update_price_history(history, staple["name"], best, week_date)
+            verdict = compute_verdict_with_d1(
+                d1, staple["name"], staple["query"], offers, week_date, checked_at
+            )
             results.append({
                 "name": staple["name"],
                 "query": staple["query"],
@@ -394,7 +499,6 @@ def run_weekly_scout(
                 "item_key": build_item_key(codes[0] if len(codes) == 1 else "ALL", staple["query"]),
                 "cheapest": best,
                 "verdict": verdict,
-                "history": staple_history[-12:],
                 "offers": offers[:15],
             })
             if best:
@@ -422,13 +526,6 @@ def run_weekly_scout(
     with open(output_json, "w", encoding="utf-8") as f:
         json.dump(payload, f, indent=2)
     print(f"[Done] Wrote {len(results)} staples ({len(codes)} postal codes) to {output_json}")
-
-    if history_json:
-        os.makedirs(os.path.dirname(history_json) or ".", exist_ok=True)
-        with open(history_json, "w", encoding="utf-8") as f:
-            json.dump({"updated_at": checked_at, "staples": history}, f, indent=2)
-        print(f"[Done] Updated price history in {history_json}")
-
     return payload
 
 

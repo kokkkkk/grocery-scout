@@ -65,17 +65,9 @@
         "code": "baseline",
         "label": "First check",
         "avg": null,
-        "low": null
+        "low": null,
+        "weeks_tracked": 1
       },
-      "history": [
-        {
-          "date": "2026-12-06",
-          "price": 4.99,
-          "unit_price": 0.28,
-          "unit_label": "$/ea",
-          "merchant": "Fortinos"
-        }
-      ],
       "offers": [
         {
           "merchant": "Fortinos",
@@ -121,8 +113,8 @@
         {
           "merchant": "No Frills",
           "item_name": "BURNBRAE FARMS NATUREGG NATURE'S BEST LARGE WHITE EGGS, 12's",
-          "price": 5.0,
-          "raw_price": 5.0,
+          "price": 5,
+          "raw_price": 5,
           "pre_price_text": null,
           "post_price_text": null,
           "unit_price": 0.42,
@@ -141,7 +133,7 @@
         },
         {
           "merchant": "No Frills",
-          "item_name": "PC\u00ae FREE RUN LARGE BROWN EGGS, 12's",
+          "item_name": "PC® FREE RUN LARGE BROWN EGGS, 12's",
           "price": 6.5,
           "raw_price": 6.5,
           "pre_price_text": null,
@@ -430,17 +422,9 @@
         "code": "baseline",
         "label": "First check",
         "avg": null,
-        "low": null
+        "low": null,
+        "weeks_tracked": 1
       },
-      "history": [
-        {
-          "date": "2026-12-06",
-          "price": 6.19,
-          "unit_price": 1.55,
-          "unit_label": "$/L",
-          "merchant": "Shoppers Drug Mart"
-        }
-      ],
       "offers": [
         {
           "merchant": "Shoppers Drug Mart",
@@ -494,17 +478,9 @@
         "code": "baseline",
         "label": "First check",
         "avg": null,
-        "low": null
+        "low": null,
+        "weeks_tracked": 1
       },
-      "history": [
-        {
-          "date": "2026-12-06",
-          "price": 6.99,
-          "unit_price": 15.4,
-          "unit_label": "$/kg",
-          "merchant": "Fortinos"
-        }
-      ],
       "offers": [
         {
           "merchant": "Fortinos",
@@ -599,17 +575,9 @@
         "code": "baseline",
         "label": "First check",
         "avg": null,
-        "low": null
+        "low": null,
+        "weeks_tracked": 1
       },
-      "history": [
-        {
-          "date": "2026-12-06",
-          "price": 3.49,
-          "unit_price": 3.49,
-          "unit_label": "$/ea",
-          "merchant": "Metro"
-        }
-      ],
       "offers": [
         {
           "merchant": "Metro",
@@ -765,11 +733,11 @@
         {
           "merchant": "FreshCo",
           "item_name": "Prime Raised Without Antibiotics Boneless Skinless Chicken Breasts, 3 pieces or Chicken Fillets or Thin Sliced",
-          "price": 10.0,
-          "raw_price": 10.0,
+          "price": 10,
+          "raw_price": 10,
           "pre_price_text": null,
           "post_price_text": null,
-          "unit_price": 10.0,
+          "unit_price": 10,
           "unit_label": "$/ea",
           "is_flyer": true,
           "sale_story": "SAVE UP TO 37%",
@@ -787,11 +755,11 @@
         {
           "merchant": "FreshCo",
           "item_name": "Prime Raised Without Antibiotics Boneless Skinless Chicken Breasts 3 pieces or Chicken Fillets or Thin Sliced",
-          "price": 10.0,
-          "raw_price": 10.0,
+          "price": 10,
+          "raw_price": 10,
           "pre_price_text": null,
           "post_price_text": null,
-          "unit_price": 10.0,
+          "unit_price": 10,
           "unit_label": "$/ea",
           "is_flyer": true,
           "sale_story": "SAVE UP TO 37%",
@@ -810,7 +778,7 @@
           "raw_price": 4.99,
           "pre_price_text": null,
           "post_price_text": "/lb",
-          "unit_price": 11.0,
+          "unit_price": 11,
           "unit_label": "$/kg",
           "is_flyer": true,
           "sale_story": "Save $1/lb",
@@ -832,7 +800,7 @@
           "raw_price": 4.99,
           "pre_price_text": null,
           "post_price_text": "/LB",
-          "unit_price": 11.0,
+          "unit_price": 11,
           "unit_label": "$/kg",
           "is_flyer": true,
           "sale_story": null,
@@ -963,17 +931,9 @@
         "code": "baseline",
         "label": "First check",
         "avg": null,
-        "low": null
+        "low": null,
+        "weeks_tracked": 1
       },
-      "history": [
-        {
-          "date": "2026-12-06",
-          "price": 5.99,
-          "unit_price": 5.99,
-          "unit_label": "$/ea",
-          "merchant": "Longo's"
-        }
-      ],
       "offers": [
         {
           "merchant": "Longo's",
@@ -999,7 +959,7 @@
         },
         {
           "merchant": "Walmart",
-          "item_name": "Your Fresh Market\u2122 medium ground beef",
+          "item_name": "Your Fresh Market™ medium ground beef",
           "price": 6.34,
           "raw_price": 6.34,
           "pre_price_text": null,
@@ -1107,11 +1067,11 @@
         {
           "merchant": "Loblaws",
           "item_name": "CONTINENTAL MEDIUM GROUND KOSHER BEEF",
-          "price": 14.0,
-          "raw_price": 14.0,
+          "price": 14,
+          "raw_price": 14,
           "pre_price_text": null,
           "post_price_text": "lb $30.86/kg",
-          "unit_price": 14.0,
+          "unit_price": 14,
           "unit_label": "$/kg",
           "is_flyer": true,
           "sale_story": null,
@@ -1258,17 +1218,9 @@
         "code": "baseline",
         "label": "First check",
         "avg": null,
-        "low": null
+        "low": null,
+        "weeks_tracked": 1
       },
-      "history": [
-        {
-          "date": "2026-12-06",
-          "price": 9.99,
-          "unit_price": 9.99,
-          "unit_label": "$/ea",
-          "merchant": "Oceans"
-        }
-      ],
       "offers": [
         {
           "merchant": "Oceans",
@@ -1409,8 +1361,8 @@
         {
           "merchant": "No Frills",
           "item_name": "KOL YAM FISHERIES ATLANTIC SALMON SKIN ON FILLET, 454 g",
-          "price": 14.0,
-          "raw_price": 14.0,
+          "price": 14,
+          "raw_price": 14,
           "pre_price_text": null,
           "post_price_text": null,
           "unit_price": 30.84,
@@ -1446,11 +1398,11 @@
         {
           "merchant": "Sobeys",
           "item_name": "Fresh Atlantic Salmon Fillets",
-          "price": 35.0,
-          "raw_price": 35.0,
+          "price": 35,
+          "raw_price": 35,
           "pre_price_text": null,
           "post_price_text": null,
-          "unit_price": 35.0,
+          "unit_price": 35,
           "unit_label": "$/ea",
           "is_flyer": true,
           "sale_story": null,
@@ -1539,17 +1491,9 @@
         "code": "baseline",
         "label": "First check",
         "avg": null,
-        "low": null
+        "low": null,
+        "weeks_tracked": 1
       },
-      "history": [
-        {
-          "date": "2026-12-06",
-          "price": 16.97,
-          "unit_price": 16.97,
-          "unit_label": "$/ea",
-          "merchant": "Walmart"
-        }
-      ],
       "offers": [
         {
           "merchant": "Walmart",
@@ -1605,11 +1549,11 @@
       "cheapest": {
         "merchant": "Oceans",
         "item_name": "Avocado",
-        "price": 1.0,
-        "raw_price": 3.0,
+        "price": 1,
+        "raw_price": 3,
         "pre_price_text": "3 FOR",
         "post_price_text": null,
-        "unit_price": 1.0,
+        "unit_price": 1,
         "unit_label": "$/ea",
         "is_flyer": true,
         "sale_story": null,
@@ -1627,26 +1571,18 @@
         "code": "baseline",
         "label": "First check",
         "avg": null,
-        "low": null
+        "low": null,
+        "weeks_tracked": 1
       },
-      "history": [
-        {
-          "date": "2026-12-06",
-          "price": 1.0,
-          "unit_price": 1.0,
-          "unit_label": "$/ea",
-          "merchant": "Oceans"
-        }
-      ],
       "offers": [
         {
           "merchant": "Oceans",
           "item_name": "Avocado",
-          "price": 1.0,
-          "raw_price": 3.0,
+          "price": 1,
+          "raw_price": 3,
           "pre_price_text": "3 FOR",
           "post_price_text": null,
-          "unit_price": 1.0,
+          "unit_price": 1,
           "unit_label": "$/ea",
           "is_flyer": true,
           "sale_story": null,
@@ -1663,11 +1599,11 @@
         {
           "merchant": "Loblaws",
           "item_name": "AVOCADO",
-          "price": 1.0,
-          "raw_price": 1.0,
+          "price": 1,
+          "raw_price": 1,
           "pre_price_text": null,
           "post_price_text": null,
-          "unit_price": 1.0,
+          "unit_price": 1,
           "unit_label": "$/ea",
           "is_flyer": true,
           "sale_story": "HOT PRICE",
@@ -1722,7 +1658,7 @@
           "merchant": "Farm Boy",
           "item_name": "Large Avocados",
           "price": 1.25,
-          "raw_price": 5.0,
+          "raw_price": 5,
           "pre_price_text": "4/",
           "post_price_text": null,
           "unit_price": 1.25,
@@ -1744,7 +1680,7 @@
           "merchant": "Oceans",
           "item_name": "Avocado In Bag",
           "price": 2.5,
-          "raw_price": 5.0,
+          "raw_price": 5,
           "pre_price_text": "2 for",
           "post_price_text": null,
           "unit_price": 2.5,
@@ -1825,11 +1761,11 @@
         {
           "merchant": "Superstore",
           "item_name": "AVOCADO BAG, PKG OF 5",
-          "price": 4.0,
-          "raw_price": 4.0,
+          "price": 4,
+          "raw_price": 4,
           "pre_price_text": null,
           "post_price_text": null,
-          "unit_price": 4.0,
+          "unit_price": 4,
           "unit_label": "$/ea",
           "is_flyer": true,
           "sale_story": null,
@@ -1943,17 +1879,9 @@
         "code": "baseline",
         "label": "First check",
         "avg": null,
-        "low": null
+        "low": null,
+        "weeks_tracked": 1
       },
-      "history": [
-        {
-          "date": "2026-12-06",
-          "price": 1.44,
-          "unit_price": 1.44,
-          "unit_label": "$/ea",
-          "merchant": "Food Basics"
-        }
-      ],
       "offers": [
         {
           "merchant": "Food Basics",
@@ -2068,11 +1996,11 @@
         {
           "merchant": "Loblaws",
           "item_name": "BROCCOLI CASHEW CRUNCH SALAD",
-          "price": 20.0,
-          "raw_price": 20.0,
+          "price": 20,
+          "raw_price": 20,
           "pre_price_text": null,
           "post_price_text": null,
-          "unit_price": 20.0,
+          "unit_price": 20,
           "unit_label": "$/ea",
           "is_flyer": true,
           "sale_story": null,
@@ -2118,17 +2046,9 @@
         "code": "baseline",
         "label": "First check",
         "avg": null,
-        "low": null
+        "low": null,
+        "weeks_tracked": 1
       },
-      "history": [
-        {
-          "date": "2026-12-06",
-          "price": 0.99,
-          "unit_price": 0.99,
-          "unit_label": "$/ea",
-          "merchant": "Oceans"
-        }
-      ],
       "offers": [
         {
           "merchant": "Oceans",
@@ -2285,7 +2205,7 @@
         },
         {
           "merchant": "No Frills",
-          "item_name": "FARMER'S MARKET\u2122 AMBROSIA, ROYAL GALA or MCINTOSH APPLES, 4 LB BAG",
+          "item_name": "FARMER'S MARKET™ AMBROSIA, ROYAL GALA or MCINTOSH APPLES, 4 LB BAG",
           "price": 4.99,
           "raw_price": 4.99,
           "pre_price_text": null,
@@ -2307,8 +2227,8 @@
         {
           "merchant": "Superstore",
           "item_name": "FARMER'S MARKET GALA OR MCINTOSH APPLES, 4 LB",
-          "price": 5.0,
-          "raw_price": 5.0,
+          "price": 5,
+          "raw_price": 5,
           "pre_price_text": null,
           "post_price_text": null,
           "unit_price": 2.76,
@@ -2368,7 +2288,7 @@
         },
         {
           "merchant": "Loblaws",
-          "item_name": "FARMER'S MARKET\u2122 SPARTAN, GALA OR AMBROSIA APPLES, 4 LB",
+          "item_name": "FARMER'S MARKET™ SPARTAN, GALA OR AMBROSIA APPLES, 4 LB",
           "price": 5.5,
           "raw_price": 5.5,
           "pre_price_text": null,
@@ -2457,17 +2377,9 @@
         "code": "baseline",
         "label": "First check",
         "avg": null,
-        "low": null
+        "low": null,
+        "weeks_tracked": 1
       },
-      "history": [
-        {
-          "date": "2026-12-06",
-          "price": 20.97,
-          "unit_price": 2.57,
-          "unit_label": "$/kg",
-          "merchant": "T&T Supermarket"
-        }
-      ],
       "offers": [
         {
           "merchant": "T&T Supermarket",
@@ -2566,17 +2478,9 @@
         "code": "baseline",
         "label": "First check",
         "avg": null,
-        "low": null
+        "low": null,
+        "weeks_tracked": 1
       },
-      "history": [
-        {
-          "date": "2026-12-06",
-          "price": 6.49,
-          "unit_price": 6.49,
-          "unit_label": "$/ea",
-          "merchant": "Metro"
-        }
-      ],
       "offers": [
         {
           "merchant": "Metro",
@@ -2906,11 +2810,11 @@
         },
         {
           "staple": "Avocados",
-          "price": 1.0
+          "price": 1
         },
         {
           "staple": "Broccoli",
-          "price": 20.0
+          "price": 20
         },
         {
           "staple": "Apples",
@@ -2937,11 +2841,11 @@
         },
         {
           "staple": "Avocados",
-          "price": 4.0
+          "price": 4
         },
         {
           "staple": "Apples",
-          "price": 5.0
+          "price": 5
         },
         {
           "staple": "Jasmine Rice",
@@ -3026,7 +2930,7 @@
         },
         {
           "staple": "Avocados",
-          "price": 1.0
+          "price": 1
         },
         {
           "staple": "Apples",
@@ -3076,7 +2980,7 @@
         },
         {
           "staple": "Atlantic Salmon",
-          "price": 14.0
+          "price": 14
         },
         {
           "staple": "Avocados",

@@ -71,15 +71,19 @@ def test_fetch_flipp_offers_multi_merges_and_dedupes(monkeypatch):
     assert set(no_frills["areas"]) == {"downtown", "markham"}
 
 
-def test_update_price_history():
-    history = {
-        "Large Eggs (12 pk)": [
-            {"date": "2026-11-19", "price": 4.99, "unit_price": 0.42, "unit_label": "$/ea", "merchant": "Metro"},
-            {"date": "2026-11-26", "price": 4.49, "unit_price": 0.37, "unit_label": "$/ea", "merchant": "No Frills"},
-        ]
-    }
-    best = {"merchant": "Fortinos", "price": 3.49, "unit_price": 0.29, "unit_label": "$/ea"}
-    verdict, updated = scout.update_price_history(history, "Large Eggs (12 pk)", best, "2026-12-03")
+def test_compute_verdict_with_d1():
+    recorded = []
+
+    class FakeD1:
+        def get_past_weekly_best_prices(self, staple_name, before_week_date):
+            return [0.42, 0.37]
+
+        def record_weekly_offers(self, week_date, staple_name, query, offers, recorded_at):
+            recorded.append((week_date, staple_name, len(offers)))
+            return len(offers)
+
+    offers = [{"merchant": "Fortinos", "item_name": "Large Eggs 12 pk", "price": 3.49, "unit_price": 0.29, "unit_label": "$/ea", "areas": ["downtown"]}]
+    verdict = scout.compute_verdict_with_d1(FakeD1(), "Large Eggs (12 pk)", "large eggs", offers, "2026-12-05", "2026-12-05T20:00:00Z")
     assert verdict["code"] == "all_time_low"
-    assert len(updated) == 3
-    assert updated[-1]["merchant"] == "Fortinos"
+    assert verdict["weeks_tracked"] == 3
+    assert recorded == [("2026-12-05", "Large Eggs (12 pk)", 1)]
