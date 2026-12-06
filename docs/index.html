@@ -3,188 +3,593 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Grocery Scout — Toronto GTA Flyer &amp; Unit-Price Tracker</title>
-  <meta name="description" content="Enter your Toronto/GTA postal code to spot the best weekly grocery flyer deals near you across No Frills, FreshCo, Food Basics, Walmart, Metro, Loblaws, Fortinos, T&T, and Oceans." />
+  <title>Grocery Scout — Toronto &amp; GTA Weekly Deals</title>
+  <meta name="description" content="Find the best weekly grocery deals near your Toronto/GTA postal code across No Frills, FreshCo, Food Basics, Walmart, Metro, Loblaws, Fortinos, T&T, and Oceans." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <style>
     :root {
-      --bg: #080d1a;
-      --surface: #0d1526;
-      --card: #111b2e;
-      --text: #f8fafc;
-      --muted: #94a3b8;
-      --accent: #38bdf8;
-      --good: #34d399;
-      --warn: #fbbf24;
-      --hot: #fb7185;
-      --border: rgba(148, 163, 184, 0.16);
-      --border-strong: rgba(148, 163, 184, 0.28);
-      --shadow: 0 12px 32px rgba(2, 6, 23, 0.45);
+      --bg: #faf7f2;
+      --surface: #f3ede4;
+      --card: #ffffff;
+      --text: #231f1c;
+      --muted: #6e655d;
+      --muted-light: #968c82;
+      --green: #1f7a4c;
+      --green-soft: #eaf5ee;
+      --green-border: #c5e3d0;
+      --terra: #c85a2b;
+      --terra-soft: #fdf0e8;
+      --terra-border: #f3d2bf;
+      --amber: #9a6510;
+      --amber-soft: #fef6e4;
+      --amber-border: #f2ddb0;
+      --border: #e8e0d5;
+      --border-strong: #d8cdc0;
+      --shadow-sm: 0 2px 8px rgba(35, 31, 28, 0.04);
+      --shadow-md: 0 6px 20px rgba(35, 31, 28, 0.06);
+      --radius: 16px;
     }
-    * { box-sizing: border-box; font-family: "Inter", system-ui, -apple-system, sans-serif; }
+
+    * { box-sizing: border-box; }
     body {
       margin: 0;
-      padding: 24px 16px 56px;
-      background:
-        radial-gradient(900px 420px at 50% -120px, rgba(52, 211, 153, 0.12), transparent 70%),
-        radial-gradient(600px 300px at 85% 0%, rgba(56, 189, 248, 0.1), transparent 70%),
-        var(--bg);
+      padding: 28px 16px 64px;
+      background: var(--bg);
       color: var(--text);
+      font-family: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+      line-height: 1.5;
       min-height: 100vh;
       -webkit-font-smoothing: antialiased;
     }
-    .container { max-width: 980px; margin: 0 auto; }
-    .topbar {
-      display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
-      background: rgba(17, 27, 46, 0.85); backdrop-filter: blur(12px);
-      border: 1px solid var(--border); border-radius: 16px; padding: 14px 18px; margin-bottom: 14px;
-      box-shadow: var(--shadow);
-    }
-    .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.12rem; letter-spacing: -0.02em; }
-    .pill { display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 999px; font-size: 0.74rem; font-weight: 600; background: rgba(52, 211, 153, 0.12); border: 1px solid rgba(52, 211, 153, 0.35); color: #6ee7b7; }
-    .pill.muted { background: var(--surface); border-color: var(--border); color: var(--muted); }
-    .pill.hot { background: rgba(251, 113, 133, 0.14); border-color: rgba(251, 113, 133, 0.42); color: #fda4af; }
-    .pill.warn { background: rgba(251, 191, 36, 0.12); border-color: rgba(251, 191, 36, 0.38); color: #fcd34d; }
-    .pill.info { background: rgba(56, 189, 248, 0.12); border-color: rgba(56, 189, 248, 0.38); color: #7dd3fc; }
 
+    .container { max-width: 1000px; margin: 0 auto; }
+
+    /* Header */
+    .header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+    .brand-wrap h1 {
+      margin: 0;
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 1.85rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      color: var(--text);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .brand-sub {
+      margin: 4px 0 0;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+    .header-meta {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+
+    /* Pills & Tags */
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      padding: 5px 11px;
+      border-radius: 999px;
+      font-size: 0.76rem;
+      font-weight: 600;
+      background: var(--green-soft);
+      border: 1px solid var(--green-border);
+      color: var(--green);
+      white-space: nowrap;
+    }
+    .pill.muted {
+      background: var(--card);
+      border-color: var(--border);
+      color: var(--muted);
+    }
+    .pill.hot {
+      background: var(--terra-soft);
+      border-color: var(--terra-border);
+      color: var(--terra);
+    }
+    .pill.warn {
+      background: var(--amber-soft);
+      border-color: var(--amber-border);
+      color: var(--amber);
+    }
+    .pill.info {
+      background: var(--green-soft);
+      border-color: var(--green-border);
+      color: var(--green);
+    }
+
+    /* Postal Finder */
     .postal-bar {
-      display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap;
-      background: var(--card); border: 1px solid var(--border-strong); border-radius: 16px;
-      padding: 14px 18px; margin-bottom: 16px; box-shadow: 0 8px 24px rgba(2, 6, 23, 0.3);
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 20px;
+      margin-bottom: 24px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 14px;
+      flex-wrap: wrap;
     }
-    .postal-form { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; flex: 1 1 320px; }
-    .postal-form label { font-size: 0.82rem; font-weight: 600; color: var(--muted); white-space: nowrap; }
+    .postal-form {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      flex: 1 1 360px;
+    }
+    .postal-form label {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text);
+    }
     .postal-input {
-      width: 155px; padding: 9px 12px; border-radius: 10px; border: 1px solid var(--border-strong);
-      background: var(--surface); color: var(--text); font-size: 0.9rem; font-weight: 600; text-transform: uppercase;
+      width: 148px;
+      padding: 10px 13px;
+      border-radius: 10px;
+      border: 1.5px solid var(--border-strong);
+      background: var(--bg);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.92rem;
+      font-weight: 600;
+      text-transform: uppercase;
       letter-spacing: 0.04em;
+      transition: border-color 0.15s ease, background 0.15s ease;
     }
-    .postal-input:focus { outline: none; border-color: var(--accent); }
+    .postal-input:focus {
+      outline: none;
+      border-color: var(--green);
+      background: var(--card);
+    }
+    .postal-input::placeholder {
+      color: var(--muted-light);
+      font-weight: 500;
+      text-transform: none;
+      letter-spacing: 0;
+    }
     .btn {
-      padding: 9px 14px; border-radius: 10px; border: 1px solid rgba(56, 189, 248, 0.45);
-      background: rgba(56, 189, 248, 0.16); color: var(--accent); font-size: 0.82rem; font-weight: 600; cursor: pointer;
+      padding: 10px 16px;
+      border-radius: 10px;
+      border: 1px solid var(--green);
+      background: var(--green);
+      color: #ffffff;
+      font-family: inherit;
+      font-size: 0.86rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease, transform 0.1s ease;
     }
-    .btn:hover { background: rgba(56, 189, 248, 0.24); }
-    .btn.ghost { background: var(--surface); border-color: var(--border); color: var(--muted); }
-    .btn.ghost:hover { border-color: var(--accent); color: var(--text); }
-    .postal-status { font-size: 0.8rem; color: var(--muted); }
+    .btn:hover { background: #18643e; }
+    .btn:active { transform: scale(0.98); }
+    .btn.ghost {
+      background: var(--surface);
+      border-color: var(--border);
+      color: var(--muted);
+    }
+    .btn.ghost:hover {
+      background: #ebe3d7;
+      color: var(--text);
+    }
+    .postal-status {
+      font-size: 0.83rem;
+      color: var(--muted);
+    }
 
-    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 18px 20px; margin-bottom: 16px; box-shadow: 0 8px 24px rgba(2, 6, 23, 0.3); }
-    .section-title { font-size: 0.82rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+    /* Section Headers */
+    .section-block {
+      margin-bottom: 28px;
+    }
+    .section-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    .section-head h2 {
+      margin: 0;
+      font-family: "Fraunces", Georgia, serif;
+      font-size: 1.32rem;
+      font-weight: 600;
+      color: var(--text);
+      letter-spacing: -0.01em;
+    }
 
-    .top-deals-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; }
+    /* Top Deals Shelf */
+    .top-deals-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(285px, 1fr));
+      gap: 14px;
+    }
     .deal-highlight {
-      background: linear-gradient(180deg, rgba(13, 21, 38, 0.96), rgba(13, 21, 38, 0.8));
-      border: 1px solid rgba(52, 211, 153, 0.28); border-radius: 13px; padding: 13px 14px;
-      display: flex; flex-direction: column; gap: 6px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
     }
-    .deal-highlight-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
-    .deal-highlight-name { font-weight: 700; font-size: 0.92rem; line-height: 1.25; }
-    .deal-highlight-price { font-size: 1.22rem; font-weight: 700; color: var(--good); line-height: 1.1; }
-    .deal-highlight-unit { font-size: 0.74rem; color: var(--accent); font-weight: 600; }
-    .deal-highlight-store { font-size: 0.78rem; color: var(--text); font-weight: 600; }
-    .deal-highlight-sub { font-size: 0.73rem; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .deal-highlight:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--green-border);
+    }
+    .deal-highlight-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .deal-highlight-body {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .deal-thumb {
+      width: 52px;
+      height: 52px;
+      border-radius: 10px;
+      object-fit: contain;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      padding: 4px;
+      flex-shrink: 0;
+    }
+    .deal-highlight-name {
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--text);
+      line-height: 1.25;
+    }
+    .deal-highlight-price-row {
+      display: flex;
+      align-items: baseline;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .deal-highlight-price {
+      font-size: 1.35rem;
+      font-weight: 700;
+      color: var(--green);
+      letter-spacing: -0.02em;
+    }
+    .deal-highlight-unit {
+      font-size: 0.8rem;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .deal-highlight-store {
+      font-size: 0.84rem;
+      color: var(--text);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+    .deal-highlight-sub {
+      font-size: 0.78rem;
+      color: var(--muted);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 205px;
+    }
 
-    .controls { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 14px; }
+    /* Search & Category Filter */
+    .controls {
+      display: flex;
+      gap: 12px;
+      flex-wrap: wrap;
+      align-items: center;
+      margin-bottom: 16px;
+    }
     .controls input {
-      flex: 1 1 220px; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border);
-      background: var(--surface); color: var(--text); font-size: 0.9rem;
+      flex: 1 1 250px;
+      padding: 11px 14px;
+      border-radius: 12px;
+      border: 1.5px solid var(--border);
+      background: var(--card);
+      color: var(--text);
+      font-family: inherit;
+      font-size: 0.92rem;
+      box-shadow: var(--shadow-sm);
     }
-    .controls input:focus { outline: none; border-color: var(--accent); }
-    .cat-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+    .controls input:focus {
+      outline: none;
+      border-color: var(--green);
+    }
+    .controls input::placeholder { color: var(--muted-light); }
+    .cat-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
     .cat-btn {
-      background: var(--surface); color: var(--muted); border: 1px solid var(--border);
-      padding: 7px 12px; border-radius: 999px; font-size: 0.78rem; font-weight: 600; cursor: pointer;
+      background: var(--card);
+      color: var(--muted);
+      border: 1px solid var(--border);
+      padding: 8px 14px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.82rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
     }
-    .cat-btn.active { background: rgba(56, 189, 248, 0.16); border-color: rgba(56, 189, 248, 0.45); color: var(--accent); }
+    .cat-btn:hover {
+      border-color: var(--border-strong);
+      color: var(--text);
+    }
+    .cat-btn.active {
+      background: var(--text);
+      border-color: var(--text);
+      color: #ffffff;
+    }
 
-    .staple-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 14px; margin-bottom: 20px; }
-    .staple-card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
-    .staple-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
-    .staple-title { font-weight: 700; font-size: 0.98rem; }
-    .staple-cat { font-size: 0.7rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; margin-top: 2px; }
-    .best-box { background: var(--surface); border: 1px solid rgba(52, 211, 153, 0.3); border-radius: 11px; padding: 11px 12px; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
-    .best-price { font-size: 1.25rem; font-weight: 700; color: var(--good); }
-    .best-unit { font-size: 0.75rem; color: var(--accent); font-weight: 600; margin-top: 2px; }
-    .best-store { text-align: right; font-size: 0.84rem; font-weight: 600; }
-    .best-item { font-size: 0.76rem; color: var(--muted); margin-top: 2px; max-width: 170px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-    .trend-row { display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; font-size: 0.74rem; color: var(--muted); }
-    .basket-btn {
-      background: rgba(56, 189, 248, 0.1); color: var(--accent); border: 1px solid rgba(56, 189, 248, 0.35);
-      padding: 5px 10px; border-radius: 8px; font-size: 0.74rem; font-weight: 600; cursor: pointer; white-space: nowrap;
+    /* All Staples Grid */
+    .staple-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 14px;
+      margin-bottom: 28px;
     }
-    .basket-btn.in-basket { background: rgba(52, 211, 153, 0.16); color: #6ee7b7; border-color: rgba(52, 211, 153, 0.45); }
-    details.offers-drawer { font-size: 0.8rem; }
-    details.offers-drawer > summary { cursor: pointer; color: var(--muted); font-weight: 600; user-select: none; }
-    .offer-row { display: flex; justify-content: space-between; gap: 8px; padding: 6px 0; border-bottom: 1px solid var(--border); font-size: 0.78rem; }
+    .staple-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+    .staple-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .staple-title {
+      font-weight: 700;
+      font-size: 1rem;
+      color: var(--text);
+    }
+    .staple-cat {
+      font-size: 0.75rem;
+      color: var(--muted-light);
+      margin-top: 2px;
+    }
+    .best-box {
+      background: var(--bg);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 12px 14px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .best-price {
+      font-size: 1.32rem;
+      font-weight: 700;
+      color: var(--green);
+      letter-spacing: -0.02em;
+    }
+    .best-unit {
+      font-size: 0.78rem;
+      color: var(--muted);
+      font-weight: 600;
+      margin-top: 2px;
+    }
+    .best-store {
+      text-align: right;
+      font-size: 0.86rem;
+      font-weight: 600;
+      color: var(--text);
+    }
+    .best-item {
+      font-size: 0.78rem;
+      color: var(--muted);
+      font-weight: 400;
+      margin-top: 2px;
+      max-width: 175px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .best-valid {
+      font-size: 0.72rem;
+      color: var(--muted-light);
+      font-weight: 500;
+      margin-top: 2px;
+    }
+    .trend-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      font-size: 0.76rem;
+      color: var(--muted);
+    }
+    .basket-btn {
+      background: var(--surface);
+      color: var(--text);
+      border: 1px solid var(--border);
+      padding: 6px 11px;
+      border-radius: 999px;
+      font-family: inherit;
+      font-size: 0.76rem;
+      font-weight: 600;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: all 0.15s ease;
+    }
+    .basket-btn:hover {
+      border-color: var(--green);
+      color: var(--green);
+    }
+    .basket-btn.in-basket {
+      background: var(--green-soft);
+      color: var(--green);
+      border-color: var(--green-border);
+    }
+
+    details.offers-drawer {
+      font-size: 0.82rem;
+      border-top: 1px solid var(--border);
+      padding-top: 10px;
+    }
+    details.offers-drawer > summary {
+      cursor: pointer;
+      color: var(--muted);
+      font-weight: 600;
+      user-select: none;
+    }
+    details.offers-drawer > summary:hover { color: var(--text); }
+    .offer-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 7px 0;
+      border-bottom: 1px dashed var(--border);
+      font-size: 0.8rem;
+    }
     .offer-row:last-child { border-bottom: none; }
 
-    .store-strip { display: grid; grid-template-columns: repeat(auto-fill, minmax(155px, 1fr)); gap: 10px; }
-    .store-tile {
-      background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 12px;
-      cursor: pointer; text-align: left; color: var(--text); transition: border-color 0.15s ease, transform 0.12s ease;
+    /* Store Basket Section */
+    .basket-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 22px;
+      margin-bottom: 24px;
     }
-    .store-tile:hover { border-color: var(--accent); transform: translateY(-1px); }
-    .store-tile.active { border-color: var(--good); background: rgba(52, 211, 153, 0.08); }
-    .store-name { font-weight: 700; font-size: 0.9rem; margin-bottom: 4px; }
+    .store-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+      gap: 10px;
+    }
+    .store-tile {
+      background: var(--card);
+      border: 1.5px solid var(--border);
+      border-radius: 12px;
+      padding: 13px 14px;
+      cursor: pointer;
+      text-align: left;
+      color: var(--text);
+      font-family: inherit;
+      transition: border-color 0.15s ease, transform 0.12s ease, box-shadow 0.15s ease;
+    }
+    .store-tile:hover {
+      border-color: var(--green);
+      transform: translateY(-1px);
+      box-shadow: var(--shadow-sm);
+    }
+    .store-tile.active {
+      border-color: var(--green);
+      background: var(--green-soft);
+    }
+    .store-name { font-weight: 700; font-size: 0.92rem; margin-bottom: 3px; }
     .store-meta { font-size: 0.76rem; color: var(--muted); }
-    .store-total { font-size: 1.05rem; font-weight: 700; color: var(--good); margin-top: 6px; }
+    .store-total { font-size: 1.1rem; font-weight: 700; color: var(--green); margin-top: 6px; }
 
-    .footer { text-align: center; margin-top: 28px; font-size: 0.78rem; color: var(--muted); }
-    .footer a { color: var(--accent); text-decoration: none; }
+    .empty-card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      color: var(--muted);
+      grid-column: 1 / -1;
+      text-align: center;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 32px;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .footer a {
+      color: var(--green);
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .footer a:hover { text-decoration: underline; }
   </style>
 </head>
 <body>
   <div class="container">
-    <div class="topbar">
-      <div class="brand">
-        <span>🛒 Grocery Scout</span>
-        <span class="pill">Toronto GTA</span>
+    <header class="header">
+      <div class="brand-wrap">
+        <h1>🧺 Grocery Scout</h1>
+        <p class="brand-sub">Weekly Toronto &amp; GTA flyer and shelf prices — compared cleanly by unit price.</p>
       </div>
-      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
-        <span class="pill muted" id="postalBadge">All GTA</span>
+      <div class="header-meta">
+        <span class="pill" id="postalBadge">All GTA</span>
         <span class="pill muted" id="updatedBadge">Loading weekly flyers...</span>
       </div>
-    </div>
+    </header>
 
-    <div class="postal-bar">
+    <section class="postal-bar" aria-label="Postal code filter">
       <form class="postal-form" onsubmit="applyPostalCode(event)">
-        <label for="postalInput">📍 Your GTA Postal Code:</label>
+        <label for="postalInput">Where are you shopping?</label>
         <input id="postalInput" class="postal-input" type="text" maxlength="7" placeholder="e.g. M5V 2T6" autocomplete="postal-code" />
-        <button type="submit" class="btn">Find Deals Near Me</button>
+        <button type="submit" class="btn">Show nearby deals</button>
         <button type="button" class="btn ghost" id="allGtaBtn" onclick="clearPostalFilter()">All GTA</button>
       </form>
-      <div class="postal-status" id="postalStatus">Showing merged deals across Toronto &amp; GTA</div>
-    </div>
+      <div class="postal-status" id="postalStatus">Showing deals across Toronto &amp; the GTA</div>
+    </section>
 
-    <div class="card" id="topDealsCard">
-      <div class="section-title">
-        <span id="topDealsHeading">🔥 Best Grocery Deals This Week</span>
-        <span id="topDealsBadge" class="pill">Ranked by deal value</span>
+    <section class="section-block" id="topDealsCard">
+      <div class="section-head">
+        <h2 id="topDealsHeading">Best Grocery Deals This Week</h2>
+        <span id="topDealsBadge" class="pill hot">Top picks</span>
       </div>
       <div class="top-deals-grid" id="topDealsGrid"></div>
-    </div>
+    </section>
 
-    <div class="controls">
-      <input id="searchInput" type="search" placeholder="Filter items or stores (e.g. eggs, chicken, salmon, T&amp;T)..." oninput="renderDeals()" />
-      <div class="cat-pills" id="categoryPills"></div>
-    </div>
+    <section class="section-block">
+      <div class="section-head">
+        <h2>Browse All Staples</h2>
+      </div>
+      <div class="controls">
+        <input id="searchInput" type="search" placeholder="Search items or stores (e.g. eggs, salmon, milk, T&amp;T, No Frills)..." oninput="renderDeals()" />
+        <div class="cat-pills" id="categoryPills"></div>
+      </div>
+      <div class="staple-grid" id="stapleGrid"></div>
+    </section>
 
-    <div class="staple-grid" id="stapleGrid"></div>
-
-    <div class="card" id="basketCard">
-      <div class="section-title">
-        <span id="basketHeading">🏪 Compare Cheapest Stores (Click a store to filter items above)</span>
-        <span id="basketCountBadge" class="pill muted">All tracked staples</span>
+    <section class="basket-card" id="basketCard">
+      <div class="section-head">
+        <h2 id="basketHeading">Compare Stores for Your List</h2>
+        <span id="basketCountBadge" class="pill muted">Click a store to filter items above</span>
       </div>
       <div class="store-strip" id="storeStrip"></div>
-    </div>
+    </section>
 
-    <div class="footer">
-      Grocery Scout (Toronto GTA) · Weekly Thursday flyer refresh · Part of the <a href="https://flyfarescout.com" target="_blank" rel="noopener noreferrer">Fare Scout</a> family
-    </div>
+    <footer class="footer">
+      Grocery Scout (Toronto &amp; GTA) · Updated every Thursday morning · Part of <a href="https://flyfarescout.com" target="_blank" rel="noopener noreferrer">Fare Scout</a>
+    </footer>
   </div>
 
   <script src="supabase-config.js"></script>
@@ -200,8 +605,8 @@
       downtown: "Downtown Toronto",
       north_york: "North York",
       scarborough: "Scarborough",
-      mississauga: "Mississauga / Etobicoke",
-      markham: "Markham / York Region",
+      mississauga: "Mississauga & Etobicoke",
+      markham: "Markham & York Region",
     };
 
     function escapeHtml(val) {
@@ -241,8 +646,7 @@
     function filterOffersByArea(offers, areaId) {
       const list = Array.isArray(offers) ? offers : [];
       if (!areaId) return list;
-      const matched = list.filter(o => !Array.isArray(o.areas) || o.areas.length === 0 || o.areas.includes(areaId));
-      return matched;
+      return list.filter(o => !Array.isArray(o.areas) || o.areas.length === 0 || o.areas.includes(areaId));
     }
 
     function getSavingsPctVsMedian(offers) {
@@ -261,31 +665,14 @@
 
     function getVerdictBadge(staple, offers) {
       const v = staple.verdict;
-      if (v && v.code === "all_time_low") return { cls: "hot", text: "🔥 All-Time Low", score: 100 };
-      if (v && v.code === "real_deal") return { cls: "", text: "✓ Real Deal", score: 85 };
-      if (v && v.code === "fake_sale") return { cls: "warn", text: "⚠️ Above Typical", score: 10 };
+      if (v && v.code === "all_time_low") return { cls: "hot", text: "All-time low", score: 100 };
+      if (v && v.code === "real_deal") return { cls: "", text: "Great deal", score: 85 };
+      if (v && v.code === "fake_sale") return { cls: "warn", text: "Higher than usual", score: 10 };
       const pct = getSavingsPctVsMedian(offers);
-      if (pct >= 20) return { cls: "", text: `🔥 ${pct}% below GTA median`, score: 60 + pct };
-      if (pct >= 10) return { cls: "info", text: `✓ ${pct}% below median`, score: 40 + pct };
-      if (v && v.code === "typical") return { cls: "muted", text: "Typical Sale", score: 30 };
-      return { cls: "muted", text: "Weekly Flyer", score: 20 };
-    }
-
-    function renderSparkline(history) {
-      if (!Array.isArray(history) || history.length < 2) return "";
-      const vals = history.map(p => Number(p.unit_price || p.price || 0)).filter(v => v > 0);
-      if (vals.length < 2) return "";
-      const w = 88, h = 24, pad = 3;
-      const min = Math.min(...vals), max = Math.max(...vals);
-      const span = max - min || 1;
-      const pts = vals.map((v, i) => {
-        const x = pad + (i / (vals.length - 1)) * (w - pad * 2);
-        const y = h - pad - ((v - min) / span) * (h - pad * 2);
-        return `${x.toFixed(1)},${y.toFixed(1)}`;
-      }).join(" ");
-      return `<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}" aria-label="Weekly price trend" style="display:block;">
-        <polyline fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" points="${pts}" />
-      </svg>`;
+      if (pct >= 20) return { cls: "hot", text: `${pct}% below typical`, score: 60 + pct };
+      if (pct >= 10) return { cls: "", text: `${pct}% below typical`, score: 40 + pct };
+      if (v && v.code === "typical") return { cls: "muted", text: "Typical price", score: 30 };
+      return { cls: "muted", text: "This week", score: 20 };
     }
 
     function computeBasketRanking(staples, basketSet, areaId) {
@@ -346,18 +733,14 @@
       const pb = document.getElementById("postalBadge");
       const status = document.getElementById("postalStatus");
       if (userPostal && match) {
-        if (pb) pb.textContent = `Near ${userPostal} (${match.label})`;
-        if (status) status.textContent = `Filtered to flyer deals near ${userPostal} · ${match.label}`;
+        if (pb) pb.textContent = `${userPostal} · ${match.label}`;
+        if (status) status.textContent = `Showing deals near ${userPostal} (${match.label})`;
       } else if (userPostal && !match) {
-        if (pb) pb.textContent = `All GTA (${userPostal} outside GTA map)`;
-        if (status) status.textContent = `${userPostal} isn't a mapped Toronto/GTA prefix — showing all GTA deals`;
+        if (pb) pb.textContent = "All GTA";
+        if (status) status.textContent = `${userPostal} is outside our GTA zones — showing all GTA deals`;
       } else {
-        if (pb && dealData && Array.isArray(dealData.postal_codes) && dealData.postal_codes.length > 1) {
-          pb.textContent = `GTA: ${dealData.postal_codes.map(c => c.slice(0, 3)).join(" · ")}`;
-        } else if (pb) {
-          pb.textContent = "All GTA";
-        }
-        if (status) status.textContent = "Showing merged deals across Toronto & GTA";
+        if (pb) pb.textContent = "Toronto & GTA";
+        if (status) status.textContent = "Showing deals across Toronto & the GTA";
       }
     }
 
@@ -382,14 +765,14 @@
       if (!dealData || !Array.isArray(dealData.staples)) return;
       const staples = dealData.staples;
 
-      // 1. Render Top Deals Near You directly at the top (item-first)
+      // 1. Best Deals shelf at the top
       const topHeading = document.getElementById("topDealsHeading");
       const topBadge = document.getElementById("topDealsBadge");
-      const areaLabel = activeAreaId ? (AREA_LABELS[activeAreaId] || activeAreaId) : "Toronto GTA";
+      const areaLabel = activeAreaId ? (AREA_LABELS[activeAreaId] || activeAreaId) : "Toronto & GTA";
       if (topHeading) {
         topHeading.textContent = userPostal && activeAreaId
-          ? `🔥 Best Grocery Deals Near ${userPostal} (${areaLabel})`
-          : "🔥 Best Grocery Deals This Week (Toronto GTA)";
+          ? `Best Deals Near ${userPostal}`
+          : "Best Grocery Deals This Week";
       }
 
       const scoredDeals = staples.map(s => {
@@ -401,7 +784,7 @@
         .sort((a, b) => b.badge.score - a.badge.score || a.best.price - b.best.price);
 
       if (topBadge) {
-        topBadge.textContent = `${scoredDeals.length} items on flyer`;
+        topBadge.textContent = `${scoredDeals.length} items tracked`;
       }
       const topGrid = document.getElementById("topDealsGrid");
       if (topGrid) {
@@ -409,19 +792,24 @@
           <div class="deal-highlight">
             <div class="deal-highlight-top">
               <div class="deal-highlight-name">${escapeHtml(staple.name)}</div>
-              <span class="pill ${badge.cls}" style="font-size:0.68rem;padding:2px 7px;">${escapeHtml(badge.text)}</span>
+              <span class="pill ${badge.cls}">${escapeHtml(badge.text)}</span>
             </div>
-            <div style="display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-top:2px;">
-              <div class="deal-highlight-price">$${Number(best.price).toFixed(2)}</div>
-              <div class="deal-highlight-unit">${best.unit_price ? `$${Number(best.unit_price).toFixed(2)} ${escapeHtml(best.unit_label || "")}` : ""}</div>
+            <div class="deal-highlight-body">
+              ${best.image_url ? `<img class="deal-thumb" src="${escapeHtml(best.image_url)}" alt="" loading="lazy" onerror="this.style.display='none'" />` : ""}
+              <div style="min-width:0;flex:1;">
+                <div class="deal-highlight-price-row">
+                  <div class="deal-highlight-price">$${Number(best.price).toFixed(2)}</div>
+                  <div class="deal-highlight-unit">${best.unit_price ? `$${Number(best.unit_price).toFixed(2)} ${escapeHtml(best.unit_label || "")}` : ""}</div>
+                </div>
+                <div class="deal-highlight-store">${escapeHtml(best.merchant)}</div>
+                <div class="deal-highlight-sub" title="${escapeHtml(best.item_name)}">${escapeHtml(best.item_name)}</div>
+              </div>
             </div>
-            <div class="deal-highlight-store">${escapeHtml(best.merchant)}</div>
-            <div class="deal-highlight-sub" title="${escapeHtml(best.item_name)}">${escapeHtml(best.item_name)}</div>
           </div>
-        `).join("") || `<div style="color:var(--muted);font-size:0.84rem;">No matching flyer deals found for this area.</div>`;
+        `).join("") || `<div class="empty-card">No matching deals found for this area.</div>`;
       }
 
-      // 2. Render category pills
+      // 2. Category pills
       const categories = ["All", ...new Set(staples.map(s => s.category || "Pantry"))];
       const catEl = document.getElementById("categoryPills");
       if (catEl) {
@@ -430,7 +818,7 @@
         `).join("");
       }
 
-      // 3. Filter and render all staple cards
+      // 3. All staple cards
       const q = (document.getElementById("searchInput")?.value || "").trim().toLowerCase();
       const filtered = staples.filter(s => {
         if (selectedCategory !== "All" && s.category !== selectedCategory) return false;
@@ -445,21 +833,20 @@
       const grid = document.getElementById("stapleGrid");
       if (grid) {
         if (!filtered.length) {
-          grid.innerHTML = `<div class="card" style="grid-column:1/-1;color:var(--muted);">No staples match your current filter.</div>`;
+          grid.innerHTML = `<div class="empty-card">No items match your current filter. Try clearing the search or store filter.</div>`;
         } else {
           grid.innerHTML = filtered.map(s => {
             const areaOffers = filterOffersByArea(s.offers, activeAreaId);
             const offers = selectedStore ? areaOffers.filter(o => o.merchant === selectedStore) : areaOffers;
             const best = offers[0] || null;
             const badge = getVerdictBadge(s, offers);
-            const spark = renderSparkline(s.history);
             const inBasket = myBasket.has(s.name);
             const validLabel = best && best.is_flyer === false
               ? "Online shelf price"
-              : (best && best.valid_to ? `Flyer until ${formatShortDate(best.valid_to)}` : "This week's flyer");
+              : (best && best.valid_to ? `Flyer until ${formatShortDate(best.valid_to)}` : "Weekly flyer");
             const histText = s.verdict && s.verdict.avg != null
-              ? `Avg $${Number(s.verdict.avg).toFixed(2)} · Low $${Number(s.verdict.low).toFixed(2)}${s.verdict.weeks_tracked ? ` (${s.verdict.weeks_tracked} wks)` : ""}`
-              : (s.verdict && s.verdict.weeks_tracked ? `Price history tracked (${s.verdict.weeks_tracked} wk${s.verdict.weeks_tracked === 1 ? "" : "s"})` : "");
+              ? `Usual avg $${Number(s.verdict.avg).toFixed(2)} · Low $${Number(s.verdict.low).toFixed(2)}`
+              : "";
 
             const bestHtml = best
               ? `<div class="best-box">
@@ -470,27 +857,24 @@
                   <div class="best-store">
                     <div>${escapeHtml(best.merchant)}</div>
                     <div class="best-item" title="${escapeHtml(best.item_name)}">${escapeHtml(best.item_name)}</div>
-                    <div style="font-size:0.7rem;color:var(--muted);margin-top:2px;">${escapeHtml(validLabel)}</div>
+                    <div class="best-valid">${escapeHtml(validLabel)}</div>
                   </div>
                 </div>`
-              : `<div class="best-box" style="border-color:var(--border);color:var(--muted);font-size:0.82rem;">No flyer deal in this area this week</div>`;
+              : `<div class="best-box" style="color:var(--muted);font-size:0.84rem;">No nearby deal found this week</div>`;
 
             const trendHtml = `<div class="trend-row">
-              <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
-                <span class="pill ${badge.cls}" style="font-size:0.68rem;padding:2px 8px;">${escapeHtml(badge.text)}</span>
-                ${histText ? `<span>${escapeHtml(histText)}</span>` : ""}
-              </div>
-              ${spark}
+              <span class="pill ${badge.cls}">${escapeHtml(badge.text)}</span>
+              ${histText ? `<span>${escapeHtml(histText)}</span>` : ""}
             </div>`;
 
             const otherOffersHtml = offers.length > 1
               ? `<details class="offers-drawer">
-                  <summary>Compare all ${offers.length} nearby flyer offers</summary>
+                  <summary>See all ${offers.length} store prices</summary>
                   <div style="margin-top:8px;">
                     ${offers.map(o => `
                       <div class="offer-row">
                         <span><strong>${escapeHtml(o.merchant)}</strong> · ${escapeHtml(o.item_name)}</span>
-                        <span style="white-space:nowrap;color:var(--good);font-weight:600;">$${Number(o.price).toFixed(2)}${o.unit_price ? ` <span style="color:var(--muted);font-weight:400;">($${Number(o.unit_price).toFixed(2)} ${escapeHtml(o.unit_label || "")})</span>` : ""}</span>
+                        <span style="white-space:nowrap;color:var(--green);font-weight:700;">$${Number(o.price).toFixed(2)}${o.unit_price ? ` <span style="color:var(--muted);font-weight:500;">($${Number(o.unit_price).toFixed(2)} ${escapeHtml(o.unit_label || "")})</span>` : ""}</span>
                       </div>
                     `).join("")}
                   </div>
@@ -503,7 +887,7 @@
                   <div class="staple-title">${escapeHtml(s.name)}</div>
                   <div class="staple-cat">${escapeHtml(s.category || "Pantry")}</div>
                 </div>
-                <button type="button" class="basket-btn ${inBasket ? "in-basket" : ""}" onclick="toggleBasketItem('${escapeHtml(s.name)}')">${inBasket ? "✓ In Basket" : "+ Basket"}</button>
+                <button type="button" class="basket-btn ${inBasket ? "in-basket" : ""}" onclick="toggleBasketItem('${escapeHtml(s.name)}')">${inBasket ? "✓ On my list" : "+ Add to list"}</button>
               </div>
               ${bestHtml}
               ${trendHtml}
@@ -513,27 +897,27 @@
         }
       }
 
-      // 4. Render store basket ranking below the deals
+      // 4. Store comparison below
       const ranking = computeBasketRanking(staples, myBasket, activeAreaId);
       const heading = document.getElementById("basketHeading");
       const countBadge = document.getElementById("basketCountBadge");
       if (heading) {
         heading.textContent = myBasket.size > 0
-          ? `🛒 Your Basket (${myBasket.size} item${myBasket.size === 1 ? "" : "s"}) — Best Stores (${areaLabel})`
-          : `🏪 Compare Cheapest Stores (${areaLabel} · Click a store to filter items above)`;
+          ? `Where to Shop Your List (${myBasket.size} item${myBasket.size === 1 ? "" : "s"})`
+          : `Compare Stores in ${areaLabel}`;
       }
       if (countBadge) {
-        countBadge.textContent = selectedStore ? `Filtering: ${selectedStore} (click again to clear)` : `${staples.length} staples tracked`;
+        countBadge.textContent = selectedStore ? `Filtering: ${selectedStore} (click again to clear)` : "Click a store to filter items above";
       }
       const strip = document.getElementById("storeStrip");
       if (strip) {
-        strip.innerHTML = ranking.slice(0, 6).map(r => `
+        strip.innerHTML = ranking.slice(0, 8).map(r => `
           <button type="button" class="store-tile ${selectedStore === r.merchant ? "active" : ""}" onclick="selectStoreFilter('${escapeHtml(r.merchant)}')">
             <div class="store-name">${escapeHtml(r.merchant)}</div>
-            <div class="store-meta">${r.matched_items} staple${r.matched_items === 1 ? "" : "s"} on flyer</div>
+            <div class="store-meta">${r.matched_items} item${r.matched_items === 1 ? "" : "s"} available</div>
             <div class="store-total">$${r.total_price.toFixed(2)}</div>
           </button>
-        `).join("") || `<div style="color:var(--muted);font-size:0.84rem;">No matching store flyer deals found.</div>`;
+        `).join("") || `<div style="color:var(--muted);font-size:0.86rem;">No matching stores found.</div>`;
       }
     }
 
@@ -562,7 +946,7 @@
       } catch (err) {
         const grid = document.getElementById("stapleGrid");
         if (grid) {
-          grid.innerHTML = `<div class="card" style="grid-column:1/-1;color:var(--muted);">Run <code>python scout.py</code> to generate <code>docs/latest-deals.json</code>, or serve <code>docs/</code> via Cloudflare Pages.</div>`;
+          grid.innerHTML = `<div class="empty-card">Could not load weekly deals yet. Please refresh in a moment.</div>`;
         }
       }
     }
