@@ -1,0 +1,305 @@
+"""Grocery Scout (Toronto GTA) — Weekly Flyer & Unit-Price Tracker."""
+
+import json
+import os
+import re
+import statistics
+import sys
+import time
+from datetime import datetime, timezone
+from typing import Optional
+
+import requests
+
+FLIPP_SEARCH_URL = "https://backflipp.wishabi.com/flipp/items/search"
+DEFAULT_POSTAL_CODE = "M5V2T6"
+
+# Major Toronto / GTA grocery chains we prioritize
+GTA_GROCERS: dict[str, str] = {
+    "no frills": "No Frills",
+    "freshco": "FreshCo",
+    "food basics": "Food Basics",
+    "walmart": "Walmart",
+    "metro": "Metro",
+    "loblaws": "Loblaws",
+    "sobeys": "Sobeys",
+    "real canadian superstore": "Superstore",
+    "superstore": "Superstore",
+    "farm boy": "Farm Boy",
+    "t&t": "T&T Supermarket",
+    "costco": "Costco",
+    "fortinos": "Fortinos",
+    "longo": "Longo's",
+    "nations": "Nations",
+    "oceans": "Oceans",
+    "shoppers drug mart": "Shoppers Drug Mart",
+    "rexall": "Rexall",
+    "giant tiger": "Giant Tiger",
+}
+
+DEFAULT_TORONTO_STAPLES: list[dict] = [
+    {"name": "Large Eggs (12 pk)", "query": "large eggs", "category": "Dairy & Eggs"},
+    {"name": "Milk (2L / 4L)", "query": "milk 4L", "category": "Dairy & Eggs"},
+    {"name": "Butter (454g)", "query": "butter 454g", "category": "Dairy & Eggs"},
+    {"name": "Chicken Breast", "query": "chicken breast", "category": "Meat & Seafood"},
+    {"name": "Lean Ground Beef", "query": "ground beef", "category": "Meat & Seafood"},
+    {"name": "Atlantic Salmon", "query": "salmon fillet", "category": "Meat & Seafood"},
+    {"name": "Strawberries", "query": "strawberries", "category": "Produce"},
+    {"name": "Avocados", "query": "avocados", "category": "Produce"},
+    {"name": "Broccoli", "query": "broccoli", "category": "Produce"},
+    {"name": "Apples", "query": "apples", "category": "Produce"},
+    {"name": "Jasmine Rice", "query": "jasmine rice", "category": "Pantry"},
+    {"name": "Olive Oil", "query": "olive oil", "category": "Pantry"},
+]
+
+
+def normalize_merchant(raw_name: str) -> Optional[str]:
+    lower = str(raw_name or "").strip().lower()
+    if not lower:
+        return None
+    for key, canonical in GTA_GROCERS.items():
+        if key in lower:
+            return canonical
+    return None
+
+
+def parse_effective_price(
+    current_price,
+    pre_price_text: Optional[str] = None,
+) -> Optional[float]:
+    """Handle multi-buy pricing like pre_price_text='2 for' with current_price=5.00 -> 2.50."""
+    try:
+        price = float(current_price)
+    except (TypeError, ValueError):
+        return None
+    if price <= 0:
+        return None
+
+    pre = str(pre_price_text or "").strip().lower()
+    m = re.search(r"(\d+)\s*(?:for\b|/|x\b)", pre)
+    if m:
+        qty = int(m.group(1))
+        if 2 <= qty <= 12:
+            return round(price / qty, 2)
+    return round(price, 2)
+
+
+def normalize_unit_price(
+    price: float,
+    item_name: str,
+    post_price_text: Optional[str] = None,
+) -> tuple[Optional[float], Optional[str]]:
+    """
+    Normalize flyer price into standard comparable units:
+      - Weight -> $/kg (and $/100g equivalent)
+      - Volume -> $/L
+      - Count (e.g. 12 pk / dozen) -> $/ea
+    """
+    text = f"{item_name or ''} {post_price_text or ''}".lower()
+
+    # Direct per-lb or per-kg pricing (e.g. "$4.99 /lb" or "$10.99 /kg")
+    if re.search(r"(?:/|\bper\s+)lb\b|\blb\.\b", text):
+        return round(price * 2.20462, 2), "$/kg"
+    if re.search(r"(?:/|\bper\s+)kg\b", text):
+        return round(price, 2), "$/kg"
+    if re.search(r"(?:/|\bper\s+)100\s*g\b", text):
+        return round(price * 10.0, 2), "$/kg"
+
+    # Explicit weight in kg (e.g. "1.5 kg", "8kg")
+    m_kg = re.search(r"(\d+(?:\.\d+)?)\s*kg\b", text)
+    if m_kg:
+        kg = float(m_kg.group(1))
+        if 0.05 <= kg <= 50:
+            return round(price / kg, 2), "$/kg"
+
+    # Explicit weight in lb (e.g. "2 lb", "1.5 lbs")
+    m_lb = re.search(r"(\d+(?:\.\d+)?)\s*(?:lb|lbs)\b", text)
+    if m_lb:
+        kg = float(m_lb.group(1)) * 0.453592
+        if 0.05 <= kg <= 50:
+            return round(price / kg, 2), "$/kg"
+
+    # Explicit weight in grams (e.g. "454g", "500 g")
+    m_g = re.search(r"(\d+(?:\.\d+)?)\s*g\b", text)
+    if m_g:
+        grams = float(m_g.group(1))
+        if 20 <= grams <= 25000:
+            return round(price / (grams / 1000.0), 2), "$/kg"
+
+    # Explicit volume in L (e.g. "4 L", "2L", "1.5L")
+    m_l = re.search(r"(\d+(?:\.\d+)?)\s*l\b", text)
+    if m_l:
+        liters = float(m_l.group(1))
+        if 0.1 <= liters <= 30:
+            return round(price / liters, 2), "$/L"
+
+    # Explicit volume in ml (e.g. "750 ml", "500ml")
+    m_ml = re.search(r"(\d+(?:\.\d+)?)\s*ml\b", text)
+    if m_ml:
+        liters = float(m_ml.group(1)) / 1000.0
+        if 0.05 <= liters <= 30:
+            return round(price / liters, 2), "$/L"
+
+    # Pack counts (e.g. "12 pk", "18 pack", "dozen")
+    if "dozen" in text:
+        return round(price / 12.0, 2), "$/ea"
+    m_pk = re.search(r"(\d+)\s*(?:pk|pack|ct|count|'s)\b", text)
+    if m_pk:
+        cnt = int(m_pk.group(1))
+        if 2 <= cnt <= 100:
+            return round(price / cnt, 2), "$/ea"
+
+    return round(price, 2), "$/ea"
+
+
+def fetch_flipp_offers(query: str, postal_code: str = DEFAULT_POSTAL_CODE) -> list[dict]:
+    """Fetch live GTA flyer offers from Flipp for a search query."""
+    clean_postal = re.sub(r"[^A-Z0-9]", "", str(postal_code or DEFAULT_POSTAL_CODE).upper())
+    if len(clean_postal) < 6:
+        clean_postal = DEFAULT_POSTAL_CODE
+
+    resp = requests.get(
+        FLIPP_SEARCH_URL,
+        params={"locale": "en-ca", "postal_code": clean_postal, "q": query},
+        headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) GroceryScout/1.0"},
+        timeout=20,
+    )
+    resp.raise_for_status()
+    data = resp.json()
+
+    offers = []
+    seen = set()
+    for item in data.get("items") or []:
+        if not isinstance(item, dict):
+            continue
+        merchant = normalize_merchant(item.get("merchant_name"))
+        if not merchant:
+            continue
+        name = str(item.get("name") or "").strip()
+        if not name:
+            continue
+        eff_price = parse_effective_price(item.get("current_price"), item.get("pre_price_text"))
+        if eff_price is None:
+            continue
+
+        unit_price, unit_label = normalize_unit_price(eff_price, name, item.get("post_price_text"))
+        dedupe_key = (merchant, name.lower(), eff_price)
+        if dedupe_key in seen:
+            continue
+        seen.add(dedupe_key)
+
+        offers.append({
+            "merchant": merchant,
+            "item_name": name,
+            "price": eff_price,
+            "raw_price": float(item["current_price"]),
+            "pre_price_text": item.get("pre_price_text"),
+            "post_price_text": item.get("post_price_text"),
+            "unit_price": unit_price,
+            "unit_label": unit_label,
+            "is_flyer": item.get("item_type") != "ecom",
+            "sale_story": item.get("sale_story") or None,
+            "valid_from": item.get("valid_from"),
+            "valid_to": item.get("valid_to"),
+            "image_url": item.get("clean_image_url") or item.get("clipping_image_url"),
+        })
+
+    # Sort by normalized unit_price first, then raw price
+    offers.sort(key=lambda o: (o["unit_price"] if o["unit_price"] is not None else 999999, o["price"]))
+    return offers
+
+
+def evaluate_deal_verdict(current_price: float, past_prices: list[float]) -> dict:
+    """Classify a weekly flyer price as All-Time Low, Real Deal, Typical, or Above Typical."""
+    if not past_prices:
+        return {"code": "baseline", "label": "First check", "avg": None, "low": None}
+
+    avg = statistics.mean(past_prices)
+    low = min(past_prices)
+    if current_price <= low:
+        return {"code": "all_time_low", "label": "🔥 All-Time Low", "avg": round(avg, 2), "low": round(low, 2)}
+    if current_price <= avg * 0.88:
+        return {"code": "real_deal", "label": "✓ Real Deal", "avg": round(avg, 2), "low": round(low, 2)}
+    if current_price >= avg * 1.08:
+        return {"code": "fake_sale", "label": "⚠️ Above Typical", "avg": round(avg, 2), "low": round(low, 2)}
+    return {"code": "typical", "label": "Typical Sale", "avg": round(avg, 2), "low": round(low, 2)}
+
+
+def compute_basket_summary(staple_results: list[dict]) -> list[dict]:
+    """Rank GTA grocers by how many tracked staples they have on flyer and estimated basket total."""
+    by_store: dict[str, list[dict]] = {}
+    for s in staple_results:
+        best_per_store: dict[str, dict] = {}
+        for o in s.get("offers") or []:
+            m = o["merchant"]
+            if m not in best_per_store or o["price"] < best_per_store[m]["price"]:
+                best_per_store[m] = o
+        for m, offer in best_per_store.items():
+            by_store.setdefault(m, []).append({"staple": s["name"], "price": offer["price"]})
+
+    ranking = []
+    for merchant, items in by_store.items():
+        ranking.append({
+            "merchant": merchant,
+            "matched_items": len(items),
+            "total_price": round(sum(i["price"] for i in items), 2),
+            "items": items,
+        })
+    ranking.sort(key=lambda r: (-r["matched_items"], r["total_price"]))
+    return ranking
+
+
+def build_item_key(postal_code: str, query: str) -> str:
+    fsa = re.sub(r"[^A-Z0-9]", "", str(postal_code or DEFAULT_POSTAL_CODE).upper())[:3] or "M5V"
+    norm_q = re.sub(r"[^a-z0-9]+", "-", str(query or "").strip().lower()).strip("-")
+    return f"GTA|{fsa}|{norm_q}"
+
+
+def run_weekly_scout(postal_code: str = DEFAULT_POSTAL_CODE, output_json: str = "docs/latest-deals.json"):
+    """Fetch weekly Toronto GTA flyer deals for default staples and write snapshot JSON (+ optional Supabase)."""
+    checked_at = datetime.now(timezone.utc).isoformat()
+    results = []
+
+    for staple in DEFAULT_TORONTO_STAPLES:
+        try:
+            offers = fetch_flipp_offers(staple["query"], postal_code=postal_code)
+            best = offers[0] if offers else None
+            results.append({
+                "name": staple["name"],
+                "query": staple["query"],
+                "category": staple["category"],
+                "item_key": build_item_key(postal_code, staple["query"]),
+                "cheapest": best,
+                "offers": offers[:8],
+            })
+            if best:
+                print(
+                    f"[OK] {staple['name']}: {best['merchant']} ${best['price']:.2f} "
+                    f"({best['unit_price']:.2f} {best['unit_label']}) — {len(offers)} GTA offers"
+                )
+            else:
+                print(f"[Info] {staple['name']}: 0 matching GTA flyer offers this week")
+            time.sleep(0.4)  # polite pacing
+        except Exception as e:
+            print(f"[Warn] Failed fetching '{staple['name']}': {type(e).__name__}: {e}")
+
+    payload = {
+        "region": "Toronto (GTA)",
+        "postal_code": postal_code,
+        "updated_at": checked_at,
+        "staples": results,
+        "basket_ranking": compute_basket_summary(results),
+    }
+
+    os.makedirs(os.path.dirname(output_json) or ".", exist_ok=True)
+    with open(output_json, "w", encoding="utf-8") as f:
+        json.dump(payload, f, indent=2)
+    print(f"[Done] Wrote {len(results)} staples to {output_json}")
+    return payload
+
+
+if __name__ == "__main__":
+    postal = os.environ.get("POSTAL_CODE", DEFAULT_POSTAL_CODE)
+    if len(sys.argv) >= 2 and sys.argv[1].strip():
+        postal = sys.argv[1].strip()
+    run_weekly_scout(postal_code=postal)

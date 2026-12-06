@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Grocery Scout — Toronto GTA Flyer &amp; Unit-Price Tracker</title>
+  <meta name="description" content="Compare weekly Toronto GTA grocery flyers (No Frills, FreshCo, Food Basics, Walmart, Metro, Sobeys, Loblaws, T&T) by normalized unit price and find the cheapest store for your basket." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg: #080d1a;
+      --surface: #0d1526;
+      --card: #111b2e;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --good: #34d399;
+      --warn: #fbbf24;
+      --border: rgba(148, 163, 184, 0.16);
+      --border-strong: rgba(148, 163, 184, 0.28);
+      --shadow: 0 12px 32px rgba(2, 6, 23, 0.45);
+    }
+    * { box-sizing: border-box; font-family: "Inter", system-ui, -apple-system, sans-serif; }
+    body {
+      margin: 0;
+      padding: 24px 16px 56px;
+      background:
+        radial-gradient(900px 420px at 50% -120px, rgba(52, 211, 153, 0.12), transparent 70%),
+        radial-gradient(600px 300px at 85% 0%, rgba(56, 189, 248, 0.1), transparent 70%),
+        var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      -webkit-font-smoothing: antialiased;
+    }
+    .container { max-width: 960px; margin: 0 auto; }
+    .topbar {
+      display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
+      background: rgba(17, 27, 46, 0.85); backdrop-filter: blur(12px);
+      border: 1px solid var(--border); border-radius: 16px; padding: 14px 18px; margin-bottom: 18px;
+      box-shadow: var(--shadow);
+    }
+    .brand { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; font-size: 1.12rem; letter-spacing: -0.02em; }
+    .pill { display: inline-flex; align-items: center; gap: 5px; padding: 4px 10px; border-radius: 999px; font-size: 0.75rem; font-weight: 600; background: rgba(52, 211, 153, 0.12); border: 1px solid rgba(52, 211, 153, 0.35); color: #6ee7b7; }
+    .pill.muted { background: var(--surface); border-color: var(--border); color: var(--muted); }
+    .card { background: var(--card); border: 1px solid var(--border); border-radius: 16px; padding: 18px 20px; margin-bottom: 16px; box-shadow: 0 8px 24px rgba(2, 6, 23, 0.3); }
+    .section-title { font-size: 0.82rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin-bottom: 12px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px; }
+    .store-strip { display: grid; grid-template-columns: repeat(auto-fill, minmax(155px, 1fr)); gap: 10px; }
+    .store-tile {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 12px;
+      cursor: pointer; text-align: left; color: var(--text); transition: border-color 0.15s ease, transform 0.12s ease;
+    }
+    .store-tile:hover { border-color: var(--accent); transform: translateY(-1px); }
+    .store-tile.active { border-color: var(--good); background: rgba(52, 211, 153, 0.08); }
+    .store-name { font-weight: 700; font-size: 0.9rem; margin-bottom: 4px; }
+    .store-meta { font-size: 0.76rem; color: var(--muted); }
+    .store-total { font-size: 1.05rem; font-weight: 700; color: var(--good); margin-top: 6px; }
+    .controls { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-bottom: 16px; }
+    .controls input {
+      flex: 1 1 220px; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--border);
+      background: var(--surface); color: var(--text); font-size: 0.9rem;
+    }
+    .controls input:focus { outline: none; border-color: var(--accent); }
+    .cat-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+    .cat-btn {
+      background: var(--surface); color: var(--muted); border: 1px solid var(--border);
+      padding: 7px 12px; border-radius: 999px; font-size: 0.78rem; font-weight: 600; cursor: pointer;
+    }
+    .cat-btn.active { background: rgba(56, 189, 248, 0.16); border-color: rgba(56, 189, 248, 0.45); color: var(--accent); }
+    .staple-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(290px, 1fr)); gap: 14px; }
+    .staple-card { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 16px; display: flex; flex-direction: column; gap: 10px; }
+    .staple-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; }
+    .staple-title { font-weight: 700; font-size: 0.98rem; }
+    .staple-cat { font-size: 0.7rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.04em; margin-top: 2px; }
+    .best-box { background: var(--surface); border: 1px solid rgba(52, 211, 153, 0.3); border-radius: 11px; padding: 11px 12px; display: flex; justify-content: space-between; align-items: center; gap: 10px; }
+    .best-price { font-size: 1.25rem; font-weight: 700; color: var(--good); }
+    .best-unit { font-size: 0.75rem; color: var(--accent); font-weight: 600; margin-top: 2px; }
+    .best-store { text-align: right; font-size: 0.84rem; font-weight: 600; }
+    .best-item { font-size: 0.76rem; color: var(--muted); margin-top: 2px; max-width: 170px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+    .basket-btn {
+      background: rgba(56, 189, 248, 0.1); color: var(--accent); border: 1px solid rgba(56, 189, 248, 0.35);
+      padding: 5px 10px; border-radius: 8px; font-size: 0.74rem; font-weight: 600; cursor: pointer;
+    }
+    .basket-btn.in-basket { background: rgba(52, 211, 153, 0.16); color: #6ee7b7; border-color: rgba(52, 211, 153, 0.45); }
+    details.offers-drawer { font-size: 0.8rem; }
+    details.offers-drawer > summary { cursor: pointer; color: var(--muted); font-weight: 600; user-select: none; }
+    .offer-row { display: flex; justify-content: space-between; gap: 8px; padding: 6px 0; border-bottom: 1px solid var(--border); font-size: 0.78rem; }
+    .offer-row:last-child { border-bottom: none; }
+    .footer { text-align: center; margin-top: 28px; font-size: 0.78rem; color: var(--muted); }
+    .footer a { color: var(--accent); text-decoration: none; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="topbar">
+      <div class="brand">
+        <span>🛒 Grocery Scout</span>
+        <span class="pill">Toronto GTA</span>
+      </div>
+      <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap;">
+        <span class="pill muted" id="postalBadge">Postal: M5V2T6</span>
+        <span class="pill muted" id="updatedBadge">Loading weekly flyers...</span>
+      </div>
+    </div>
+
+    <div class="card" id="basketCard">
+      <div class="section-title">
+        <span id="basketHeading">🏪 Cheapest GTA Stores This Week (Click a store to filter)</span>
+        <span id="basketCountBadge" class="pill muted">All tracked staples</span>
+      </div>
+      <div class="store-strip" id="storeStrip"></div>
+    </div>
+
+    <div class="controls">
+      <input id="searchInput" type="search" placeholder="Filter staples or items (e.g. eggs, chicken, salmon, T&amp;T)..." oninput="renderDeals()" />
+      <div class="cat-pills" id="categoryPills"></div>
+    </div>
+
+    <div class="staple-grid" id="stapleGrid"></div>
+
+    <div class="footer">
+      Grocery Scout (Toronto GTA) · Weekly Thursday flyer refresh · Part of the <a href="https://flyfarescout.com" target="_blank" rel="noopener noreferrer">Fare Scout</a> family
+    </div>
+  </div>
+
+  <script src="supabase-config.js"></script>
+  <script>
+    let dealData = null;
+    let selectedCategory = "All";
+    let selectedStore = "";
+    let myBasket = new Set();
+
+    function escapeHtml(val) {
+      return String(val ?? "").replace(/[&<>"']/g, c => ({
+        "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"
+      })[c]);
+    }
+
+    function formatShortDate(iso) {
+      if (!iso) return "";
+      const d = new Date(iso);
+      if (Number.isNaN(d.getTime())) return String(iso);
+      return d.toLocaleDateString(undefined, { month: "short", day: "numeric" });
+    }
+
+    function computeBasketRanking(staples, basketSet) {
+      const targetStaples = basketSet && basketSet.size > 0
+        ? staples.filter(s => basketSet.has(s.name))
+        : staples;
+      const byStore = {};
+      targetStaples.forEach(s => {
+        const bestPerStore = {};
+        (s.offers || []).forEach(o => {
+          if (!bestPerStore[o.merchant] || o.price < bestPerStore[o.merchant].price) {
+            bestPerStore[o.merchant] = o;
+          }
+        });
+        Object.entries(bestPerStore).forEach(([merchant, offer]) => {
+          if (!byStore[merchant]) byStore[merchant] = { merchant, matched_items: 0, total_price: 0 };
+          byStore[merchant].matched_items += 1;
+          byStore[merchant].total_price += Number(offer.price || 0);
+        });
+      });
+      return Object.values(byStore)
+        .map(x => ({ ...x, total_price: Math.round(x.total_price * 100) / 100 }))
+        .sort((a, b) => b.matched_items - a.matched_items || a.total_price - b.total_price);
+    }
+
+    function toggleBasketItem(name) {
+      if (myBasket.has(name)) myBasket.delete(name);
+      else myBasket.add(name);
+      try { window.localStorage.setItem("gs_basket", JSON.stringify(Array.from(myBasket))); } catch (_) {}
+      renderDeals();
+    }
+
+    function selectStoreFilter(merchant) {
+      selectedStore = selectedStore === merchant ? "" : merchant;
+      renderDeals();
+    }
+
+    function selectCategory(cat) {
+      selectedCategory = cat;
+      renderDeals();
+    }
+
+    function renderDeals() {
+      if (!dealData || !Array.isArray(dealData.staples)) return;
+      const staples = dealData.staples;
+
+      // 1. Render store basket ranking
+      const ranking = computeBasketRanking(staples, myBasket);
+      const heading = document.getElementById("basketHeading");
+      const countBadge = document.getElementById("basketCountBadge");
+      if (heading) {
+        heading.textContent = myBasket.size > 0
+          ? `🛒 Your Basket (${myBasket.size} item${myBasket.size === 1 ? "" : "s"}) — Best GTA Stores`
+          : "🏪 Cheapest GTA Stores This Week (Click a store to filter)";
+      }
+      if (countBadge) {
+        countBadge.textContent = selectedStore ? `Filtering: ${selectedStore} (click again to clear)` : `${staples.length} staples tracked`;
+      }
+      const strip = document.getElementById("storeStrip");
+      if (strip) {
+        strip.innerHTML = ranking.slice(0, 6).map(r => `
+          <button type="button" class="store-tile ${selectedStore === r.merchant ? "active" : ""}" onclick="selectStoreFilter('${escapeHtml(r.merchant)}')">
+            <div class="store-name">${escapeHtml(r.merchant)}</div>
+            <div class="store-meta">${r.matched_items} staple${r.matched_items === 1 ? "" : "s"} on flyer</div>
+            <div class="store-total">$${r.total_price.toFixed(2)}</div>
+          </button>
+        `).join("") || `<div style="color:var(--muted);font-size:0.84rem;">No matching store flyer deals found.</div>`;
+      }
+
+      // 2. Render category pills
+      const categories = ["All", ...new Set(staples.map(s => s.category || "Pantry"))];
+      const catEl = document.getElementById("categoryPills");
+      if (catEl) {
+        catEl.innerHTML = categories.map(cat => `
+          <button type="button" class="cat-btn ${selectedCategory === cat ? "active" : ""}" onclick="selectCategory('${escapeHtml(cat)}')">${escapeHtml(cat)}</button>
+        `).join("");
+      }
+
+      // 3. Filter and render staple cards
+      const q = (document.getElementById("searchInput")?.value || "").trim().toLowerCase();
+      const filtered = staples.filter(s => {
+        if (selectedCategory !== "All" && s.category !== selectedCategory) return false;
+        const offers = selectedStore ? (s.offers || []).filter(o => o.merchant === selectedStore) : (s.offers || []);
+        if (selectedStore && !offers.length) return false;
+        if (!q) return true;
+        const blob = `${s.name} ${s.category} ${offers.map(o => `${o.merchant} ${o.item_name}`).join(" ")}`.toLowerCase();
+        return blob.includes(q);
+      });
+
+      const grid = document.getElementById("stapleGrid");
+      if (!grid) return;
+      if (!filtered.length) {
+        grid.innerHTML = `<div class="card" style="grid-column:1/-1;color:var(--muted);">No staples match your current filter.</div>`;
+        return;
+      }
+
+      grid.innerHTML = filtered.map(s => {
+        const offers = selectedStore ? (s.offers || []).filter(o => o.merchant === selectedStore) : (s.offers || []);
+        const best = offers[0] || null;
+        const inBasket = myBasket.has(s.name);
+        const validLabel = best && best.valid_to ? `Until ${formatShortDate(best.valid_to)}` : "This week's flyer";
+        const bestHtml = best
+          ? `<div class="best-box">
+              <div>
+                <div class="best-price">$${Number(best.price).toFixed(2)}</div>
+                <div class="best-unit">${best.unit_price ? `$${Number(best.unit_price).toFixed(2)} ${escapeHtml(best.unit_label || "")}` : ""}</div>
+              </div>
+              <div class="best-store">
+                <div>${escapeHtml(best.merchant)}</div>
+                <div class="best-item" title="${escapeHtml(best.item_name)}">${escapeHtml(best.item_name)}</div>
+                <div style="font-size:0.7rem;color:var(--muted);margin-top:2px;">${escapeHtml(validLabel)}</div>
+              </div>
+            </div>`
+          : `<div class="best-box" style="border-color:var(--border);color:var(--muted);font-size:0.82rem;">No GTA flyer deal this week</div>`;
+
+        const otherOffersHtml = offers.length > 1
+          ? `<details class="offers-drawer">
+              <summary>Compare all ${offers.length} GTA flyer offers</summary>
+              <div style="margin-top:8px;">
+                ${offers.map(o => `
+                  <div class="offer-row">
+                    <span><strong>${escapeHtml(o.merchant)}</strong> · ${escapeHtml(o.item_name)}</span>
+                    <span style="white-space:nowrap;color:var(--good);font-weight:600;">$${Number(o.price).toFixed(2)}${o.unit_price ? ` <span style="color:var(--muted);font-weight:400;">($${Number(o.unit_price).toFixed(2)} ${escapeHtml(o.unit_label || "")})</span>` : ""}</span>
+                  </div>
+                `).join("")}
+              </div>
+            </details>`
+          : "";
+
+        return `<div class="staple-card">
+          <div class="staple-head">
+            <div>
+              <div class="staple-title">${escapeHtml(s.name)}</div>
+              <div class="staple-cat">${escapeHtml(s.category || "Pantry")}</div>
+            </div>
+            <button type="button" class="basket-btn ${inBasket ? "in-basket" : ""}" onclick="toggleBasketItem('${escapeHtml(s.name)}')">${inBasket ? "✓ In Basket" : "+ Basket"}</button>
+          </div>
+          ${bestHtml}
+          ${otherOffersHtml}
+        </div>`;
+      }).join("");
+    }
+
+    async function init() {
+      try {
+        const saved = JSON.parse(window.localStorage.getItem("gs_basket") || "[]");
+        if (Array.isArray(saved)) myBasket = new Set(saved);
+      } catch (_) {}
+
+      try {
+        const res = await fetch("latest-deals.json", { cache: "no-store" });
+        if (!res.ok) throw new Error(`HTTP ${res.status}`);
+        dealData = await res.json();
+        const pb = document.getElementById("postalBadge");
+        const ub = document.getElementById("updatedBadge");
+        if (pb && dealData.postal_code) pb.textContent = `Postal: ${dealData.postal_code}`;
+        if (ub && dealData.updated_at) ub.textContent = `Updated ${formatShortDate(dealData.updated_at)}`;
+        renderDeals();
+      } catch (err) {
+        const grid = document.getElementById("stapleGrid");
+        if (grid) {
+          grid.innerHTML = `<div class="card" style="grid-column:1/-1;color:var(--muted);">Run <code>python scout.py</code> to generate <code>docs/latest-deals.json</code>, or serve <code>docs/</code> via Cloudflare Pages.</div>`;
+        }
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>

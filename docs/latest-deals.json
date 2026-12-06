@@ -1,0 +1,1694 @@
+{
+  "region": "Toronto (GTA)",
+  "postal_code": "M5V2T6",
+  "updated_at": "2026-12-06T00:24:59.662446+00:00",
+  "staples": [
+    {
+      "name": "Large Eggs (12 pk)",
+      "query": "large eggs",
+      "category": "Dairy & Eggs",
+      "item_key": "GTA|M5V|large-eggs",
+      "cheapest": {
+        "merchant": "Fortinos",
+        "item_name": "GREY RIDGE PREMIUM LARGE EGGS, 18'S",
+        "price": 4.99,
+        "raw_price": 4.99,
+        "pre_price_text": null,
+        "post_price_text": null,
+        "unit_price": 0.28,
+        "unit_label": "$/ea",
+        "is_flyer": true,
+        "sale_story": null,
+        "valid_from": "2026-12-03T05:00:00+00:00",
+        "valid_to": "2026-12-10T04:59:59+00:00",
+        "image_url": "https://f.wishabi.net/page_items/442230066/1795841144/extra_large.jpg"
+      },
+      "offers": [
+        {
+          "merchant": "Fortinos",
+          "item_name": "GREY RIDGE PREMIUM LARGE EGGS, 18'S",
+          "price": 4.99,
+          "raw_price": 4.99,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "unit_price": 0.28,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442230066/1795841144/extra_large.jpg"
+        },
+        {
+          "merchant": "No Frills",
+          "item_name": "GRAY RIDGE or PRESTIGE GRADE A LARGE WHITE EGGS, 18 pack",
+          "price": 4.99,
+          "raw_price": 4.99,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "unit_price": 0.28,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442151037/1795823012/extra_large.jpg"
+        },
+        {
+          "merchant": "No Frills",
+          "item_name": "PC\u00ae FREE RUN LARGE BROWN EGGS, 12's",
+          "price": 6.5,
+          "raw_price": 6.5,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "unit_price": 0.54,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442189854/1795809089/extra_large.jpg"
+        },
+        {
+          "merchant": "Fortinos",
+          "item_name": "YORKSHIRE VALLEY FARMS ORGANIC GRADE A LARGE EGGS, 12'S",
+          "price": 8.49,
+          "raw_price": 8.49,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "unit_price": 0.71,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442230379/1795841143/extra_large.jpg"
+        },
+        {
+          "merchant": "Shoppers Drug Mart",
+          "item_name": "GRADE \"A\" LARGE WHITE EGGS",
+          "price": 3.49,
+          "raw_price": 3.49,
+          "pre_price_text": null,
+          "post_price_text": "each SATURDAY, DECEMBER 5 & SUNDAY, DECEMBER 6 ONLY!",
+          "unit_price": 3.49,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-05T05:00:00+00:00",
+          "valid_to": "2026-12-07T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442312778/1796089356/extra_large.jpg"
+        },
+        {
+          "merchant": "Rexall",
+          "item_name": "GRADE A Large White Eggs",
+          "price": 3.89,
+          "raw_price": 3.89,
+          "pre_price_text": null,
+          "post_price_text": "ea.",
+          "unit_price": 3.89,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-04T05:00:00+00:00",
+          "valid_to": "2026-12-07T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442090661/1795757701/extra_large.jpg"
+        },
+        {
+          "merchant": "Longo's",
+          "item_name": "Gray Ridge Large White Eggs",
+          "price": 3.99,
+          "raw_price": 3.99,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "unit_price": 3.99,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NTg4MTQ5L2E4NThlZjg2LWU5MTUtMTFmMS04OWUzLTZhZWZiN2Y4YWEyYS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTlRnNE1UUTVMMkU0TlRobFpqZzJMV1U1TVRVdE1URm1NUzA0T1dVekxUWmhaV1ppTjJZNFlXRXlZUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzA0OTQ0Mn19fV19&Signature=KLtqh8MFcrmeIwFDRccwtYGAs8yq63jdrQ6OMAoZs2mmTqGN3j-TPrskTQTHKwnY6B4TdPXrYFTrOtLHGWucnxAqAXs~BB9mRL4XFM9hbgAqRt2WxE0Abcl2luRUrbiSDDtckekWhZLUia4gso6bxO99sH3tBcvNlvBWryA8fCWzla-Wjik~30X7DkQSDu3KD-HLYiuXECQ464mpzFQyQEzy-NkLj1K58QCSa4aQ0eZxOOG9XeVwRWxu5YPv2dww6C4jf3VCECWWlCVog1VPSL5lDB9XiFfZBXZ-b5~A~Zjb66eqiuacO9sBqa2ICO30nIFWYZZtiSt-8Dq0AQQawg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        },
+        {
+          "merchant": "T&T Supermarket",
+          "item_name": "BURNBRAE FARMS WHITE EGGS (EXTRA LARGE), 12pcs",
+          "price": 4.29,
+          "raw_price": 4.29,
+          "pre_price_text": null,
+          "post_price_text": "/ea",
+          "unit_price": 4.29,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-04T05:00:00+00:00",
+          "valid_to": "2026-12-11T04:59:59+00:00",
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI1NjM4NjcvMTc5NjI1NDkxNy9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTFOak00Tmpjdk1UYzVOakkxTkRreE55OWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcwODcxMTl9fX1dfQ__&Signature=pG4miLQeqOQeqcfR7k5v-scMBP-CBt-JKN~e1mi2wVEDsm1WKZtW5J1X5bDQ0Khm8Y9RyBNC94XHp0wLUH-c2VqjImJ3eltWDVHKykpILSqRAced8KBJ4Uow7Pr5zWCjzirxKEokrzEeiEvX9Y8cFBFPYiyj75AalX8IMA-rOh3dDNGznE4UBGWTsIafJpnSs5DvJG4S36d2HfBNzzo7z8Fj8YkaK191TY~wG8NBMKkAtXajemMgNXd5qZ-Ll4OYc~2O0xvWQvHQF99tROH1QAqixfJG2iV7RnNzoGH5X9kXuCNynf6woe-uC2wo9OygV0j3HeaAXrjczqkyRFQVHA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        }
+      ]
+    },
+    {
+      "name": "Milk (2L / 4L)",
+      "query": "milk 4L",
+      "category": "Dairy & Eggs",
+      "item_key": "GTA|M5V|milk-4l",
+      "cheapest": {
+        "merchant": "Shoppers Drug Mart",
+        "item_name": "NEILSON TRUTASTE MICROFILTERED MILK (4L), KRAFT SINGLES (22's) or CRACKER BARREL CHEESE SLICES (12's)",
+        "price": 6.19,
+        "raw_price": 6.19,
+        "pre_price_text": null,
+        "post_price_text": "each",
+        "unit_price": 1.55,
+        "unit_label": "$/L",
+        "is_flyer": true,
+        "sale_story": null,
+        "valid_from": "2026-12-05T05:00:00+00:00",
+        "valid_to": "2026-12-11T04:59:59+00:00",
+        "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDIzMTY5NzgvMTc5NjA4OTM4MS9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESXpNVFk1Tnpndk1UYzVOakE0T1RNNE1TOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcwODAyNDN9fX1dfQ__&Signature=Wfvj7dqEZx5619~KXXIQXclfNAlWmUPhAWMrkY8mVOH6fGTUeYz5qjQGwrBGuJm9jqjfqLNkFLL-txT4JZfqmys09kP5KyGBSVO1mLAdND5PCH2-GF1mqwpHslMmer6A2vltdkD9-Djsj5283RDeUDYgv5Wo0FDAvDMUHTFvBzX2NHZWZscZUP9SGql143ATwWnqyiz3NHqcgVcWUx3uQoTLcYIZqXi3gXsp5imQcclb60GCYH0o4Q-~7D-9YYecUUb5O-ieA48LxZcBo3nMauxhNMcQnmckEHtFX8r8~p0bjSsnioYMbgUo21xJ9Y2yZRVFkJ8wvrwUd4dl8QNg0w__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+      },
+      "offers": [
+        {
+          "merchant": "Shoppers Drug Mart",
+          "item_name": "NEILSON TRUTASTE MICROFILTERED MILK (4L), KRAFT SINGLES (22's) or CRACKER BARREL CHEESE SLICES (12's)",
+          "price": 6.19,
+          "raw_price": 6.19,
+          "pre_price_text": null,
+          "post_price_text": "each",
+          "unit_price": 1.55,
+          "unit_label": "$/L",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-05T05:00:00+00:00",
+          "valid_to": "2026-12-11T04:59:59+00:00",
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDIzMTY5NzgvMTc5NjA4OTM4MS9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESXpNVFk1Tnpndk1UYzVOakE0T1RNNE1TOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcwODAyNDN9fX1dfQ__&Signature=Wfvj7dqEZx5619~KXXIQXclfNAlWmUPhAWMrkY8mVOH6fGTUeYz5qjQGwrBGuJm9jqjfqLNkFLL-txT4JZfqmys09kP5KyGBSVO1mLAdND5PCH2-GF1mqwpHslMmer6A2vltdkD9-Djsj5283RDeUDYgv5Wo0FDAvDMUHTFvBzX2NHZWZscZUP9SGql143ATwWnqyiz3NHqcgVcWUx3uQoTLcYIZqXi3gXsp5imQcclb60GCYH0o4Q-~7D-9YYecUUb5O-ieA48LxZcBo3nMauxhNMcQnmckEHtFX8r8~p0bjSsnioYMbgUo21xJ9Y2yZRVFkJ8wvrwUd4dl8QNg0w__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        }
+      ]
+    },
+    {
+      "name": "Butter (454g)",
+      "query": "butter 454g",
+      "category": "Dairy & Eggs",
+      "item_key": "GTA|M5V|butter-454g",
+      "cheapest": {
+        "merchant": "Fortinos",
+        "item_name": "DANISA BUTTER COOKIES, 454 G",
+        "price": 6.99,
+        "raw_price": 6.99,
+        "pre_price_text": null,
+        "post_price_text": null,
+        "unit_price": 15.4,
+        "unit_label": "$/kg",
+        "is_flyer": true,
+        "sale_story": null,
+        "valid_from": "2026-12-03T05:00:00+00:00",
+        "valid_to": "2026-12-10T04:59:59+00:00",
+        "image_url": "https://f.wishabi.net/page_items/442230292/1795841133/extra_large.jpg"
+      },
+      "offers": [
+        {
+          "merchant": "Fortinos",
+          "item_name": "DANISA BUTTER COOKIES, 454 G",
+          "price": 6.99,
+          "raw_price": 6.99,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "unit_price": 15.4,
+          "unit_label": "$/kg",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442230292/1795841133/extra_large.jpg"
+        },
+        {
+          "merchant": "Fortinos",
+          "item_name": "LACTANTIA BUTTER QUARTERS, 454 g",
+          "price": 8.49,
+          "raw_price": 8.49,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "unit_price": 18.7,
+          "unit_label": "$/kg",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442230201/1795841150/extra_large.jpg"
+        },
+        {
+          "merchant": "Shoppers Drug Mart",
+          "item_name": "PC MILK CHOCOLATE COVERED SPONGE TOFFEE (125g), WONDERFUL COPENHAGEN BUTTER COOKIES TIN (454g) or HERSHEY'S KISSES (180g)",
+          "price": 4.99,
+          "raw_price": 4.99,
+          "pre_price_text": null,
+          "post_price_text": "each SATURDAY, DECEMBER 5 & SUNDAY, DECEMBER 6 ONLY!",
+          "unit_price": 39.92,
+          "unit_label": "$/kg",
+          "is_flyer": true,
+          "sale_story": "Rest of Week 6.49",
+          "valid_from": "2026-12-05T05:00:00+00:00",
+          "valid_to": "2026-12-07T04:59:59+00:00",
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjAwMzI5L2QwMTBkZDNjLWVhYWUtMTFmMS1iMmUzLTY2M2EyNDBjZGI2Zi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpBd016STVMMlF3TVRCa1pETmpMV1ZoWVdVdE1URm1NUzFpTW1VekxUWTJNMkV5TkRCalpHSTJaaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzA4NzA1NH19fV19&Signature=CNysd2p8dOUYg74x5CcauJAhn0hKUwtpRu09ptnLjPI0P-K2CEoHUg5Ih4klgaz3DudIQd4iUhjHxmbpKuXiH3UBqOZEY7NOZ1hjjKW6TFGAzMqy7zDUwBHqiHW56Z-8~wMw-EG2Tca3ROJb1zkfAEW9tJHb2DXg7L0h2KBU7a3A8bQOjfLGjlqXuU216xZffjVvx6JZJCywT~BY1swiOjhzU2syaQGl~P3TBL2DA5zvzPWOPaaOz0wYfXpMQ4RK-q--Y3OX-zGu81PeGX~UZavYvXj1b-sHPOBvK~eoqmE7WmcTKA3QVUibbDkClWIgYPunwvUIR9JA6GUYMa451w__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        }
+      ]
+    },
+    {
+      "name": "Chicken Breast",
+      "query": "chicken breast",
+      "category": "Meat & Seafood",
+      "item_key": "GTA|M5V|chicken-breast",
+      "cheapest": {
+        "merchant": "Metro",
+        "item_name": "MAPLE LODGE CHICKEN BREAST",
+        "price": 3.49,
+        "raw_price": 3.49,
+        "pre_price_text": null,
+        "post_price_text": null,
+        "unit_price": 3.49,
+        "unit_label": "$/ea",
+        "is_flyer": true,
+        "sale_story": "15-16g OF PROTEIN PER 100g",
+        "valid_from": "2026-12-03T05:00:00+00:00",
+        "valid_to": "2026-12-10T04:59:59+00:00",
+        "image_url": "https://f.wishabi.net/page_items/442283135/1796151370/extra_large.jpg"
+      },
+      "offers": [
+        {
+          "merchant": "Metro",
+          "item_name": "MAPLE LODGE CHICKEN BREAST",
+          "price": 3.49,
+          "raw_price": 3.49,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "unit_price": 3.49,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": "15-16g OF PROTEIN PER 100g",
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442283135/1796151370/extra_large.jpg"
+        },
+        {
+          "merchant": "Superstore",
+          "item_name": "CHICKEN BREAST",
+          "price": 4.88,
+          "raw_price": 4.88,
+          "pre_price_text": null,
+          "post_price_text": "lb",
+          "unit_price": 4.88,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": "SAVE UP TO 41%",
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442176256/1795808731/extra_large.jpg"
+        },
+        {
+          "merchant": "Walmart",
+          "item_name": "Maple Leaf Prime raised without antibiotics 3-piece boneless skinless chicken breasts",
+          "price": 6.34,
+          "raw_price": 6.34,
+          "pre_price_text": null,
+          "post_price_text": "lb",
+          "unit_price": 6.34,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": "Rollback",
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NTg5NDQ5LzgwZmEzNGM4LWU5NDEtMTFmMS05Yzk1LTBlODQ1M2VlYzg0ZC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTlRnNU5EUTVMemd3Wm1Fek5HTTRMV1U1TkRFdE1URm1NUzA1WXprMUxUQmxPRFExTTJWbFl6ZzBaQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzA4NDQ5OH19fV19&Signature=JIy9A4e-g8aZ~grfBQVQhgQRIxNdkQ4dTVy0YTzxMpTfXHMlEo5oZjSSJQorR0dPrktP7k8IyC1YMhhZ1P8Nz36QLmL~5qZC20B7N1o2pVga-bLf7Vs2VYdJf1k5W~Hi9ITcbztg7dsYXlPB9xVaLpXqI6oI9clnm2t0X8umUIBDos5X5uPXso4UQ7WJJS9jAMR4XMfIFHDySxEtf16lpA8FcZd1vWG6ihylUZxLSM5MP5-5GdTtASOB~dgukRf9uyYdhWvzW5NCrMs9Lr2sNqKRDv2T2nu3d~jb4TPID8s1n7YY~8zwGGhaI7XLR7n8aNPUUbcPdmOsq4VJBvH0tQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        },
+        {
+          "merchant": "Metro",
+          "item_name": "FRESH SPLIT CHICKEN BREAST",
+          "price": 2.99,
+          "raw_price": 2.99,
+          "pre_price_text": null,
+          "post_price_text": "/lb",
+          "unit_price": 6.59,
+          "unit_label": "$/kg",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442282944/1796009468/extra_large.jpg"
+        },
+        {
+          "merchant": "Longo's",
+          "item_name": "duBreton Organic Boneless Center Cut Chicken Breast Filets",
+          "price": 9.99,
+          "raw_price": 9.99,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "unit_price": 9.99,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": "SAVE $1",
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NTg4MTUyL2FkYTI3NWQ0LWU5MTUtMTFmMS04ZTBjLThlMzE0NDUwMGE2Yy94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTlRnNE1UVXlMMkZrWVRJM05XUTBMV1U1TVRVdE1URm1NUzA0WlRCakxUaGxNekUwTkRVd01HRTJZeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzExMzAzMH19fV19&Signature=M1uXrau7KU-dRAOllOsu030DVgbr8~Ai7ZinPcZyRai3t9s3GrWxundIdB4speXrYrrFRc6FCUfFa8aRyEiy7f6TYmbTGRZmioTatcoORw9mnVH6QYdOsYSP21Hel9Ywi9PCowyg0891WQbTRZbjOf5dcjAJtc8L5nJGkdA88eliAV6fESr53F7FYX2hFEFXIG9qL-SMj0754br~MgxOTKHRUGjNmvGe28VElViSgVoKtIwTOCKak4WEBJUCdxwh19REwOu6NFBs295FacQFtpaOTf9CBU4m7Rp-wbvugPg7iEFRGxCGrZPMgTd~fSuNae8PIZRyojDEGYtHgwPlvw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        },
+        {
+          "merchant": "FreshCo",
+          "item_name": "Prime Raised Without Antibiotics Boneless Skinless Chicken Breasts, 3 pieces or Chicken Fillets or Thin Sliced",
+          "price": 10.0,
+          "raw_price": 10.0,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "unit_price": 10.0,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": "SAVE UP TO 37%",
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442147225/1795834537/extra_large.jpg"
+        },
+        {
+          "merchant": "Farm Boy",
+          "item_name": "Bone-in, Skin-on Split Chicken Breast",
+          "price": 4.99,
+          "raw_price": 4.99,
+          "pre_price_text": null,
+          "post_price_text": "/lb",
+          "unit_price": 11.0,
+          "unit_label": "$/kg",
+          "is_flyer": true,
+          "sale_story": "Save $1/lb",
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442198321/1795863047/extra_large.jpg"
+        },
+        {
+          "merchant": "Food Basics",
+          "item_name": "FRESH CHICKEN BREAST FAMILY PACK",
+          "price": 4.99,
+          "raw_price": 4.99,
+          "pre_price_text": null,
+          "post_price_text": "/LB",
+          "unit_price": 11.0,
+          "unit_label": "$/kg",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442172871/1795854083/extra_large.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Lean Ground Beef",
+      "query": "ground beef",
+      "category": "Meat & Seafood",
+      "item_key": "GTA|M5V|ground-beef",
+      "cheapest": {
+        "merchant": "Longo's",
+        "item_name": "Cardinal Medium Ground Beef",
+        "price": 5.99,
+        "raw_price": 5.99,
+        "pre_price_text": null,
+        "post_price_text": null,
+        "unit_price": 5.99,
+        "unit_label": "$/ea",
+        "is_flyer": true,
+        "sale_story": "SAVE $3.50",
+        "valid_from": "2026-12-03T05:00:00+00:00",
+        "valid_to": "2026-12-10T04:59:59+00:00",
+        "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjI4MTczL2NkZWFjZjRhLWVmNDUtMTFmMS05MTQ3LTc2ZGFlZWQ2NjI2Zi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpJNE1UY3pMMk5rWldGalpqUmhMV1ZtTkRVdE1URm1NUzA1TVRRM0xUYzJaR0ZsWldRMk5qSTJaaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzExODI2Nn19fV19&Signature=AYxJXLqWUyM99nR2-BPMAuhIb4dJDPXtmv6LY4-ceg20zR46kkYo7DQdsPcFYf-BXFyGDFrj7ujrbq7Qm1pkOXyv6ExhqxYA8c0apK8cEHFgHQI3rIwA0MYQ7FzHd1103TDNQRe~n5jkY09NNtxpbmG8q1VIH-~N705pA9nQMYUubT9ZyAAw~W-Zj9p6S9nqT4UXy5CP1aVT8Mpa-P8tRmj1um51U0TfkDDRCtSDGKByMzRiAeC7I35aUws12EsxEZc~vanB7CVY7oWBT7Cfns9kdEJ6-HXkzDmgb7j36ax0iEGVRgU~32w-mXCkOGAHLEZk6i48-q5yF0cA5L4zUg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+      },
+      "offers": [
+        {
+          "merchant": "Longo's",
+          "item_name": "Cardinal Medium Ground Beef",
+          "price": 5.99,
+          "raw_price": 5.99,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "unit_price": 5.99,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": "SAVE $3.50",
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjI4MTczL2NkZWFjZjRhLWVmNDUtMTFmMS05MTQ3LTc2ZGFlZWQ2NjI2Zi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpJNE1UY3pMMk5rWldGalpqUmhMV1ZtTkRVdE1URm1NUzA1TVRRM0xUYzJaR0ZsWldRMk5qSTJaaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzExODI2Nn19fV19&Signature=AYxJXLqWUyM99nR2-BPMAuhIb4dJDPXtmv6LY4-ceg20zR46kkYo7DQdsPcFYf-BXFyGDFrj7ujrbq7Qm1pkOXyv6ExhqxYA8c0apK8cEHFgHQI3rIwA0MYQ7FzHd1103TDNQRe~n5jkY09NNtxpbmG8q1VIH-~N705pA9nQMYUubT9ZyAAw~W-Zj9p6S9nqT4UXy5CP1aVT8Mpa-P8tRmj1um51U0TfkDDRCtSDGKByMzRiAeC7I35aUws12EsxEZc~vanB7CVY7oWBT7Cfns9kdEJ6-HXkzDmgb7j36ax0iEGVRgU~32w-mXCkOGAHLEZk6i48-q5yF0cA5L4zUg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        },
+        {
+          "merchant": "Walmart",
+          "item_name": "Your Fresh Market\u2122 medium ground beef",
+          "price": 6.34,
+          "raw_price": 6.34,
+          "pre_price_text": null,
+          "post_price_text": "lb",
+          "unit_price": 6.34,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-11-12T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80Mzk1OTczODAvMTc5NDMzNTE4NC9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME16azFPVGN6T0RBdk1UYzVORE16TlRFNE5DOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMTEyODR9fX1dfQ__&Signature=mqi8iwyDs4-KuluFSSeYc6tUiJcMCtg4dThVI3T9ewCP8RH8bcNZCpA7PYLDK~hSZTsEOnA1bDfkYCr4mK1PE1aBPr8gdJ6KI7Sfb32iMS~KtBiPHPgAel4yinxhKKHH~57iPW7vRIFFFmIm5~5wxpjUFbd0SbCk181HpRKbgqGLJ-uIKR2SiVOe1twIYDMg-Tk-XSL7QH6THzf--DAXQfW6xL7p3kpKa-udpsX1-DkDPTkGVvgKrLREpaaZf5WeJJA42NrH6yxjDJs3s-dw92OUxScF2lBAiyzWKb7hRcu2844qf-AEB~OuujW8ibTmhniGg~gxfq7BqSbC3mKz4A__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        },
+        {
+          "merchant": "Longo's",
+          "item_name": "8 Acres Grass-Fed Lean or Extra Lean Ground Beef",
+          "price": 9.99,
+          "raw_price": 9.99,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "unit_price": 9.99,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": "SAVE $3",
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NTg4MTUwL2E3ODM5NTIwLWU5MTUtMTFmMS1hOGViLWVlNjk2MmQwMDg5Yy94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTlRnNE1UVXdMMkUzT0RNNU5USXdMV1U1TVRVdE1URm1NUzFoT0dWaUxXVmxOamsyTW1Rd01EZzVZeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzExNjk5MH19fV19&Signature=O5VEKXzRLtnG4FW-coV~aYYotHCpI6TMrENOBvMNXZHVKznyl1zKj5Itc2WFuiWGCrN2HeY7F4xUMtXrYdQF5pxJaIZGUL1lbYqk39zrGrzeu0ald8VO-MuO6OzVgd88E~tLmldyUZ5MVEmoVQFCoivEXg~YKcuMG6B~p9t3p4vlOxKEZmK4YSjp-Le~4GOG16eAsmCsRfcltxrjLHjG-0eXEJ5LBD-xm2SWZs1VkJc~S9cxBoRtXDX1bGvNYV6vtbySArsw~YZ6oPBPZpm0cIObxRJMGZsLdLQ9Dy1jgcVU2YeqDQ-TKqo~~wjSLKtBvVKM6WSD4LaupNUy0JJ1NA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        },
+        {
+          "merchant": "Sobeys",
+          "item_name": "Fresh Lean Ground Beef",
+          "price": 5.44,
+          "raw_price": 5.44,
+          "pre_price_text": null,
+          "post_price_text": "/lb",
+          "unit_price": 11.99,
+          "unit_label": "$/kg",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/441963311/1795634274/extra_large.jpg"
+        },
+        {
+          "merchant": "Fortinos",
+          "item_name": "SHEFA MEDIUM GROUND BEEF",
+          "price": 11.99,
+          "raw_price": 11.99,
+          "pre_price_text": null,
+          "post_price_text": "lb $26.43/kg",
+          "unit_price": 11.99,
+          "unit_label": "$/kg",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDIyMjk4ODAvMTc5NTg0MTE5MC9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESXlNams0T0RBdk1UYzVOVGcwTVRFNU1DOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcwOTgwMjB9fX1dfQ__&Signature=mqUc2XMzl75nXSgcWyBjqz-FBwfyqPKrmhj2aSCEuYAY4opbjzNzGaE6nfPrkaftSsseFEelcccpq7ZdAxVd5vrtlgBxHtkFpg6eM9gU5WWDUUAFtMfNw-a9-wHiqYjvQqRvuZKpVlWnFHoXtt-VVz2EozfhOWir9WLLCa9Qe5tKkeDXZStwT7H5Wlpd37FHnocXTx1JfVnePxXEuXi8XpDHf~M3JyC7GGI2W6T03lF-g6noXKYZu5KjmOEdk0A6ys2jRhYbVPnJ2qd5Wp7gM3uV7XHt1jh2fjp9y0IDvpwCfBEY0F5b7Bi09mdmHFHlFMGli3nteJyCacVuEUVxoA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        },
+        {
+          "merchant": "Food Basics",
+          "item_name": "LEAN GROUND BEEF FAMILY PACK",
+          "price": 5.46,
+          "raw_price": 5.46,
+          "pre_price_text": null,
+          "post_price_text": "/LB",
+          "unit_price": 12.04,
+          "unit_label": "$/kg",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjIyMDQwL2U5ZmFiNzNlLWVlOTgtMTFmMS05ZmQ4LTRhMGQ1NjM2YjdjZS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpJeU1EUXdMMlU1Wm1GaU56TmxMV1ZsT1RndE1URm1NUzA1Wm1RNExUUmhNR1ExTmpNMllqZGpaUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzExMjc4N319fV19&Signature=ssAlW1Wjxg0YnlLJCIs2U45u~rgGEJ8r0IIixxRNGCNSi-zC67zw2yTmn0uWORl9JOnIOxOpX2wa~Au7ctxgPsV9zKoW6TtCq8MNIqOL5c8Y~g-Pk9pJ3BvGcM3~tmv82z1wWczoaYC4Lmzs08CJhlcS51qQyV0xi-AMbc8MuDkqUMLxUmyGMAwgiDG6y8fcOh2CSHeAJSyD630MUgPTh3T9w6TVTffQ5qpQEzY-PLYXILBhNUM0LImPpYgJRivYnqS6GldDdFsTA5fXt9n1gH0niThdV8Hkzl7gBpeNS2h0nTeBJ3V-2kYXCOoMf5rKUckhf5sgwqd8DDRPgzJ~cw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        },
+        {
+          "merchant": "Loblaws",
+          "item_name": "CONTINENTAL MEDIUM GROUND KOSHER BEEF",
+          "price": 14.0,
+          "raw_price": 14.0,
+          "pre_price_text": null,
+          "post_price_text": "lb $30.86/kg",
+          "unit_price": 14.0,
+          "unit_label": "$/kg",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-24T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442421644/1796158874/extra_large.jpg"
+        },
+        {
+          "merchant": "Sobeys",
+          "item_name": "Fresh Lean Ground Beef Burgers",
+          "price": 6.99,
+          "raw_price": 6.99,
+          "pre_price_text": null,
+          "post_price_text": "/lb",
+          "unit_price": 15.41,
+          "unit_label": "$/kg",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/441963248/1795634275/extra_large.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Atlantic Salmon",
+      "query": "salmon fillet",
+      "category": "Meat & Seafood",
+      "item_key": "GTA|M5V|salmon-fillet",
+      "cheapest": {
+        "merchant": "Oceans",
+        "item_name": "Atlantic Salmon Fillet",
+        "price": 9.99,
+        "raw_price": 9.99,
+        "pre_price_text": null,
+        "post_price_text": "lb",
+        "unit_price": 9.99,
+        "unit_label": "$/ea",
+        "is_flyer": true,
+        "sale_story": "Fri.-Sun. Only",
+        "valid_from": "2026-12-04T05:00:00+00:00",
+        "valid_to": "2026-12-11T04:59:59+00:00",
+        "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI3MTA5NzQvMTc5NjM2NDgwOS9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTNNVEE1TnpRdk1UYzVOak0yTkRnd09TOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMjE1MDN9fX1dfQ__&Signature=PA2cDKmJYvpJZZ1f4qLAgF7gAY6BUc7kO2JVL~AcHDhpuyURMigMV4mpDYa26jzCaEzXhWT2QMjYgmm2IUEcmcmTT-BQM32rsSU10zo01ZcWkquuJkTDoKv7Jz0s6yY84a0c0jBPrbOCjZ2y78AxzoAz~~5zSJwPkQNrrMkUEAhD1Xcs8vqUytqma~mxH~apnE0qqEb5xnilp~nhDDdvbKN8nK5E943mFe5wGnSiP-9ba7hRyNIaoY1pGFhpGbQQUhNsnn4KRKy45i3SK4-z5omLcB4aGgFdRk1yZFuYuYMLEiYCKV93J~Seht3r1xqtvQARi5v9U2364SEIw1zhbQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+      },
+      "offers": [
+        {
+          "merchant": "Oceans",
+          "item_name": "Atlantic Salmon Fillet",
+          "price": 9.99,
+          "raw_price": 9.99,
+          "pre_price_text": null,
+          "post_price_text": "lb",
+          "unit_price": 9.99,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": "Fri.-Sun. Only",
+          "valid_from": "2026-12-04T05:00:00+00:00",
+          "valid_to": "2026-12-11T04:59:59+00:00",
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI3MTA5NzQvMTc5NjM2NDgwOS9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTNNVEE1TnpRdk1UYzVOak0yTkRnd09TOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMjE1MDN9fX1dfQ__&Signature=PA2cDKmJYvpJZZ1f4qLAgF7gAY6BUc7kO2JVL~AcHDhpuyURMigMV4mpDYa26jzCaEzXhWT2QMjYgmm2IUEcmcmTT-BQM32rsSU10zo01ZcWkquuJkTDoKv7Jz0s6yY84a0c0jBPrbOCjZ2y78AxzoAz~~5zSJwPkQNrrMkUEAhD1Xcs8vqUytqma~mxH~apnE0qqEb5xnilp~nhDDdvbKN8nK5E943mFe5wGnSiP-9ba7hRyNIaoY1pGFhpGbQQUhNsnn4KRKy45i3SK4-z5omLcB4aGgFdRk1yZFuYuYMLEiYCKV93J~Seht3r1xqtvQARi5v9U2364SEIw1zhbQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        },
+        {
+          "merchant": "Sobeys",
+          "item_name": "SUSTAINABLE BLUE Land-Raised Fresh Atlantic Salmon Fillets",
+          "price": 16.99,
+          "raw_price": 16.99,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "unit_price": 16.99,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": "Get 100 Scene+ PTS when you spend $10-$24.99 or Get 300 Scene+ PTS when you spend $25 or more",
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/441963351/1795634287/extra_large.jpg"
+        },
+        {
+          "merchant": "Loblaws",
+          "item_name": "FRESH ATLANTIC SALMON FILLET",
+          "price": 17.99,
+          "raw_price": 17.99,
+          "pre_price_text": null,
+          "post_price_text": "lb $39.66/kg",
+          "unit_price": 17.99,
+          "unit_label": "$/kg",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjAwMDU5LzI1NGI1OWM2LWVhYWEtMTFmMS1hODhiLWMyMDRmOGUwYTM0Yy94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpBd01EVTVMekkxTkdJMU9XTTJMV1ZoWVdFdE1URm1NUzFoT0RoaUxXTXlNRFJtT0dVd1lUTTBZeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzEyMTUwM319fV19&Signature=MO847BVt2-LzkRi0FLCRaY4nS4J7r57tSst3gm6BfEB6~2EoARYOAp1Z9LEZVhwgmsa1~9bDWf9Bo~Jckyw404oSI0EsHA0dhBX0AZR0OF5qHmR9-YieV-LWFrBJOelRAhL1Q0yREo5fP4Fpy-M4WDVW2ND1nxucDZQ2idPGE7oMQmIhKqRjMBdLZPbZZNybTmlaucmCA10mwfcjxukI7-dOhTPHtsYP4esHtqan6MYHjB2zl0kfgcj4jESEHrXz2fNcO6OVRBeTlCONHQOOXKpX9D8BzMIx7EAmDpnfAmcNwVNZJGqCHDgbUvjT~a6c5sgbOad~lXdvJdOfklPESA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        },
+        {
+          "merchant": "Fortinos",
+          "item_name": "FRESH ATLANTIC SALMON FILLET",
+          "price": 17.99,
+          "raw_price": 17.99,
+          "pre_price_text": null,
+          "post_price_text": "lb",
+          "unit_price": 17.99,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442230126/1795841137/extra_large.jpg"
+        },
+        {
+          "merchant": "Food Basics",
+          "item_name": "FRESH ATLANTIC SALMON FILLETS",
+          "price": 10.99,
+          "raw_price": 10.99,
+          "pre_price_text": null,
+          "post_price_text": "/LB",
+          "unit_price": 24.23,
+          "unit_label": "$/kg",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjIyMDQwL2ZlMGIxZjAyLWVlOTgtMTFmMS05ZmQ4LTRhMGQ1NjM2YjdjZS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpJeU1EUXdMMlpsTUdJeFpqQXlMV1ZsT1RndE1URm1NUzA1Wm1RNExUUmhNR1ExTmpNMllqZGpaUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzEyMTUwM319fV19&Signature=AZQny8CyY5nJARgj-Pabil~JvLAnTGUQ0xH4c01fx~dglO0qCyVCFav9TQzC7~LUDHH1H-tFNZKZODzs00uAcfKecDg-Gk8w0U7O4sKkLKNpy6iuHTnx1erAoBGTsMKveoNTOYO6tG21BHvTn072QhFdvk2Ro4uQYwbo80gSNepoP1~p8tipqMY4CmFmc6RZ6k7w9Kl3BGJPYPpbbccYsRvabprzj-VCgoerA-tUa8zCgNOK0TGSrUj8LGtSbwpoLb9nsDupMkonFZSG4gMFfxnYs39FxAHKeU0H12udcKN2DnL1yHgga0TwPLiOI4rWUZ28WKg3WAWmABE2mYJfJQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        },
+        {
+          "merchant": "Fortinos",
+          "item_name": "KOL YAM FRESH ATLANTIC SALMON FILLET SKIN ON, 454 G",
+          "price": 14.99,
+          "raw_price": 14.99,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "unit_price": 33.02,
+          "unit_label": "$/kg",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjAxNDc0L2JmN2ZkMGE0LWVhY2MtMTFmMS1iZWZlLTIyNDc0NmRhOTIxMC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpBeE5EYzBMMkptTjJaa01HRTBMV1ZoWTJNdE1URm1NUzFpWldabExUSXlORGMwTm1SaE9USXhNQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzExODIzMH19fV19&Signature=NAr-PfFl2lWH76rDC8t7Keo0NBM-vUgNXnou7JhqytH4-inDuuDj98onFmIdlEM3zaOyyMoRrrACQQwOklWguMde23JMMDgu-Xk61hp~iya53X-17oTQ3KdVCbO-4HibK42arQ0Pqt38~ZzqWQxBwfD7JhKpUVW6-BjFUsCF9rlQyYZkGISTKmp5oYVlM9c0aj4Ik0nTkQYjsdaQHM5~Ehnp8jKZkZ2zUV-BINHXk6IF9mHEBWcVmpbPQPhvdVj7TOhy-2wEmkXsDtwvmm8K8QNJEbPeZi7LtmnLenyCLHE4tDJ3GnU4vseKSaa-2PUREQQAFvHSDaO4nWUqD~oj6Q__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        },
+        {
+          "merchant": "Sobeys",
+          "item_name": "Fresh Atlantic Salmon Fillets",
+          "price": 35.0,
+          "raw_price": 35.0,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "unit_price": 35.0,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/441963240/1795634277/extra_large.jpg"
+        },
+        {
+          "merchant": "Longo's",
+          "item_name": "Fresh Organic Atlantic Salmon Fillet",
+          "price": 22.99,
+          "raw_price": 22.99,
+          "pre_price_text": null,
+          "post_price_text": "/LB",
+          "unit_price": 50.68,
+          "unit_label": "$/kg",
+          "is_flyer": true,
+          "sale_story": "SAVE $4/LB",
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjI4MTczL2NiNTE1MzU4LWVmNDUtMTFmMS05MTQ3LTc2ZGFlZWQ2NjI2Zi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpJNE1UY3pMMk5pTlRFMU16VTRMV1ZtTkRVdE1URm1NUzA1TVRRM0xUYzJaR0ZsWldRMk5qSTJaaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzExNjIxNX19fV19&Signature=CRPohUnJGtnlSj7rmvsESbLgxSAjLkCY~nZ977nOWieevbRmBjA2rJALUrY6MADtEDMRssROrL4fNdzVG7y-WyGfnwH84GGOJkV-NbIDqoo-oigyX9sCw1MIuDhoL5I41vyiFg57Ctprab-gM3YdZdFn~TjTB2txNrE7gTrsQGkrnbS9UrbOtEBNeKJFzMejARYl~vOnIGK73YICgpu0xB6yDddDhL2xmEZke74GYnTnZCvxjiMPr2g4PQMfxNXUTsLodmbayl1zv-jLyIrI8N1AyiFXGT7bz63uGebvMmV1mbygUdTCP8tmMDO~h2rMeXvuNcYa3oJryOuUG8Oudg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        }
+      ]
+    },
+    {
+      "name": "Strawberries",
+      "query": "strawberries",
+      "category": "Produce",
+      "item_key": "GTA|M5V|strawberries",
+      "cheapest": {
+        "merchant": "Walmart",
+        "item_name": "Loves Strawberry Shortcake or Loves Harry Potter",
+        "price": 16.97,
+        "raw_price": 16.97,
+        "pre_price_text": null,
+        "post_price_text": null,
+        "unit_price": 16.97,
+        "unit_label": "$/ea",
+        "is_flyer": true,
+        "sale_story": "Rollback",
+        "valid_from": "2026-10-15T04:00:00+00:00",
+        "valid_to": "2026-12-24T04:59:59+00:00",
+        "image_url": "https://f.wishabi.net/page_items/436528874/1791223019/extra_large.jpg"
+      },
+      "offers": [
+        {
+          "merchant": "Walmart",
+          "item_name": "Loves Strawberry Shortcake or Loves Harry Potter",
+          "price": 16.97,
+          "raw_price": 16.97,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "unit_price": 16.97,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": "Rollback",
+          "valid_from": "2026-10-15T04:00:00+00:00",
+          "valid_to": "2026-12-24T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/436528874/1791223019/extra_large.jpg"
+        },
+        {
+          "merchant": "T&T Supermarket",
+          "item_name": "TANG SHOP STRAWBERRY APPLE NOUGAT",
+          "price": 19.87,
+          "raw_price": 19.87,
+          "pre_price_text": "Member Price",
+          "post_price_text": "/ea",
+          "unit_price": 19.87,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": "Special Offer Member Price",
+          "valid_from": "2026-12-04T05:00:00+00:00",
+          "valid_to": "2026-12-11T04:59:59+00:00",
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI1NjM3NDIvMTc5NjI1NDkzMC9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTFOak0zTkRJdk1UYzVOakkxTkRrek1DOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMjAwNDF9fX1dfQ__&Signature=Hd2u66KlZ1U3wsGS1XjRduzHlPEqfykWKy0OWjZ54FY1PbxQfGqbUlko9gBH7J7pkZvINmauARTJObfjaWkDkw7Yq7pACWCZYJmDIt8TOmqm45ngj5oDbC6QqiSoIPkT0kqpLKJOodxf0ElQmD61w3l6w4xo95pHoYL7mqXPafuKvl5Kh2CnndCZcdqk13sGd1Wv5Vb1AKi76nz1qfD6NHnc4iLLwAgsHp8ie5Pi-5rXEJCZs7nqFzbkKZfKWEqJDcglxaZaKpN90zDpWWSdUBALGHCLF9rodVHj4dI9OhCPcWjbnr7tjp5FLkcX7Bz8lLdTcseIHjrnU5PlgCCH~w__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        }
+      ]
+    },
+    {
+      "name": "Avocados",
+      "query": "avocados",
+      "category": "Produce",
+      "item_key": "GTA|M5V|avocados",
+      "cheapest": {
+        "merchant": "Oceans",
+        "item_name": "Avocado",
+        "price": 1.0,
+        "raw_price": 3.0,
+        "pre_price_text": "3 FOR",
+        "post_price_text": null,
+        "unit_price": 1.0,
+        "unit_label": "$/ea",
+        "is_flyer": true,
+        "sale_story": null,
+        "valid_from": "2026-12-04T05:00:00+00:00",
+        "valid_to": "2026-12-11T04:59:59+00:00",
+        "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI3MTEwMjcvMTc5NjM2NDgzMy9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTNNVEV3TWpjdk1UYzVOak0yTkRnek15OWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMjA2MzB9fX1dfQ__&Signature=Ug55dTTS5e0rNBMagiII~AGEpZlrRFpQ~cUW30WY11sqvP8CRu0VQRcjm1-usKU58IvKe3e0Sjka3JHwtwOmqqTsAVaKrT59NHBQGnGX8pqUu4G0nftbsJWGqkfKji61lkPbeQkC9dC3qLCtv28q2ViRRe6hmjzW5NCP~7Aj11txC276dglxKC2jsgfCY4P103r7AW~ccZU9ZC4~tBJA51vJYeZGBrMOIZv6mjnHFf1fY5QXHWPgadpD4yfznVqCJ8zEsXjSvhFnDRRv7qapDQpAFSV-zJ9boFbFwoHGh10cQP4bLBk09y~pmUVJ7dYmb2AdoqVuVgfWaOlBZIjSdQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+      },
+      "offers": [
+        {
+          "merchant": "Oceans",
+          "item_name": "Avocado",
+          "price": 1.0,
+          "raw_price": 3.0,
+          "pre_price_text": "3 FOR",
+          "post_price_text": null,
+          "unit_price": 1.0,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-04T05:00:00+00:00",
+          "valid_to": "2026-12-11T04:59:59+00:00",
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI3MTEwMjcvMTc5NjM2NDgzMy9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTNNVEV3TWpjdk1UYzVOak0yTkRnek15OWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMjA2MzB9fX1dfQ__&Signature=Ug55dTTS5e0rNBMagiII~AGEpZlrRFpQ~cUW30WY11sqvP8CRu0VQRcjm1-usKU58IvKe3e0Sjka3JHwtwOmqqTsAVaKrT59NHBQGnGX8pqUu4G0nftbsJWGqkfKji61lkPbeQkC9dC3qLCtv28q2ViRRe6hmjzW5NCP~7Aj11txC276dglxKC2jsgfCY4P103r7AW~ccZU9ZC4~tBJA51vJYeZGBrMOIZv6mjnHFf1fY5QXHWPgadpD4yfznVqCJ8zEsXjSvhFnDRRv7qapDQpAFSV-zJ9boFbFwoHGh10cQP4bLBk09y~pmUVJ7dYmb2AdoqVuVgfWaOlBZIjSdQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        },
+        {
+          "merchant": "Loblaws",
+          "item_name": "BAGGED AVOCADOS, 5 CT",
+          "price": 5.49,
+          "raw_price": 5.49,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "unit_price": 1.1,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442228192/1795847364/extra_large.jpg"
+        },
+        {
+          "merchant": "Fortinos",
+          "item_name": "BAGGED AVOCADOS, 5 CT",
+          "price": 5.49,
+          "raw_price": 5.49,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "unit_price": 1.1,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjAxNDgxL2I1OTMzZjkwLWVhY2MtMTFmMS04MjFlLTkyY2YwNDNmNDJhZC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpBeE5EZ3hMMkkxT1RNelpqa3dMV1ZoWTJNdE1URm1NUzA0TWpGbExUa3lZMll3TkRObU5ESmhaQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzEwMjc4N319fV19&Signature=oMR9mF0CwqkdHLS6Nnr26Rah6mknl0ru-ELCQrUaW4DGlIYR8qwk3YHcmm50VgsTLCjk0s8dXW71Ia6cJDZCAbY6XlgUBAKFqYc-D~2HXkULQuaDoroYLdCCFD4JH8galWTBxYHSHd~8HTTu7~0C30Hl1StIMZOCZRQzE6oeQCQHRj1V2cBWthA~MsebOdjM~vjJKaCAN2BYsidGHbYnoW3mThKir2zAGr69VMYaIJ-xU-7T1smPHObohC1GxYRO9de3kpGFH6NNczRsGPSK5RECQ9fjFBksj25xKIXaU1SrwBdweWTyNhGr2AMv16rST6accISTDZiEjhvpUvr6IQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        },
+        {
+          "merchant": "No Frills",
+          "item_name": "AVOCADOS, PKG OF 5",
+          "price": 2.97,
+          "raw_price": 2.97,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "unit_price": 2.97,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442151100/1795823018/extra_large.jpg"
+        },
+        {
+          "merchant": "Food Basics",
+          "item_name": "AVOCADOS OR RED ONIONS",
+          "price": 3.99,
+          "raw_price": 3.99,
+          "pre_price_text": null,
+          "post_price_text": "EACH",
+          "unit_price": 3.99,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442172301/1795854084/extra_large.jpg"
+        },
+        {
+          "merchant": "Superstore",
+          "item_name": "AVOCADO BAG, PKG OF 5",
+          "price": 4.0,
+          "raw_price": 4.0,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "unit_price": 4.0,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442176438/1795808727/extra_large.jpg"
+        },
+        {
+          "merchant": "Walmart",
+          "item_name": "Caribbean avocados",
+          "price": 4.98,
+          "raw_price": 4.98,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "unit_price": 4.98,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDIxNzU0NjgvMTc5NjEwMzkxMy9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESXhOelUwTmpndk1UYzVOakV3TXpreE15OWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcwNzcyMDh9fX1dfQ__&Signature=Ft8l-Og1UmzjsajDbzwIPbKA~s11AkPA5~tMbyA7Br96rEM7RuX3Wa1RTgwzr0J6ggMaWFFW0okH0v-orFiLOXnLCdtfrbA0VnfXNKaOP6EY5JbY~cpZucjKBaqdAHqkQuj1K91wp-AxwMWaqcfT24Jut6A2ev-ysZK9u64nSmtmbVGCaliG9FOipL6zasQwGPN458Eo1yrtqyNvsVDlCI7PDbMug7e5Kuy5mD1nMVOpsuFUendyd1wOr-pIYzb7Mflbxtx55mEgMWYok6uivavwPhtNeRjAXGitC~1NjU2txPxDCniYQuZQGpA~DxkJm8A4D2mlD9zEHg~zwzzMIw__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        },
+        {
+          "merchant": "Metro",
+          "item_name": "AVOCADO",
+          "price": 4.99,
+          "raw_price": 4.99,
+          "pre_price_text": null,
+          "post_price_text": "ea.",
+          "unit_price": 4.99,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442253035/1796009489/extra_large.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Broccoli",
+      "query": "broccoli",
+      "category": "Produce",
+      "item_key": "GTA|M5V|broccoli",
+      "cheapest": {
+        "merchant": "Food Basics",
+        "item_name": "BROCCOLI CROWNS",
+        "price": 1.44,
+        "raw_price": 1.44,
+        "pre_price_text": null,
+        "post_price_text": "EACH",
+        "unit_price": 1.44,
+        "unit_label": "$/ea",
+        "is_flyer": true,
+        "sale_story": null,
+        "valid_from": "2026-12-03T05:00:00+00:00",
+        "valid_to": "2026-12-10T04:59:59+00:00",
+        "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI1NjcwMTgvMTc5NjI1MjQ0NS9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTFOamN3TVRndk1UYzVOakkxTWpRME5TOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMjE1MDZ9fX1dfQ__&Signature=T5EfKSrrct95MegwF0h4M0HylNTLXrtkq6vtoEXyBbO06ZqcHwuPjdOeaCGgvWB6-ge9NtigOPTSp0RD65-rntSWgMxC0W~ymDvoTEd1UawTHjjWyLdrkISr8lz5xrgFProFglc8oGavwEvunZsM-fE~M8rNp6xzLtXi-AndmIYvmHlQ2HIW5DpH7pV9lbe7ohO0bMDNxjVtrKMEmHogwqTP9749tU~eEDylIyGdcw7Oig6fiDxuUnSEaJaGPGQQbCy5TPT0TdpPYly0LJAAm6gy2ozCvLX-9Jv3uy89AJTmWYQHMIXY8IWic3UPQSOc9rAtYUZvmDQQW4PIk4lrOQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+      },
+      "offers": [
+        {
+          "merchant": "Food Basics",
+          "item_name": "BROCCOLI CROWNS",
+          "price": 1.44,
+          "raw_price": 1.44,
+          "pre_price_text": null,
+          "post_price_text": "EACH",
+          "unit_price": 1.44,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI1NjcwMTgvMTc5NjI1MjQ0NS9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTFOamN3TVRndk1UYzVOakkxTWpRME5TOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMjE1MDZ9fX1dfQ__&Signature=T5EfKSrrct95MegwF0h4M0HylNTLXrtkq6vtoEXyBbO06ZqcHwuPjdOeaCGgvWB6-ge9NtigOPTSp0RD65-rntSWgMxC0W~ymDvoTEd1UawTHjjWyLdrkISr8lz5xrgFProFglc8oGavwEvunZsM-fE~M8rNp6xzLtXi-AndmIYvmHlQ2HIW5DpH7pV9lbe7ohO0bMDNxjVtrKMEmHogwqTP9749tU~eEDylIyGdcw7Oig6fiDxuUnSEaJaGPGQQbCy5TPT0TdpPYly0LJAAm6gy2ozCvLX-9Jv3uy89AJTmWYQHMIXY8IWic3UPQSOc9rAtYUZvmDQQW4PIk4lrOQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        },
+        {
+          "merchant": "Metro",
+          "item_name": "BROCCOLI CROWNS",
+          "price": 2.99,
+          "raw_price": 2.99,
+          "pre_price_text": null,
+          "post_price_text": "ea.",
+          "unit_price": 2.99,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442253039/1796009492/extra_large.jpg"
+        },
+        {
+          "merchant": "T&T Supermarket",
+          "item_name": "CROWN BROCCOLI",
+          "price": 1.68,
+          "raw_price": 1.68,
+          "pre_price_text": null,
+          "post_price_text": "/lb",
+          "unit_price": 3.7,
+          "unit_label": "$/kg",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-04T05:00:00+00:00",
+          "valid_to": "2026-12-11T04:59:59+00:00",
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI1NjM3MjAvMTc5NjI1NDkxMy9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTFOak0zTWpBdk1UYzVOakkxTkRreE15OWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcwODIzMjh9fX1dfQ__&Signature=IA~89Juhl9NAOSd9JTcq-Dzfjd2oZpPhhuDShsQtEmxABQr-MGwCjH4ury~wypE~ZSuCfq3wqq9WlY9AwCQGevlQXSr7Z~1JlxgQ~-o7FwNfmMSbR62C6sbb3sVO~unGm1cOegmaST1JozcYDWN1471fNF6GdAxuIDuw0U01Ny9Kr5MhBOvaHjvtrdzXfY1ce27TF0H-HPedFYqg4i9ptUPndH10n8scYajsc0JVoRhg-akafQsAudu1xT5DfiImgX2KCRSvC-y9YCajXTEZ3BU4sOiPv9dRqgMDC7M1awZZlcvH1vMoryi0ii2mJ7LgmiRjl0m9S9BY3xYFZJslGQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        },
+        {
+          "merchant": "FreshCo",
+          "item_name": "Iceberg Lettuce Product of USA No. 1 Grade or Broccoli Crowns Product of Mexico or USA 6.59/kg",
+          "price": 2.99,
+          "raw_price": 2.99,
+          "pre_price_text": "only",
+          "post_price_text": "/lb or ea.",
+          "unit_price": 6.59,
+          "unit_label": "$/kg",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442147272/1795834540/extra_large.jpg"
+        },
+        {
+          "merchant": "Sobeys",
+          "item_name": "Broccoli Crowns",
+          "price": 3.49,
+          "raw_price": 3.49,
+          "pre_price_text": null,
+          "post_price_text": "/lb",
+          "unit_price": 7.69,
+          "unit_label": "$/kg",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NTg2NTUxLzgyMGJhZTEwLWU4ZjAtMTFmMS05NzUxLWIyYWNlNDhlM2EyMC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTlRnMk5UVXhMemd5TUdKaFpURXdMV1U0WmpBdE1URm1NUzA1TnpVeExXSXlZV05sTkRobE0yRXlNQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzA4MjMyOH19fV19&Signature=ZEuK2aH7Is7LML9cDfG~NelKG2pJKQC4vt00NKcnShXHoX1-qTs-ZM9WccvSEZQsk6oZfzwJIYIOXyfTq5D7dUNO4887X6adJpL1oeWlJIE3wC6OAubSREfQmz5pfMnBQT9n3VkUL1iHkUbWlTRvEAOGiLalvIkgdRueE16KqrHAsjaXlpbVCCjH77b1wiLoNWueUbcO6YDIM7HmhlMmhY3NrvC6t~AvPSDFpYXJext8OBYeJc4UqTRj~6XoVWrFc1KXd4aodiQNA02HS1IM-aWFIeI-7e~59PP3SxkRovzPBKcNhTkPxZXL9quE98BpOWAkdITMe82jFywx4pEHug__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        },
+        {
+          "merchant": "Loblaws",
+          "item_name": "BROCCOLI CASHEW CRUNCH SALAD",
+          "price": 20.0,
+          "raw_price": 20.0,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "unit_price": 20.0,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-11-26T05:00:00+00:00",
+          "valid_to": "2027-07-01T03:59:59+00:00",
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NTQ2NjQzLzcwZDU2YjkyLWU4MTctMTFmMS1hYTIzLTk2YTA5NzM1YjE5ZS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTlRRMk5qUXpMemN3WkRVMllqa3lMV1U0TVRjdE1URm1NUzFoWVRJekxUazJZVEE1TnpNMVlqRTVaUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzExMjQwNX19fV19&Signature=i4Os6pB71u1kj6LahgFuGPL~RtqSdD4TU7FO15C1a4V99qpQRr97jyUMgAKzcNcoBH0npyIhegbRnv5BwnDu3QSxfyUocMhzYcmf3T9XJ~Ferdih0rK2dkgLRCGwiYsQ-drwC12A3juqKzHCRP2dqnNizi9hDHWw6JpudZMTon6CRUg3pUhbbWdg6gQvyZKaWbFtMQ~dNkFCLnqWVwu-8LTAl7GS36Tewzkz3vRe50i-Tf9qhwYKwoHy5QXXqsMfPAIJOHlHb6PaAy7iKQPojSWqXmy4YP4w061XLsSvkOECmtQnT08SE~qIFibSQPTQj2aPWTWD0S3L-Mgd8U-NAg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        }
+      ]
+    },
+    {
+      "name": "Apples",
+      "query": "apples",
+      "category": "Produce",
+      "item_key": "GTA|M5V|apples",
+      "cheapest": {
+        "merchant": "Oceans",
+        "item_name": "Local Royal Gala Apple",
+        "price": 0.99,
+        "raw_price": 0.99,
+        "pre_price_text": null,
+        "post_price_text": "lb",
+        "unit_price": 0.99,
+        "unit_label": "$/ea",
+        "is_flyer": true,
+        "sale_story": null,
+        "valid_from": "2026-12-04T05:00:00+00:00",
+        "valid_to": "2026-12-11T04:59:59+00:00",
+        "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI3MTEwMTMvMTc5NjM2NDgxOS9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTNNVEV3TVRNdk1UYzVOak0yTkRneE9TOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMTYxNjB9fX1dfQ__&Signature=JHAgsXaJxV7efpDH2j9YzkmBHQNSIrDQ0tSuTGLmoHSHb9vJKzG1bPTCsoyndopJBiUyWAp0~E2-JClK5fOPsgq0567wcHwI14V~bfOMwRlLId~LDXGDo0AG5SBWMBNVGt7FDXFSJOwyKpejUcD7-S~CS3bU2bEhkiTb6Ef-FUX7S5M4xSctxf3hja8fZvOwoDSs1azRQ6KhJ8e-05v4rmtA-kr9frIt0psPax-I1gdPYnrO7k6CrNjG98E4Kxo0EaykOv82IUXJeC9w29JEjKbyGm63390koZ1oqgUVI-0QxwiwFKtV6UQvTYZTuOshMZ-ynHDqjvoKrqb3GsXgNg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+      },
+      "offers": [
+        {
+          "merchant": "Oceans",
+          "item_name": "Local Royal Gala Apple",
+          "price": 0.99,
+          "raw_price": 0.99,
+          "pre_price_text": null,
+          "post_price_text": "lb",
+          "unit_price": 0.99,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-04T05:00:00+00:00",
+          "valid_to": "2026-12-11T04:59:59+00:00",
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI3MTEwMTMvMTc5NjM2NDgxOS9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTNNVEV3TVRNdk1UYzVOak0yTkRneE9TOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMTYxNjB9fX1dfQ__&Signature=JHAgsXaJxV7efpDH2j9YzkmBHQNSIrDQ0tSuTGLmoHSHb9vJKzG1bPTCsoyndopJBiUyWAp0~E2-JClK5fOPsgq0567wcHwI14V~bfOMwRlLId~LDXGDo0AG5SBWMBNVGt7FDXFSJOwyKpejUcD7-S~CS3bU2bEhkiTb6Ef-FUX7S5M4xSctxf3hja8fZvOwoDSs1azRQ6KhJ8e-05v4rmtA-kr9frIt0psPax-I1gdPYnrO7k6CrNjG98E4Kxo0EaykOv82IUXJeC9w29JEjKbyGm63390koZ1oqgUVI-0QxwiwFKtV6UQvTYZTuOshMZ-ynHDqjvoKrqb3GsXgNg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        },
+        {
+          "merchant": "Loblaws",
+          "item_name": "LARGE HONEYCRISP APPLES",
+          "price": 1.99,
+          "raw_price": 1.99,
+          "pre_price_text": null,
+          "post_price_text": "lb $4.39/kg",
+          "unit_price": 1.99,
+          "unit_label": "$/kg",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442228150/1795847360/extra_large.jpg"
+        },
+        {
+          "merchant": "Fortinos",
+          "item_name": "LARGE HONEYCRISP APPLES",
+          "price": 1.99,
+          "raw_price": 1.99,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "unit_price": 1.99,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjAxNDc0L2I2ZTU5YWQyLWVhY2MtMTFmMS1iZWZlLTIyNDc0NmRhOTIxMC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpBeE5EYzBMMkkyWlRVNVlXUXlMV1ZoWTJNdE1URm1NUzFpWldabExUSXlORGMwTm1SaE9USXhNQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzA5NTEyM319fV19&Signature=Ggl3PijvA5xRx41baKZtV5bpb5mlotwy8d9Hfpo69jcfUA4JxZ0uNgUpWe-DKyn3kpI96kt11ng5hcCQGRzSV27dN8Ch1gPngVLWU4DdW6yduu2KxYMGKC2F1sa5jdvvJkO1jVNHd9ZRlH0Be3PbSU6IlFRbMcRUQpiZ0Jx8uinIT80S4waQJh6X3Cl6q23VHJIBvUAMc5QBOxiaeDIx4heyngttI3BlsCwZGYfC~W8PgUsfKQfQ0nZcSXWcL3zBaEj5IvqoT8uaoYDrIgzjSU-pA8TOZwguS9jdwe8rxcU4Y0dDjCkq~jFB8o801m0t~Ron6EgOB0OgmCezZkR0nQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        },
+        {
+          "merchant": "Giant Tiger",
+          "item_name": "3 lb bagged McIntosh or Cortland apples",
+          "price": 2.88,
+          "raw_price": 2.88,
+          "pre_price_text": null,
+          "post_price_text": "ea",
+          "unit_price": 2.12,
+          "unit_label": "$/kg",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-02T05:00:00+00:00",
+          "valid_to": "2026-12-09T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442150133/1796139611/extra_large.jpg"
+        },
+        {
+          "merchant": "Fortinos",
+          "item_name": "RED PRINCE APPLES",
+          "price": 2.49,
+          "raw_price": 2.49,
+          "pre_price_text": null,
+          "post_price_text": "lb",
+          "unit_price": 2.49,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": "First of the SEASON",
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjAxNDgxL2I5Zjg1YTY2LWVhY2MtMTFmMS04MjFlLTkyY2YwNDNmNDJhZC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpBeE5EZ3hMMkk1WmpnMVlUWTJMV1ZoWTJNdE1URm1NUzA0TWpGbExUa3lZMll3TkRObU5ESmhaQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzEyMTUwN319fV19&Signature=dN4V8Rda8hbXVZAzAQMfXh47TRcg2kDewagPxX-IAihdmVJmCW0-V0~N6-ypA8p9~pDoSgq511r0Lkp4cY2wReducuiN-tyq1mOSEhhaA86o~DcdgdOOUTOYAjpQRb7Zs5vhNBEZVRteoeQ-7dOt0sV180u7Tr4obAkxPefFNOSRU-fGeProqANsWLncGYzg1utQPS~nzyBY4PNbcEozA7tG6pkHS52xEoH~ySHvycYqG8lqE9nZBjDa1CA9LFP9JhUb4U5WE89XjxRq6MHKbuelytHU8yYF9caM-Hpn04mz-Nxy7dqsBa8yMKkOMNhToS1e9CASSVAADMVd~DYwgg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        },
+        {
+          "merchant": "Loblaws",
+          "item_name": "RED PRINCE APPLES",
+          "price": 2.49,
+          "raw_price": 2.49,
+          "pre_price_text": null,
+          "post_price_text": "lb $5.49/kg",
+          "unit_price": 2.49,
+          "unit_label": "$/kg",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442228182/1795847356/extra_large.jpg"
+        },
+        {
+          "merchant": "Fortinos",
+          "item_name": "LOCAL APPLE BASKETS, 3 L",
+          "price": 7.99,
+          "raw_price": 7.99,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "unit_price": 2.66,
+          "unit_label": "$/L",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjAxNDgxL2JjYjFiNWZlLWVhY2MtMTFmMS04MjFlLTkyY2YwNDNmNDJhZC94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpBeE5EZ3hMMkpqWWpGaU5XWmxMV1ZoWTJNdE1URm1NUzA0TWpGbExUa3lZMll3TkRObU5ESmhaQzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzEyMTUwN319fV19&Signature=r1QhH2VvxsKQEx9UAhXA0LkSBJJr4P6uLFTvXbNlQFLSmdSpRd02ZtgNyzl5zA8Y4adtwJF3MfTnfeGKdIYQ051H36Why1AR4~vOHkLLJrZ6YZSWRgcreBpOk5QFmuNJcUhG15jPbhFT32yWY77RLR-LlviRa1xwU3YfAYRKidNNpG2XAJPuUJdpzspltE5U-gHZL67aHV6RDmpdBkDZf0xI5J9OeEOnslKdkdTsTmwW6kcWgdkZxLKLkhKihhtkvHQi-vGJC8rI02P3yhS8hNKGy~0PeE88IspxntsBUpYY4Z3g3eEjWzpSMSakv~eEmu9HSdbwQdD8sYPgIJK7Hg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        },
+        {
+          "merchant": "Superstore",
+          "item_name": "FARMER'S MARKET GALA OR MCINTOSH APPLES, 4 LB",
+          "price": 5.0,
+          "raw_price": 5.0,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "unit_price": 2.76,
+          "unit_label": "$/kg",
+          "is_flyer": true,
+          "sale_story": "SAVE 37%",
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442176432/1795808723/extra_large.jpg"
+        }
+      ]
+    },
+    {
+      "name": "Jasmine Rice",
+      "query": "jasmine rice",
+      "category": "Pantry",
+      "item_key": "GTA|M5V|jasmine-rice",
+      "cheapest": {
+        "merchant": "T&T Supermarket",
+        "item_name": "GOLDEN PHOENIX THAI JASMINE RICE, 18LB",
+        "price": 20.97,
+        "raw_price": 20.97,
+        "pre_price_text": null,
+        "post_price_text": "/ea",
+        "unit_price": 2.57,
+        "unit_label": "$/kg",
+        "is_flyer": true,
+        "sale_story": null,
+        "valid_from": "2026-12-04T05:00:00+00:00",
+        "valid_to": "2026-12-11T04:59:59+00:00",
+        "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI1NjM4NTkvMTc5NjI1NDkxMS9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTFOak00TlRrdk1UYzVOakkxTkRreE1TOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMTM4MzR9fX1dfQ__&Signature=ITs6Q0i0DTlS9-QuOye624KHUHvt70O-PH-~GXOsc~mdphzViA35FTbeej2KcDy09THKZBU0mOrTJi3ykhV65CnNm3wpMM0HmwNUQeE8Lms3N2D85HC6DCtVYoSFDHVh7dw4vbrXuiowNZJHXIJYXcD3v23UFvjVghGnRS0d~hHDkOLS42HazfvoBFvmtA~tEp2uZ7ZaBNkxxM-YbbFUixHrjFkNegjK7EGhwBs1evniCVJ82fQrhvRSwRL6HjwCOq2gMtWdnzTwLloFFLZBRDtDTqP-iGo6eQQ7GajlJmlWQwT2bS6nGbjkjhsK8UdpX3mDfvNf4r6feRwa297TKA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+      },
+      "offers": [
+        {
+          "merchant": "T&T Supermarket",
+          "item_name": "GOLDEN PHOENIX THAI JASMINE RICE, 18LB",
+          "price": 20.97,
+          "raw_price": 20.97,
+          "pre_price_text": null,
+          "post_price_text": "/ea",
+          "unit_price": 2.57,
+          "unit_label": "$/kg",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-04T05:00:00+00:00",
+          "valid_to": "2026-12-11T04:59:59+00:00",
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI1NjM4NTkvMTc5NjI1NDkxMS9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTFOak00TlRrdk1UYzVOakkxTkRreE1TOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMTM4MzR9fX1dfQ__&Signature=ITs6Q0i0DTlS9-QuOye624KHUHvt70O-PH-~GXOsc~mdphzViA35FTbeej2KcDy09THKZBU0mOrTJi3ykhV65CnNm3wpMM0HmwNUQeE8Lms3N2D85HC6DCtVYoSFDHVh7dw4vbrXuiowNZJHXIJYXcD3v23UFvjVghGnRS0d~hHDkOLS42HazfvoBFvmtA~tEp2uZ7ZaBNkxxM-YbbFUixHrjFkNegjK7EGhwBs1evniCVJ82fQrhvRSwRL6HjwCOq2gMtWdnzTwLloFFLZBRDtDTqP-iGo6eQQ7GajlJmlWQwT2bS6nGbjkjhsK8UdpX3mDfvNf4r6feRwa297TKA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        },
+        {
+          "merchant": "Superstore",
+          "item_name": "ROSE BRAND JASMINE WHITE SCENTED RICE, 8 KG",
+          "price": 21.99,
+          "raw_price": 21.99,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "unit_price": 2.75,
+          "unit_label": "$/kg",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442176474/1795808721/extra_large.jpg"
+        },
+        {
+          "merchant": "Oceans",
+          "item_name": "Tastie Jasmine Rice",
+          "price": 8.99,
+          "raw_price": 8.99,
+          "pre_price_text": null,
+          "post_price_text": "bag",
+          "unit_price": 8.99,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": "save: $5.00",
+          "valid_from": "2026-12-04T05:00:00+00:00",
+          "valid_to": "2026-12-11T04:59:59+00:00",
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9pdGVtcy80NDI3MTA5OTEvMTc5NjM2NDgyMC9leHRyYV9sYXJnZS5qcGc?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXBkR1Z0Y3k4ME5ESTNNVEE1T1RFdk1UYzVOak0yTkRneU1DOWxlSFJ5WVY5c1lYSm5aUzVxY0djPyoiLCJDb25kaXRpb24iOnsiRGF0ZUxlc3NUaGFuIjp7IkFXUzpFcG9jaFRpbWUiOjE3OTcxMDQ4MDd9fX1dfQ__&Signature=fXjme8Zjo6Ce8DxQ-3h2pK2xCGxK69tqlimVga8if39U8F0-6xM2wqXLIB8hD8IUfkjWacM-pccIY7FLhrQBgv2cNfrbOUl1A7eKFvnbtHg2Tb7Em8lqjenq0TRhNNj2M9~x-H5zcKelfC03uKPthcG5aR5G7kA9BsAEzXMGtlaunKKE4Zu6tgCuOiguhrAKFEX-9oHOjyYccM8pdnn2koPSGUnGd89~FxpjGrbK5nDoIHSt9itRX~2j0QuMyHxSV9A1gXZbrj2RXtiDocGZ4enj6~vbxppkIRSbar2dvhxA3PGnrfrvxRdxV2DZHgrJWl4DDLFf97rT0J2gFljP9g__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        }
+      ]
+    },
+    {
+      "name": "Olive Oil",
+      "query": "olive oil",
+      "category": "Pantry",
+      "item_key": "GTA|M5V|olive-oil",
+      "cheapest": {
+        "merchant": "Metro",
+        "item_name": "IRRESISTIBLE EXTRA VIRGIN OLIVE OIL",
+        "price": 6.49,
+        "raw_price": 6.49,
+        "pre_price_text": null,
+        "post_price_text": "ea.",
+        "unit_price": 6.49,
+        "unit_label": "$/ea",
+        "is_flyer": true,
+        "sale_story": null,
+        "valid_from": "2026-11-12T05:00:00+00:00",
+        "valid_to": "2026-12-10T04:59:59+00:00",
+        "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NDY5MjM5LzQxMGU3MDA0LWRhNzgtMTFmMS1hOGU5LTcyOTAwMjI3NjBiNi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTkRZNU1qTTVMelF4TUdVM01EQTBMV1JoTnpndE1URm1NUzFoT0dVNUxUY3lPVEF3TWpJM05qQmlOaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzEwNDI0OX19fV19&Signature=NkJdNMTciqk9UqYTszm~sLt4dlhKg0ipw4VMFgvdsRc6w8SODXyll2LZktdxcvcO5-UdVEmECNnQzICliXBEWpRqojjlFc3nPPVittvh008pDs4LDW5S8idrsTK6CFiM4qOqd9TPZ2lRuNlSl84GpS-~EBTnICVV2TVnvB0F-NtcEJkuGGI0AbLxLSlre9YQNFJZJGSwD1cf9U2vcz~GYCl-rozhfWNI2239~iJzi~V9cmHi-UQx3Mu5THcnd7eIhHeTmUYX8P9u14ytuk36BPXnEdfrOhINKdkp4YJdhwmZy6p9eONbAyVnVNbE2qqI~IZ8f3nCruYaQ8uHE6IneQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+      },
+      "offers": [
+        {
+          "merchant": "Metro",
+          "item_name": "IRRESISTIBLE EXTRA VIRGIN OLIVE OIL",
+          "price": 6.49,
+          "raw_price": 6.49,
+          "pre_price_text": null,
+          "post_price_text": "ea.",
+          "unit_price": 6.49,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-11-12T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NDY5MjM5LzQxMGU3MDA0LWRhNzgtMTFmMS1hOGU5LTcyOTAwMjI3NjBiNi94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTkRZNU1qTTVMelF4TUdVM01EQTBMV1JoTnpndE1URm1NUzFoT0dVNUxUY3lPVEF3TWpJM05qQmlOaTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzEwNDI0OX19fV19&Signature=NkJdNMTciqk9UqYTszm~sLt4dlhKg0ipw4VMFgvdsRc6w8SODXyll2LZktdxcvcO5-UdVEmECNnQzICliXBEWpRqojjlFc3nPPVittvh008pDs4LDW5S8idrsTK6CFiM4qOqd9TPZ2lRuNlSl84GpS-~EBTnICVV2TVnvB0F-NtcEJkuGGI0AbLxLSlre9YQNFJZJGSwD1cf9U2vcz~GYCl-rozhfWNI2239~iJzi~V9cmHi-UQx3Mu5THcnd7eIhHeTmUYX8P9u14ytuk36BPXnEdfrOhINKdkp4YJdhwmZy6p9eONbAyVnVNbE2qqI~IZ8f3nCruYaQ8uHE6IneQ__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        },
+        {
+          "merchant": "FreshCo",
+          "item_name": "Gallo Olive Oil - FreshCo Scene+",
+          "price": 7.97,
+          "raw_price": 7.97,
+          "pre_price_text": "Scene+ Member Pricing",
+          "post_price_text": null,
+          "unit_price": 7.97,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": "SAVE 34%",
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442147229/1795834540/extra_large.jpg"
+        },
+        {
+          "merchant": "Metro",
+          "item_name": "ZETA OLIVE OIL",
+          "price": 7.99,
+          "raw_price": 7.99,
+          "pre_price_text": null,
+          "post_price_text": "ea.",
+          "unit_price": 7.99,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-11-25T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NTM4NjM2LzA4Y2I4ZTdjLWU2NDctMTFmMS05NTYxLThlZDRkYTQxNDAzMS94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTlRNNE5qTTJMekE0WTJJNFpUZGpMV1UyTkRjdE1URm1NUzA1TlRZeExUaGxaRFJrWVRReE5EQXpNUzk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzExNzI1MX19fV19&Signature=gifGvGqw6aixVRmInBnozAYGXEA13eENVieyyiPnR3LMEWGHgRCtKVvBSUCHDOq9OEVc7brMVDrl6R7t1i0t9rIFGVlsRRTG3oP583yZO~jJrQAjFLcXrzRWITD9tUvuTXpyXZX8uKgKEus0I5~9SweLcYTFSJ5-raMxMN7UQCwNPu93f7Cagq1a7xKDHBUjLMsGdSH1cb3u~FLG9DMWLKDWH8lsVkexsQLfHAJ-oWCjNqfR1qZCxelppTNd7NwOOEgSDRbtDVgYLzOtljXNV93mMxpDQ63Ew8b2W~cHQ4dGEWq9ega2ARf2Wt0Ymqmb1dnFD5T7J4gomgETHMSJKA__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        },
+        {
+          "merchant": "Superstore",
+          "item_name": "GALLO EXTRA VIRGIN OLIVE OIL, (1 L / 750 ML)",
+          "price": 10.98,
+          "raw_price": 10.98,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "unit_price": 10.98,
+          "unit_label": "$/L",
+          "is_flyer": true,
+          "sale_story": "SAVE 1.00",
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442177837/1796105588/extra_large.jpg"
+        },
+        {
+          "merchant": "Shoppers Drug Mart",
+          "item_name": "PC SPLENDIDO COLD PRESSED EXTRA VIRGIN OLIVE OIL",
+          "price": 14.99,
+          "raw_price": 14.99,
+          "pre_price_text": null,
+          "post_price_text": "each",
+          "unit_price": 14.99,
+          "unit_label": "$/ea",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-05T05:00:00+00:00",
+          "valid_to": "2026-12-11T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442317192/1796089449/extra_large.jpg"
+        },
+        {
+          "merchant": "Superstore",
+          "item_name": "BERTOLLI OLIVE OIL, 460/500 ML",
+          "price": 7.99,
+          "raw_price": 7.99,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "unit_price": 15.98,
+          "unit_label": "$/L",
+          "is_flyer": true,
+          "sale_story": "SAVE 3.00",
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442176535/1795808729/extra_large.jpg"
+        },
+        {
+          "merchant": "Fortinos",
+          "item_name": "ZETA KOSHER EXTRA VIRGIN OLIVE OIL, 750 ML",
+          "price": 12.99,
+          "raw_price": 12.99,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "unit_price": 17.32,
+          "unit_label": "$/L",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-10T04:59:59+00:00",
+          "image_url": "https://f.wishabi.net/page_items/442229870/1795841181/extra_large.jpg"
+        },
+        {
+          "merchant": "Loblaws",
+          "item_name": "ZETA KOSHER EXTRA VIRGIN OLIVE OIL, 750 ML",
+          "price": 15.99,
+          "raw_price": 15.99,
+          "pre_price_text": null,
+          "post_price_text": null,
+          "unit_price": 21.32,
+          "unit_label": "$/L",
+          "is_flyer": true,
+          "sale_story": null,
+          "valid_from": "2026-12-03T05:00:00+00:00",
+          "valid_to": "2026-12-24T04:59:59+00:00",
+          "image_url": "https://flipp-image-retrieval.flipp.com/api/aHR0cDovL2Yud2lzaGFiaS5uZXQvcGFnZV9wZGZfaW1hZ2VzLzI0NjE0Nzg2L2Y4NTc1Nzc4LWVkYzctMTFmMS04MjA3LWU2NjEzMWIwN2NhMy94X2xhcmdl?Policy=eyJTdGF0ZW1lbnQiOlt7IlJlc291cmNlIjoiaHR0cHM6Ly9mbGlwcC1pbWFnZS1yZXRyaWV2YWwuZmxpcHAuY29tL2FwaS9hSFIwY0RvdkwyWXVkMmx6YUdGaWFTNXVaWFF2Y0dGblpWOXdaR1pmYVcxaFoyVnpMekkwTmpFME56ZzJMMlk0TlRjMU56YzRMV1ZrWXpjdE1URm1NUzA0TWpBM0xXVTJOakV6TVdJd04yTmhNeTk0WDJ4aGNtZGw~KiIsIkNvbmRpdGlvbiI6eyJEYXRlTGVzc1RoYW4iOnsiQVdTOkVwb2NoVGltZSI6MTc5NzEyMTIzNX19fV19&Signature=Vk9V~9B1lp7kNvC25MuusBHf6cS59t-LHNjSqWYXhBVtIwnzKs2oICTxBA0CQZOKmN51NPn2a5Vk7laDqx5ftca8E3MZ43X42Wd5190vfSBiaqWwpuvUr1UHFfIBMmOojThWg4WQEV45kjpUfGjj~LN4XYVwAUCg-mQqtwdkuU74UCPxROZChJIAyk~XANesAvqtucLlQ5IQ4dWK2aBWOjLkR3TSNYXfxtR7LVc6aOhVyrxYroesXW3zOjHmUCNbyJgEYB4wtplbFcjm860q1~hcF1DG3FqXgj9aipfyMkyQXoy0BqOvxzDdwWVx6SNbEWOWCR7Cepsblo7N01CCvg__&Key-Pair-Id=KDIF3067XOLU0&transforms=resizep:400:400"
+        }
+      ]
+    }
+  ],
+  "basket_ranking": [
+    {
+      "merchant": "Fortinos",
+      "matched_items": 7,
+      "total_price": 59.43,
+      "items": [
+        {
+          "staple": "Large Eggs (12 pk)",
+          "price": 4.99
+        },
+        {
+          "staple": "Butter (454g)",
+          "price": 6.99
+        },
+        {
+          "staple": "Lean Ground Beef",
+          "price": 11.99
+        },
+        {
+          "staple": "Atlantic Salmon",
+          "price": 14.99
+        },
+        {
+          "staple": "Avocados",
+          "price": 5.49
+        },
+        {
+          "staple": "Apples",
+          "price": 1.99
+        },
+        {
+          "staple": "Olive Oil",
+          "price": 12.99
+        }
+      ]
+    },
+    {
+      "merchant": "Loblaws",
+      "matched_items": 6,
+      "total_price": 75.46,
+      "items": [
+        {
+          "staple": "Lean Ground Beef",
+          "price": 14.0
+        },
+        {
+          "staple": "Atlantic Salmon",
+          "price": 17.99
+        },
+        {
+          "staple": "Avocados",
+          "price": 5.49
+        },
+        {
+          "staple": "Broccoli",
+          "price": 20.0
+        },
+        {
+          "staple": "Apples",
+          "price": 1.99
+        },
+        {
+          "staple": "Olive Oil",
+          "price": 15.99
+        }
+      ]
+    },
+    {
+      "merchant": "Food Basics",
+      "matched_items": 5,
+      "total_price": 26.87,
+      "items": [
+        {
+          "staple": "Chicken Breast",
+          "price": 4.99
+        },
+        {
+          "staple": "Lean Ground Beef",
+          "price": 5.46
+        },
+        {
+          "staple": "Atlantic Salmon",
+          "price": 10.99
+        },
+        {
+          "staple": "Avocados",
+          "price": 3.99
+        },
+        {
+          "staple": "Broccoli",
+          "price": 1.44
+        }
+      ]
+    },
+    {
+      "merchant": "Superstore",
+      "matched_items": 5,
+      "total_price": 43.86,
+      "items": [
+        {
+          "staple": "Chicken Breast",
+          "price": 4.88
+        },
+        {
+          "staple": "Avocados",
+          "price": 4.0
+        },
+        {
+          "staple": "Apples",
+          "price": 5.0
+        },
+        {
+          "staple": "Jasmine Rice",
+          "price": 21.99
+        },
+        {
+          "staple": "Olive Oil",
+          "price": 7.99
+        }
+      ]
+    },
+    {
+      "merchant": "Metro",
+      "matched_items": 4,
+      "total_price": 17.46,
+      "items": [
+        {
+          "staple": "Chicken Breast",
+          "price": 2.99
+        },
+        {
+          "staple": "Avocados",
+          "price": 4.99
+        },
+        {
+          "staple": "Broccoli",
+          "price": 2.99
+        },
+        {
+          "staple": "Olive Oil",
+          "price": 6.49
+        }
+      ]
+    },
+    {
+      "merchant": "Oceans",
+      "matched_items": 4,
+      "total_price": 20.97,
+      "items": [
+        {
+          "staple": "Atlantic Salmon",
+          "price": 9.99
+        },
+        {
+          "staple": "Avocados",
+          "price": 1.0
+        },
+        {
+          "staple": "Apples",
+          "price": 0.99
+        },
+        {
+          "staple": "Jasmine Rice",
+          "price": 8.99
+        }
+      ]
+    },
+    {
+      "merchant": "Shoppers Drug Mart",
+      "matched_items": 4,
+      "total_price": 29.66,
+      "items": [
+        {
+          "staple": "Large Eggs (12 pk)",
+          "price": 3.49
+        },
+        {
+          "staple": "Milk (2L / 4L)",
+          "price": 6.19
+        },
+        {
+          "staple": "Butter (454g)",
+          "price": 4.99
+        },
+        {
+          "staple": "Olive Oil",
+          "price": 14.99
+        }
+      ]
+    },
+    {
+      "merchant": "Walmart",
+      "matched_items": 4,
+      "total_price": 34.63,
+      "items": [
+        {
+          "staple": "Chicken Breast",
+          "price": 6.34
+        },
+        {
+          "staple": "Lean Ground Beef",
+          "price": 6.34
+        },
+        {
+          "staple": "Strawberries",
+          "price": 16.97
+        },
+        {
+          "staple": "Avocados",
+          "price": 4.98
+        }
+      ]
+    },
+    {
+      "merchant": "Longo's",
+      "matched_items": 4,
+      "total_price": 42.96,
+      "items": [
+        {
+          "staple": "Large Eggs (12 pk)",
+          "price": 3.99
+        },
+        {
+          "staple": "Chicken Breast",
+          "price": 9.99
+        },
+        {
+          "staple": "Lean Ground Beef",
+          "price": 5.99
+        },
+        {
+          "staple": "Atlantic Salmon",
+          "price": 22.99
+        }
+      ]
+    },
+    {
+      "merchant": "T&T Supermarket",
+      "matched_items": 4,
+      "total_price": 46.81,
+      "items": [
+        {
+          "staple": "Large Eggs (12 pk)",
+          "price": 4.29
+        },
+        {
+          "staple": "Strawberries",
+          "price": 19.87
+        },
+        {
+          "staple": "Broccoli",
+          "price": 1.68
+        },
+        {
+          "staple": "Jasmine Rice",
+          "price": 20.97
+        }
+      ]
+    },
+    {
+      "merchant": "FreshCo",
+      "matched_items": 3,
+      "total_price": 20.96,
+      "items": [
+        {
+          "staple": "Chicken Breast",
+          "price": 10.0
+        },
+        {
+          "staple": "Broccoli",
+          "price": 2.99
+        },
+        {
+          "staple": "Olive Oil",
+          "price": 7.97
+        }
+      ]
+    },
+    {
+      "merchant": "Sobeys",
+      "matched_items": 3,
+      "total_price": 25.92,
+      "items": [
+        {
+          "staple": "Lean Ground Beef",
+          "price": 5.44
+        },
+        {
+          "staple": "Atlantic Salmon",
+          "price": 16.99
+        },
+        {
+          "staple": "Broccoli",
+          "price": 3.49
+        }
+      ]
+    },
+    {
+      "merchant": "No Frills",
+      "matched_items": 2,
+      "total_price": 7.96,
+      "items": [
+        {
+          "staple": "Large Eggs (12 pk)",
+          "price": 4.99
+        },
+        {
+          "staple": "Avocados",
+          "price": 2.97
+        }
+      ]
+    },
+    {
+      "merchant": "Giant Tiger",
+      "matched_items": 1,
+      "total_price": 2.88,
+      "items": [
+        {
+          "staple": "Apples",
+          "price": 2.88
+        }
+      ]
+    },
+    {
+      "merchant": "Rexall",
+      "matched_items": 1,
+      "total_price": 3.89,
+      "items": [
+        {
+          "staple": "Large Eggs (12 pk)",
+          "price": 3.89
+        }
+      ]
+    },
+    {
+      "merchant": "Farm Boy",
+      "matched_items": 1,
+      "total_price": 4.99,
+      "items": [
+        {
+          "staple": "Chicken Breast",
+          "price": 4.99
+        }
+      ]
+    }
+  ]
+}
